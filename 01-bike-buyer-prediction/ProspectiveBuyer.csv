@@ -1,0 +1,2079 @@
+ProspectiveBuyerKey,LastName,FirstName,BirthDate,Country,State,City,YearlyIncome,TotalChildren,NumberChildrenAtHome,NumberCarsOwned,Education,OrderQty,TotalDue
+1,Alexander,Adam,1945-12-30,United States,Utah,Cedar City,40000,3,0,2,Partial Co,3,63
+2,Alonso,Adrienne,1950-03-06,United States,California,Colma,80000,4,0,2,Bachelors,484,233961
+3,Alvarez,Alfredo,1964-03-30,United States,Washington,Lynnwood,130000,3,4,4,Partial Co,261,101892
+4,Arun,Arthur,1985-03-22,United States,California,Chula Vista,50000,0,0,2,Partial Co,583,233416
+5,Bailey,Andrea,1965-04-26,United States,Texas,Dallas,10000,2,0,0,Partial Co,0,0
+6,Bell,Angel,1983-10-12,United States,Washington,Puyallup,50000,0,0,2,High Schoo,265,112490
+7,Bennett,Anna,1979-09-04,United States,California,Colma,50000,1,1,0,Bachelors,484,233961
+8,Bennett,Alyssa,1963-01-12,United States,California,Culver City,40000,3,0,2,Partial Co,0,0
+9,Bhat,Arturo,1976-03-13,United States,California,Beverly Hills,90000,0,0,0,Bachelors,485,202696
+10,Brown,Abigail,1955-09-02,United States,Washington,Port Orchard,40000,5,0,3,High Schoo,227,106961
+11,Bryant,Abigail,1982-12-07,United States,Washington,Edmonds,60000,0,0,2,Partial Co,272,104809
+12,Bryant,Angela,1987-11-16,United States,Washington,Puyallup,40000,0,0,2,Partial Hi,265,112490
+13,Butler,Alexandra,1987-04-19,United States,California,Pleasanton,30000,0,0,2,Partial Hi,0,0
+14,Carter,Andrea,1986-08-17,United States,California,West Covina,50000,0,0,2,Partial Co,246,115931
+15,Carter,Adam,1974-01-19,United States,Washington,Bellingham,70000,2,0,1,Graduate D,566,207613
+16,Castro,Adrienne,1960-01-11,United States,California,Citrus Heights,50000,2,1,2,High Schoo,4,2452
+17,Castro,Alberto,1981-12-10,United States,Washington,Spokane,30000,0,0,1,High Schoo,227,69105
+18,Chande,Alicia,1978-03-14,United States,California,Berkeley,50000,2,2,1,Bachelors,567,258138
+19,Chande,April,1975-09-06,United States,California,Los Angeles,30000,2,2,0,Partial Co,240,112983
+20,Chander,Alvin,1975-09-29,United States,California,Los Angeles,30000,1,1,1,Bachelors,240,112983
+21,Chander,Ashlee,1959-08-15,United States,Texas,Dallas,10000,2,0,1,Bachelors,0,0
+22,Chander,April,1958-05-21,United States,Washington,Burien,70000,5,1,3,Partial Hi,579,230359
+23,Clark,Alexander,1983-08-01,United States,Oregon,Milwaukie,90000,4,4,2,Partial Co,296,132017
+24,Clark,Austin,1988-01-17,United States,Virginia,Chantilly,40000,0,0,2,High Schoo,2,39
+25,Coleman,Adam,1987-01-05,United States,California,Colma,20000,0,0,1,High Schoo,484,233961
+26,Coleman,Antonio,1986-06-02,United States,Oregon,Portland,60000,0,0,2,Partial Co,259,110649
+27,Collins,Angel,1986-09-15,United States,California,Burbank,30000,0,0,2,Partial Hi,532,276466
+27,Collins,Angel,1986-09-15,United States,Ohio,Burbank,30000,0,0,2,Partial Hi,532,276466
+28,Cook,Allison,1974-05-17,United States,Washington,Kirkland,20000,2,2,2,High Schoo,262,100168
+29,Cooper,Alexandria,1977-06-05,United States,California,Redwood City,120000,0,0,3,Bachelors,228,101144
+30,Davis,Alexis,1968-10-02,United States,Indiana,South Bend,30000,0,0,0,Bachelors,0,0
+31,Davis,Abigail,1965-06-20,United States,Missouri,Saint Ann,130000,3,4,3,Partial Co,0,0
+32,Deng,Alicia,1979-08-15,United States,California,Concord,70000,4,0,0,Graduate D,559,210445
+33,Diaz,Adrienne,1976-04-05,United States,California,Daly City,30000,1,1,1,Bachelors,234,86249
+34,Diaz,Anne,1945-07-24,United States,Washington,Olympia,20000,1,0,0,Graduate D,258,116289
+36,Engineer,Andre,1985-02-24,United States,Washington,Spokane,50000,1,1,1,Bachelors,227,69105
+37,Fernandez,Andre,1984-10-29,United States,California,Bellflower,20000,0,0,1,Partial Co,537,302278
+38,Fernandez,Adriana,1946-10-12,United States,California,Colma,110000,2,3,4,Graduate D,484,233961
+39,Flores,Abigail,1962-07-27,United States,California,Colma,30000,1,0,1,Bachelors,484,233961
+40,Foster,Adam,1966-02-02,United States,Washington,Yakima,50000,2,0,2,Partial Hi,249,94460
+41,Gao,Alvin,1950-08-07,United States,Washington,Ballard,50000,3,0,2,Bachelors,186,45308
+42,Garcia,Alexis,1959-09-22,United States,California,Colma,50000,4,0,2,Bachelors,484,233961
+43,Garcia,Ann,1970-09-11,United States,Washington,Newport Hills,70000,5,4,3,Partial Co,0,0
+44,Gil,Albert,1962-05-23,United States,Washington,Lynnwood,90000,4,1,2,Partial Co,261,101892
+45,Gonzales,Alexia,1962-09-30,United States,California,San Francisco,90000,4,2,1,Partial Co,131,68659
+46,Gonzales,Ana,1944-10-18,United States,California,Concord,30000,2,0,2,Partial Co,559,210445
+47,Gonzalez,Alexandra,1970-03-20,United States,California,Concord,50000,1,0,1,Partial Co,559,210445
+48,Gray,Abigail,1978-05-02,United States,Florida,Merritt Island,80000,0,0,1,Bachelors,0,0
+49,Green,Angel,1986-02-18,United States,Washington,Burien,70000,0,0,2,High Schoo,579,230359
+50,Griffin,Alyssa,1980-04-16,United States,California,Grossmont,60000,1,0,0,Graduate D,287,111776
+51,Griffin,Arianna,1943-09-16,United States,Washington,Yakima,50000,2,0,2,Graduate D,249,94460
+52,Gutierrez,Albert,1967-03-12,United States,Arizona,Chandler,70000,2,1,0,Partial Co,2,2104
+53,Hall,Alex,1983-03-02,United States,California,Fremont,50000,0,0,0,Graduate D,189,78157
+54,Hall,Allison,1967-12-08,United States,Florida,Bradenton,80000,5,4,0,Graduate D,2,38
+56,Harris,Andrew,1986-12-07,United States,Ohio,Euclid,50000,0,0,2,Partial Co,0,0
+57,He,Alejandro,1969-11-10,United States,New York,Ithaca,60000,1,0,1,Partial Co,0,0
+58,Hernandez,Angel,1979-02-07,United States,California,Chula Vista,30000,2,2,2,Partial Co,583,233416
+59,Hill,Allison,1970-01-24,United States,California,Concord,10000,1,1,1,High Schoo,559,210445
+60,Hu,Autumn,1953-08-07,United States,Washington,Olympia,50000,3,0,2,Graduate D,258,116289
+61,Hughes,Ana,1961-02-03,United States,Washington,Lynnwood,70000,5,2,2,Partial Hi,261,101892
+62,Jackson,Alexis,1957-02-18,United States,California,Colma,70000,4,1,1,Bachelors,484,233961
+63,Jackson,Austin,1987-02-18,United States,Washington,Bremerton,30000,0,0,1,Partial Co,494,227081
+64,Jackson,Anthony,1975-11-22,United States,California,Downey,10000,1,1,1,High Schoo,295,125997
+65,Jai,Alejandro,1986-01-14,United States,California,Colma,20000,0,0,1,High Schoo,484,233961
+66,James,Alexandria,1957-03-22,United States,California,Concord,70000,4,1,1,Bachelors,559,210445
+67,Jenkins,Ana,1964-06-17,United States,Oregon,Milwaukie,60000,2,0,2,High Schoo,296,132017
+68,Jenkins,Alexia,1963-06-20,United States,Washington,Tacoma,60000,3,1,2,Partial Hi,251,101862
+69,Jimenez,Audrey,1970-06-09,United States,Washington,Kirkland,10000,1,1,1,High Schoo,262,100168
+70,Jimenez,Armando,1971-09-01,United States,Washington,Kenmore,50000,1,0,1,Partial Co,0,0
+71,Kelly,Anna,1941-08-06,United States,Arizona,Scottsdale,80000,3,0,1,Graduate D,0,0
+72,Kelly,Amanda,1963-02-14,United States,California,Camarillo,30000,1,0,1,Bachelors,4,1286
+73,Kelly,Alexandra,1961-12-23,United States,California,West Covina,40000,3,0,2,Partial Co,246,115931
+74,Kumar,Alicia,1960-09-16,United States,California,Concord,10000,3,0,2,High Schoo,559,210445
+75,Lal,April,1959-09-18,United States,Georgia,Clarkston,50000,2,1,2,High Schoo,2,29
+76,Liang,Alvin,1986-09-15,United States,California,Redlands,30000,0,0,2,Partial Hi,0,0
+77,Liang,Aimee,1975-05-16,United States,Oregon,Corvallis,20000,2,2,1,High Schoo,268,124758
+78,Lin,Aimee,1982-04-22,United States,Oregon,Portland,30000,0,0,1,High Schoo,259,110649
+79,Liu,Amy,1973-05-17,United States,New York,Clay,70000,0,0,1,Bachelors,2,1735
+80,Long,Arianna,1979-01-18,United States,California,Los Angeles,10000,2,2,1,High Schoo,240,112983
+81,Long,Alyssa,1968-10-05,United States,California,San Francisco,90000,4,2,1,Partial Co,131,68659
+82,Long,Alexandra,1971-04-03,United States,Oregon,Beaverton,10000,1,0,0,Bachelors,547,161959
+83,Long,Alexia,1959-10-10,United States,Washington,Bellingham,40000,2,1,2,Partial Hi,566,207613
+84,Lopez,Arthur,1983-03-02,United States,California,Mill Valley,40000,0,0,0,Graduate D,204,92187
+85,Malhotra,Abby,1976-06-10,United States,Washington,Sedro Woolley,50000,0,0,0,Graduate D,231,116147
+86,Malhotra,Andre,1981-12-16,United States,Washington,Sedro Woolley,50000,1,1,0,Graduate D,231,116147
+87,Martin,Andrew,1965-04-09,United States,Washington,Everett,50000,2,0,2,Partial Hi,237,91471
+88,Martin,Anthony,1949-08-30,United States,Oregon,W. Linn,60000,3,0,2,Graduate D,225,99233
+89,Martin,Alexis,1974-05-04,United States,Washington,Issaquah,40000,0,0,1,High Schoo,289,128693
+90,Martinez,Arthur,1964-11-02,United States,California,Imperial Beach,110000,3,4,4,Partial Co,251,97583
+91,Miller,Austin,1976-10-20,United States,Washington,Ballard,40000,0,0,1,High Schoo,186,45308
+93,Moore,Alexander,1989-04-07,United States,California,Glendale,40000,0,0,2,High Schoo,290,118357
+94,Moreno,Adrienne,1973-12-31,United States,California,Chula Vista,30000,2,2,2,Partial Co,583,233416
+95,Moreno,Andy,1948-11-18,United States,California,Long Beach,20000,1,0,0,Bachelors,262,146801
+96,Morgan,Allison,1963-09-29,United States,Michigan,Monroe,50000,2,0,2,Partial Hi,0,0
+96,Morgan,Allison,1963-09-29,United States,Washington,Monroe,50000,2,0,2,Partial Hi,0,0
+97,Morgan,Alexa,1982-04-18,United States,Washington,Bremerton,10000,3,3,1,High Schoo,494,227081
+98,Morris,Ariana,1984-03-30,United States,Oregon,W. Linn,30000,0,0,1,Partial Co,225,99233
+99,Munoz,Albert,1978-12-19,United States,California,Downey,30000,0,0,0,Bachelors,295,125997
+100,Munoz,Adrienne,1977-06-20,United States,Washington,Issaquah,120000,0,1,4,Bachelors,289,128693
+101,Murphy,Adrian,1982-06-23,United States,California,Mill Valley,50000,1,0,0,Graduate D,204,92187
+102,Murphy,Amanda,1987-11-17,United States,Oregon,Portland,40000,1,1,1,Bachelors,259,110649
+103,Nara,Alicia,1977-02-04,United States,Washington,Edmonds,70000,5,5,3,Bachelors,272,104809
+104,Nath,Alicia,1980-12-23,United States,California,Chula Vista,10000,0,0,2,Partial Hi,583,233416
+105,Nath,Arturo,1987-05-11,United States,Oregon,Milwaukie,30000,0,0,2,Partial Hi,296,132017
+106,Nelson,Andrea,1985-01-21,United States,California,Lemon Grove,50000,0,0,2,Partial Co,299,184566
+107,Pal,Ashlee,1982-10-22,United States,Washington,Lynnwood,80000,0,0,3,High Schoo,261,101892
+108,Patterson,Alexia,1983-05-20,United States,California,Concord,50000,0,0,0,Graduate D,559,210445
+109,Patterson,Arianna,1973-12-02,United States,Washington,Bellingham,50000,5,5,2,Bachelors,566,207613
+110,Patterson,Amanda,1959-08-03,United States,Washington,Puyallup,50000,2,1,2,Partial Co,265,112490
+111,Perez,Ann,1969-06-22,United States,California,Chula Vista,100000,5,0,1,Bachelors,583,233416
+112,Perry,Arianna,1975-08-21,United States,California,Chula Vista,30000,2,2,0,Partial Co,583,233416
+113,Perry,Alexandria,1944-04-23,United States,Nevada,Sparks,50000,2,0,2,Graduate D,0,0
+114,Peterson,Alyssa,1981-02-21,United States,California,Grossmont,60000,1,0,0,Graduate D,287,111776
+115,Peterson,Anna,1980-02-22,United States,Oregon,Oregon City,70000,4,0,0,Graduate D,226,91490
+116,Peterson,Alexandra,1968-12-24,United States,Oregon,Portland,50000,4,0,0,Graduate D,259,110649
+117,Phillips,Alexandra,1981-03-11,United States,Washington,Spokane,30000,0,0,1,High Schoo,227,69105
+118,Prasad,Abby,1962-02-03,United States,California,Concord,60000,3,1,2,High Schoo,559,210445
+119,Prasad,Allen,1964-02-23,United States,California,San Francisco,50000,2,1,2,Partial Co,131,68659
+120,Price,Angelica,1976-12-29,United States,Washington,Ballard,50000,2,2,1,Bachelors,186,45308
+121,Price,Aidan,1977-01-01,United States,Washington,Bothell,40000,0,0,1,High Schoo,5,1667
+122,Rai,April,1961-01-18,United States,California,Los Angeles,10000,3,0,2,Partial Co,240,112983
+123,Rai,Andres,1978-09-21,United States,Washington,Edmonds,100000,1,0,0,Graduate D,272,104809
+124,Rai,Ashlee,1964-11-06,United States,Washington,Spokane,20000,3,0,2,Partial Hi,227,69105
+125,Raje,Alvin,1954-03-16,United States,Oregon,Corvallis,50000,4,0,2,Bachelors,268,124758
+126,Ramirez,Alexa,1982-09-16,United States,Texas,Laredo,60000,0,0,2,Partial Co,0,0
+127,Ramos,Andy,1973-11-18,United States,Washington,Bremerton,40000,1,0,0,Bachelors,494,227081
+128,Ramos,Arthur,1978-04-24,United States,Washington,Bremerton,30000,1,1,0,Bachelors,494,227081
+129,Reed,Amanda,1978-05-08,United States,Texas,Humble,20000,1,1,1,Partial Co,0,0
+130,Richardson,Angela,1965-01-14,United States,Washington,Olympia,10000,2,0,0,Partial Co,258,116289
+131,Rivera,Andrea,1966-05-22,United States,California,Colma,20000,1,0,0,Bachelors,484,233961
+132,Rodriguez,Andre,1967-05-13,United States,California,Carson,40000,1,0,1,Partial Co,2,119
+133,Rodriguez,Abby,1960-11-01,United States,Nevada,Las Vegas,80000,5,2,2,High Schoo,0,0
+134,Rogers,Arianna,1984-06-01,United States,California,Long Beach,50000,0,0,0,Graduate D,262,146801
+135,Rogers,Adrian,1984-01-02,United States,Washington,Burien,40000,0,0,0,Graduate D,579,230359
+136,Romero,Adrienne,1981-10-31,United States,New York,Cheektowaga,90000,0,0,0,Bachelors,4,2337
+137,Ross,Austin,1984-11-23,United States,Washington,Edmonds,50000,0,0,2,High Schoo,272,104809
+138,Rubio,Adrienne,1977-02-08,United States,Michigan,Monroe,80000,5,5,3,Graduate D,0,0
+138,Rubio,Adrienne,1977-02-08,United States,Washington,Monroe,80000,5,5,3,Graduate D,0,0
+139,Ruiz,Andy,1943-01-12,United States,California,Burbank,60000,2,0,2,Graduate D,532,276466
+139,Ruiz,Andy,1943-01-12,United States,Ohio,Burbank,60000,2,0,2,Graduate D,532,276466
+140,Ruiz,Albert,1956-01-25,United States,Oregon,Lake Oswego,60000,4,0,2,Bachelors,251,123850
+141,Sanchez,Amanda,1967-01-19,United States,Connecticut,New Haven,10000,1,0,0,Bachelors,0,0
+142,Sanchez,Allen,1976-09-08,United States,New York,Cheektowaga,60000,0,0,1,Graduate D,4,2337
+143,Sanchez,Angel,1956-01-16,United States,Oregon,Lake Oswego,60000,4,0,2,Bachelors,251,123850
+144,Sanz,Andy,1978-05-19,United States,Georgia,Suwanee,50000,2,2,1,Bachelors,0,0
+145,Scott,Andrea,1984-07-23,United States,Washington,Bremerton,30000,0,0,1,Partial Co,494,227081
+146,Serrano,Arthur,1973-10-01,United States,California,Concord,30000,1,0,1,Bachelors,559,210445
+147,Serrano,Armando,1978-05-03,United States,Oregon,Portland,90000,4,4,2,Partial Co,259,110649
+148,Shan,Alvin,1961-08-21,United States,Oregon,W. Linn,50000,2,1,2,Partial Hi,225,99233
+149,Sharma,Alisha,1969-05-05,United States,Washington,Edmonds,70000,5,5,3,Graduate D,272,104809
+150,She,Autumn,1970-12-09,Canada,British Columbia,Richmond,80000,5,4,3,Partial Co,0,0
+151,She,Alison,1983-01-30,United States,Florida,Miami,90000,4,4,2,Partial Co,0,0
+152,She,Andres,1975-09-01,United States,Oregon,Lebanon,100000,0,0,1,Graduate D,298,133558
+153,She,Arturo,1967-04-22,United States,Washington,Puyallup,50000,2,0,2,High Schoo,265,112490
+154,Simmons,Alexandra,1965-05-09,United States,California,Concord,90000,2,1,1,High Schoo,559,210445
+155,Simmons,Angelica,1973-03-21,United States,Oregon,Hillsboro,20000,2,0,1,Partial Co,0,0
+155,Simmons,Angelica,1973-03-21,United States,Texas,Hillsboro,20000,2,0,1,Partial Co,0,0
+156,Simmons,Alexia,1959-07-13,United States,Washington,Bellevue,80000,5,2,2,High Schoo,1,2049
+157,Smith,Anthony,1979-06-06,United States,California,Colma,50000,0,0,0,Graduate D,484,233961
+158,Smith,Anna,1973-01-16,United States,Washington,Puyallup,50000,4,2,3,Bachelors,265,112490
+159,Srini,Abby,1970-10-18,United States,California,Berkeley,40000,4,3,3,High Schoo,567,258138
+160,Srini,Ann,1959-08-10,United States,Washington,Lynnwood,110000,4,5,2,Partial Co,261,101892
+161,Suarez,Anne,1981-09-02,United States,California,San Francisco,110000,0,5,3,Partial Co,131,68659
+162,Suarez,Arthur,1982-09-14,United States,Oregon,Beaverton,20000,0,0,2,Partial Hi,547,161959
+163,Thomas,Austin,1965-09-13,United States,Illinois,Chicago,40000,1,0,1,Partial Co,12,2820
+164,Thompson,Andrew,1963-08-04,United States,Washington,Sedro Woolley,20000,3,0,2,Partial Hi,231,116147
+165,Torres,Alberto,1977-01-23,United States,California,Chula Vista,80000,5,5,4,Bachelors,583,233416
+166,Torres,Ariana,1965-01-31,United States,California,Colma,80000,3,2,1,Partial Co,484,233961
+167,Torres,Alyssa,1957-03-20,United States,Washington,Marysville,50000,2,1,1,Bachelors,254,118732
+168,Torres,Albert,1986-12-01,United States,Oregon,Portland,50000,0,0,2,Partial Co,259,110649
+169,Torres,Alexandria,1977-07-19,United States,Washington,Bothell,50000,2,2,0,Bachelors,5,1667
+170,Vazquez,Alberto,1968-07-13,United States,Ohio,Mansfield,110000,1,1,4,Bachelors,0,0
+171,Vazquez,Alfredo,1967-01-31,United States,Washington,Sedro Woolley,30000,2,0,2,High Schoo,231,116147
+172,Verma,Allen,1983-01-15,United States,California,Burbank,70000,0,0,2,Partial Co,532,276466
+172,Verma,Allen,1983-01-15,United States,Ohio,Burbank,70000,0,0,2,Partial Co,532,276466
+173,Wang,Amy,1984-11-02,United States,California,Colma,20000,0,0,1,High Schoo,484,233961
+174,Watson,Angel,1988-07-19,United States,Oregon,Portland,50000,0,0,0,Graduate D,259,110649
+175,Watson,Abigail,1982-01-18,United States,Washington,Seattle,20000,0,0,2,Partial Hi,234,75164
+176,Williams,Alyssa,1979-09-18,United States,California,Colma,40000,2,2,2,Partial Co,484,233961
+177,Wilson,Anna,1951-11-15,United States,Arizona,Phoenix,120000,2,4,3,Graduate D,0,0
+178,Wilson,Austin,1960-07-17,United States,California,National City,60000,2,1,1,Partial Co,260,115171
+179,Wu,Alan,1989-12-21,United States,California,La Jolla,30000,0,0,2,Partial Hi,265,105378
+180,Wu,Alvin,1974-10-17,United States,Florida,Clearwater,60000,3,3,1,Bachelors,9,7721
+181,Xu,Aimee,1980-09-20,United States,California,Bellflower,90000,0,0,4,Partial Hi,537,302278
+182,Xu,Amy,1951-03-18,United States,Illinois,Chicago,20000,1,0,0,Bachelors,12,2820
+183,Xu,Andres,1982-10-01,United States,Connecticut,Milford,10000,0,0,0,Graduate D,0,0
+184,Xu,April,1971-01-08,United States,Washington,Olympia,20000,1,0,0,Graduate D,258,116289
+185,Yang,Adam,1980-05-24,United States,California,Berkeley,80000,4,4,1,Graduate D,567,258138
+186,Yang,Autumn,1987-06-18,United States,California,Chula Vista,40000,4,4,2,Partial Co,583,233416
+187,Yang,Aimee,1955-08-04,United States,Georgia,Columbus,130000,4,4,4,Partial Co,7,1694
+187,Yang,Aimee,1955-08-04,United States,Ohio,Columbus,130000,4,4,4,Partial Co,7,1694
+188,Ye,Autumn,1960-01-06,United States,California,Chula Vista,110000,4,5,2,Partial Co,583,233416
+189,Yuan,Ashlee,1969-08-27,United States,Washington,Issaquah,50000,1,0,1,Partial Co,289,128693
+190,Yuan,Andres,1973-08-13,United States,Washington,Lynnwood,60000,3,3,2,Bachelors,261,101892
+191,Yuan,April,1977-04-26,United States,California,Downey,30000,1,1,0,Bachelors,295,125997
+192,Zhao,Aimee,1985-12-08,United States,California,Palo Alto,40000,0,0,2,High Schoo,283,113856
+193,Zhao,Alan,1984-01-20,United States,Oregon,W. Linn,30000,0,0,1,Partial Co,225,99233
+194,Zhou,Alisha,1978-01-18,United States,California,Colma,110000,2,1,3,Graduate D,484,233961
+195,Zhou,Amy,1983-11-18,United States,Illinois,Carol Stream,40000,3,3,2,Partial Co,2,7
+196,Zhou,Alvin,1959-02-19,United States,California,Coronado,30000,3,0,2,Partial Co,356,146836
+197,Zhu,Aimee,1985-10-22,United States,California,Burlingame,70000,0,0,3,High Schoo,535,225663
+198,Alexander,Blake,1985-03-15,United States,Washington,Ballard,70000,0,0,3,Partial Hi,186,45308
+199,Alonso,Byron,1979-07-17,United States,California,Colma,50000,1,1,1,Bachelors,484,233961
+200,Alvarez,Byron,1987-02-05,United States,California,Fremont,30000,0,0,2,Partial Hi,189,78157
+201,Anand,Bonnie,1961-08-11,United States,Ohio,Heath,30000,3,0,2,High Schoo,0,0
+202,Bailey,Brooke,1984-04-20,United States,Washington,Issaquah,50000,0,0,2,High Schoo,289,128693
+204,Bennett,Brianna,1987-08-31,United States,Washington,North Bend,40000,0,0,2,High Schoo,0,0
+205,Bhat,Bridget,1973-06-01,United States,Oregon,Corvallis,30000,2,2,0,Partial Co,268,124758
+206,Blanco,Briana,1971-11-09,United States,California,Novato,50000,2,0,2,High Schoo,262,115640
+207,Blanco,Byron,1970-01-03,United States,California,Concord,70000,5,4,3,Partial Co,559,210445
+208,Brooks,Bryan,1979-12-19,United States,Montana,Missoula,50000,1,1,1,Bachelors,0,0
+209,Brown,Brianna,1985-08-10,United States,California,Mill Valley,20000,0,0,1,High Schoo,204,92187
+211,Campbell,Bailey,1985-03-04,United States,Oregon,Milwaukie,50000,0,0,1,Partial Co,296,132017
+212,Chander,Brendan,1986-12-17,United States,California,Beverly Hills,50000,0,0,2,Partial Co,485,202696
+213,Chander,Barbara,1966-09-19,United States,California,Trabuco Canyon,50000,1,0,1,Partial Co,0,0
+214,Chander,Bridget,1952-07-12,United States,Washington,Everett,50000,2,0,1,Graduate D,237,91471
+215,Chander,Bonnie,1944-03-18,United States,California,Downey,30000,1,0,1,Bachelors,295,125997
+216,Chandra,Barry,1953-10-10,United States,Washington,Walla Walla,30000,2,0,2,Partial Co,265,138734
+217,Cook,Bryan,1977-08-03,United States,California,Colma,10000,2,2,1,High Schoo,484,233961
+218,Cox,Brooke,1977-08-27,United States,Oregon,Portland,90000,4,4,1,Bachelors,259,110649
+219,Deng,Bradley,1956-10-11,United States,California,La Jolla,120000,5,5,4,High Schoo,265,105378
+220,Dominguez,Byron,1981-02-07,United States,Ohio,Springdale,60000,1,0,0,Graduate D,0,0
+221,Edwards,Bailey,1953-08-13,United States,California,Colma,60000,4,0,2,Graduate D,484,233961
+223,Gil,Bruce,1989-04-16,United States,Washington,Puyallup,50000,0,0,1,Partial Co,265,112490
+224,Gonzalez,Bryant,1959-12-24,United States,California,Concord,50000,2,1,2,High Schoo,559,210445
+225,Gonzalez,Barry,1986-04-21,United States,California,Coronado,20000,0,0,1,High Schoo,356,146836
+226,Gray,Bryce,1974-11-11,United States,California,Lincoln Acres,80000,0,0,1,Bachelors,271,126762
+227,Griffin,Brandon,1980-08-03,United States,Colorado,Loveland,10000,0,0,2,Partial Hi,0,0
+228,Guo,Barbara,1963-11-08,United States,California,La Jolla,90000,4,2,1,High Schoo,265,105378
+229,Howard,Bailey,1965-07-12,United States,Oregon,Salem,60000,2,0,2,High Schoo,260,98670
+230,Hu,Brent,1986-02-03,United States,Washington,Seattle,20000,0,0,1,Partial Hi,234,75164
+231,Hughes,Brandon,1979-03-02,United States,California,Chula Vista,30000,1,0,0,Bachelors,583,233416
+232,Jenkins,Benjamin,1973-02-09,United States,Tennessee,Hixson,40000,1,0,0,Bachelors,0,0
+233,Kapoor,Barry,1954-10-21,United States,Washington,Walla Walla,20000,4,0,2,High Schoo,265,138734
+234,Kelly,Bryce,1982-04-20,United States,California,Colma,50000,1,0,1,Partial Co,484,233961
+235,King,Blake,1967-08-06,United States,California,Santa Ana,40000,2,0,1,Partial Co,0,0
+236,Li,Bianca,1968-09-30,United States,Minnesota,Edina,30000,3,0,2,Partial Co,0,0
+237,Li,Brittney,1964-02-23,United States,Washington,Everett,30000,1,0,1,High Schoo,237,91471
+238,Liu,Brent,1984-10-20,United States,Utah,Salt Lake City,40000,0,0,2,High Schoo,0,0
+239,Luo,Brendan,1958-11-13,United States,California,Chula Vista,90000,4,1,3,High Schoo,583,233416
+240,Luo,Brad,1979-11-05,United States,California,San Gabriel,60000,1,0,0,Graduate D,258,119804
+241,Madan,Bryant,1984-12-05,United States,California,Woodland Hills,70000,0,0,2,High Schoo,281,170277
+242,Madan,Bobby,1983-04-16,United States,Minnesota,Woodbury,70000,0,0,2,Partial Co,0,0
+243,Malhotra,Bobby,1975-10-07,United States,California,West Covina,50000,2,0,2,High Schoo,246,115931
+244,Malhotra,Bruce,1976-05-12,United States,California,San Ysidro,50000,0,0,0,Graduate D,0,0
+245,Martinez,Bobby,1975-08-09,United States,Washington,Issaquah,80000,5,5,3,Graduate D,289,128693
+246,Mehta,Barry,1973-04-03,United States,South Dakota,North Sioux City,10000,3,2,2,Partial Hi,0,0
+247,Moreno,Brandi,1968-03-21,United States,Illinois,Elgin,20000,2,0,1,Partial Co,0,0
+248,Moreno,Byron,1985-01-05,United States,Oregon,Lebanon,130000,5,5,4,Partial Hi,298,133558
+249,Munoz,Byron,1989-10-17,United States,California,Burlingame,10000,0,0,0,Bachelors,535,225663
+250,Munoz,Beth,1988-07-05,United States,Washington,Bothell,40000,1,1,0,Bachelors,5,1667
+251,Munoz,Bruce,1964-12-12,United States,Washington,Lynnwood,30000,1,0,1,High Schoo,261,101892
+252,Nath,Bradley,1975-11-19,United States,California,Colma,40000,0,0,0,Bachelors,484,233961
+253,Navarro,Billy,1965-02-22,United States,Washington,Lynnwood,20000,3,0,2,Partial Hi,261,101892
+254,Nelson,Bailey,1978-07-11,United States,Florida,Clearwater,80000,4,4,1,Graduate D,9,7721
+255,Pal,Barbara,1966-06-27,United States,Washington,Redmond,50000,2,0,2,Partial Hi,247,78824
+256,Patel,Bobby,1952-09-11,United States,California,Newport Beach,50000,2,0,1,Graduate D,230,115767
+257,Patel,Brenda,1970-03-25,United States,California,Downey,20000,1,1,0,Partial Co,295,125997
+258,Perez,Bailey,1976-02-10,United States,Oregon,Woodburn,50000,0,0,0,Graduate D,240,90052
+259,Peterson,Bryan,1978-08-03,United States,California,Chula Vista,70000,5,0,0,Graduate D,583,233416
+260,Prasad,Bryant,1969-10-19,United States,California,Colma,80000,5,4,4,Partial Co,484,233961
+261,Raje,Barb,1954-11-14,United Kingdom,England,Birmingham,20000,4,0,2,High Schoo,121,53596
+261,Raje,Barb,1954-11-14,United States,Alabama,Birmingham,20000,4,0,2,High Schoo,121,53596
+262,Raji,Bridget,1966-12-20,United States,Indiana,Fort Wayne,10000,1,0,0,Partial Co,0,0
+263,Raman,Brenda,1947-05-04,United States,California,San Carlos,60000,3,0,2,Graduate D,234,114476
+264,Ramirez,Brianna,1974-05-02,United States,Washington,Bellingham,110000,3,2,4,Bachelors,566,207613
+265,Ramos,Billy,1989-01-18,United States,California,Colma,40000,0,0,2,High Schoo,484,233961
+266,Ramos,Beth,1984-07-08,United States,California,Lemon Grove,50000,0,0,2,High Schoo,299,184566
+267,Richardson,Bryan,1978-11-21,United States,Kentucky,Campbellsville,10000,2,2,1,High Schoo,5,216
+268,Rodriguez,Brandy,1981-08-06,United States,California,Concord,40000,2,2,0,Partial Co,559,210445
+269,Romero,Bruce,1970-02-22,United States,California,Colma,100000,0,3,2,Partial Co,484,233961
+270,Rubio,Briana,1956-05-14,United States,California,Imperial Beach,50000,5,0,4,Bachelors,251,97583
+271,Ruiz,Byron,1987-02-20,United States,Georgia,Savannah,50000,1,1,0,Graduate D,0,0
+272,Sanchez,Barry,1982-06-02,United States,California,Chula Vista,10000,0,0,2,Partial Hi,583,233416
+273,Sanchez,Bryce,1975-04-14,United States,California,Torrance,30000,2,2,1,Partial Co,277,148429
+274,Sara,Brett,1983-11-08,United States,Washington,Edmonds,60000,0,0,2,Partial Co,272,104809
+275,Serrano,Briana,1971-08-30,United States,California,Daly City,30000,3,0,2,High Schoo,234,86249
+276,Shan,Barbara,1972-12-28,United States,California,Bellflower,60000,3,2,2,Bachelors,537,302278
+277,Shan,Bradley,1968-09-20,United States,California,Colma,20000,2,0,1,Partial Co,484,233961
+278,Shan,Brandon,1966-08-18,United States,Washington,Sedro Woolley,20000,2,1,2,Partial Hi,231,116147
+279,Sharma,Bethany,1982-02-22,United States,California,Colma,130000,4,5,4,High Schoo,484,233961
+280,Sharma,Brendan,1978-03-22,United States,California,Downey,10000,2,2,1,High Schoo,295,125997
+281,She,Bianca,1951-03-13,United States,California,Bellflower,90000,5,0,2,Bachelors,537,302278
+282,She,Barbara,1984-07-14,United States,Minnesota,Minneapolis,50000,0,0,2,Partial Co,0,0
+283,Shen,Brad,1945-01-21,United States,California,Burlingame,10000,1,0,0,Graduate D,535,225663
+284,Smith,Blake,1982-01-14,United States,California,Chula Vista,60000,0,0,1,Graduate D,583,233416
+285,Sun,Bianca,1975-06-24,United States,California,Berkeley,50000,3,3,3,Bachelors,567,258138
+286,Sun,Barbara,1982-12-04,United States,Oregon,Lake Oswego,110000,0,5,3,Partial Co,251,123850
+287,Suri,Brett,1969-07-19,United States,Tennessee,Millington,20000,1,1,0,Partial Co,0,0
+288,Tang,Brendan,1966-07-02,United States,Florida,Sunrise,70000,2,1,0,Partial Co,0,0
+289,Torres,Brandi,1983-01-03,United States,California,Lemon Grove,70000,0,0,2,Partial Co,299,184566
+290,Torres,Byron,1978-10-07,United States,California,Spring Valley,40000,0,0,0,Graduate D,257,134365
+291,Vazquez,Billy,1974-05-11,United States,California,San Gabriel,80000,4,3,1,Partial Co,258,119804
+292,Verma,Brandy,1955-02-04,United States,California,Burbank,50000,5,0,2,Bachelors,532,276466
+292,Verma,Brandy,1955-02-04,United States,Ohio,Burbank,50000,5,0,2,Bachelors,532,276466
+293,Verma,Bruce,1965-02-05,United States,California,San Francisco,110000,3,4,4,Partial Co,131,68659
+294,Ward,Bryan,1954-10-22,United States,New Hampshire,Hooksett,40000,4,0,2,High Schoo,0,0
+295,Washington,Brianna,1964-12-12,United States,Washington,Ballard,20000,3,0,2,Partial Hi,186,45308
+296,Watson,Bryan,1960-04-17,United States,California,Imperial Beach,40000,5,0,2,High Schoo,251,97583
+297,Watson,Bailey,1981-08-24,United States,California,Concord,60000,1,0,0,Graduate D,559,210445
+298,Williams,Benjamin,1975-03-23,United States,Washington,Kennewick,40000,0,0,1,High Schoo,0,0
+299,Wilson,Brianna,1949-01-29,United States,California,Chula Vista,170000,1,2,4,Graduate D,583,233416
+300,Xie,Bethany,1988-11-20,United States,California,Lemon Grove,70000,0,0,2,Partial Co,299,184566
+301,Xu,Brent,1952-11-28,United States,California,Colma,50000,2,0,1,Graduate D,484,233961
+303,Yang,Brittney,1972-06-08,United States,California,Burlingame,10000,1,0,0,Graduate D,535,225663
+304,Yang,Barbara,1977-11-19,United States,California,Grossmont,60000,2,2,1,Bachelors,287,111776
+305,Ye,Bianca,1965-12-29,United States,New Mexico,Las Cruces,120000,2,4,4,High Schoo,0,0
+306,Zeng,Bianca,1965-02-17,United States,California,Concord,20000,1,0,0,Bachelors,559,210445
+307,Zhou,Bianca,1966-10-25,United States,Washington,Everett,120000,2,4,4,High Schoo,237,91471
+308,Adams,Caleb,1953-01-21,United States,California,Lincoln Acres,70000,5,0,2,Bachelors,271,126762
+309,Aggarwal,Cedric,1985-11-01,United States,California,Chula Vista,30000,0,0,2,High Schoo,583,233416
+310,Aggarwal,Cristina,1954-02-20,United States,California,Colma,70000,5,1,2,High Schoo,484,233961
+311,Alvarez,Craig,1967-06-04,United States,California,Concord,40000,1,0,1,Partial Co,559,210445
+312,Anand,Christy,1963-05-02,United States,California,Colma,120000,3,5,3,Bachelors,484,233961
+313,Anand,Christine,1978-09-14,United States,Michigan,Monroe,90000,1,0,0,Graduate D,0,0
+313,Anand,Christine,1978-09-14,United States,Washington,Monroe,90000,1,0,0,Graduate D,0,0
+314,Arun,Cindy,1973-05-08,United States,Utah,Riverton,70000,0,0,2,Bachelors,0,0
+315,Bailey,Catherine,1982-04-03,United States,Washington,Bellingham,100000,3,2,4,Partial Co,566,207613
+316,Bell,Catherine,1955-01-14,United States,California,San Diego,40000,5,0,3,High Schoo,276,99590
+317,Bennett,Carson,1982-03-14,United States,California,San Jose,30000,0,0,1,High Schoo,0,0
+318,Bhat,Casey,1947-12-11,United States,California,Alpine,170000,1,1,4,Graduate D,0,0
+319,Bhat,Cassie,1972-07-17,United States,California,Bellflower,70000,0,0,1,Bachelors,537,302278
+320,Bhat,Clarence,1969-05-23,United States,California,Concord,90000,1,0,1,Bachelors,559,210445
+321,Bhat,Chad,1946-08-05,United States,California,Glendale,70000,4,0,2,Graduate D,290,118357
+322,Brooks,Cody,1963-02-08,United States,Oregon,Milwaukie,50000,3,0,2,Graduate D,296,132017
+323,Bryant,Caleb,1982-02-23,United States,Oregon,Beaverton,50000,1,0,0,Graduate D,547,161959
+324,Cai,Claudia,1956-10-08,United States,Washington,Marysville,50000,2,1,1,Bachelors,254,118732
+325,Campbell,Charles,1951-04-24,United States,California,Chula Vista,70000,5,0,2,Graduate D,583,233416
+326,Carter,Connor,1965-02-07,United States,California,Chula Vista,130000,3,4,3,Partial Co,583,233416
+327,Chande,Chad,1950-09-10,United States,Oregon,W. Linn,50000,3,0,2,Bachelors,225,99233
+329,Chander,Clayton,1976-04-25,United States,Oregon,Beaverton,40000,0,0,0,Bachelors,547,161959
+330,Chander,Colleen,1970-10-09,United States,Washington,Olympia,10000,1,0,0,Bachelors,258,116289
+331,Chander,Chad,1966-11-07,United States,Washington,Redmond,70000,2,1,0,Partial Co,247,78824
+332,Chandra,Cindy,1929-03-03,United States,California,Chula Vista,10000,3,0,2,Graduate D,583,233416
+333,Chen,Curtis,1979-10-13,United States,North Carolina,Charlotte,50000,1,1,1,Bachelors,2,7
+334,Chen,Caleb,1950-10-17,United States,Georgia,Columbus,60000,3,0,2,Graduate D,7,1694
+334,Chen,Caleb,1950-10-17,United States,Ohio,Columbus,60000,3,0,2,Graduate D,7,1694
+335,Chen,Cara,1987-01-02,United States,Washington,Tacoma,120000,0,5,4,Partial Hi,251,101862
+336,Collins,Courtney,1953-11-24,United States,California,Concord,50000,4,0,2,Bachelors,559,210445
+337,Cook,Caitlin,1965-11-12,United States,California,City Of Commerce,70000,4,3,0,Partial Co,4,2400
+338,Cook,Catherine,1988-05-09,United States,California,Van Nuys,40000,0,0,2,High Schoo,0,0
+339,Davis,Cameron,1972-01-31,United States,California,Burlingame,20000,1,0,0,Graduate D,535,225663
+340,Davis,Chloe,1966-08-07,United States,Illinois,Chicago,30000,2,0,2,High Schoo,12,2820
+342,Deng,Christine,1977-08-12,United States,Washington,Yakima,60000,2,2,1,Bachelors,249,94460
+343,Diaz,Christian,1975-04-07,United States,California,San Gabriel,50000,3,3,2,Bachelors,258,119804
+344,Dominguez,Carrie,1981-10-14,United States,California,El Cajon,100000,0,5,3,High Schoo,270,138841
+345,Dominguez,Craig,1980-01-17,United States,Montana,Billings,100000,0,5,4,High Schoo,3,92
+346,Edwards,Charles,1978-10-15,United States,Florida,Clearwater,90000,2,0,0,Bachelors,9,7721
+347,Engineer,Candace,1956-12-29,United States,California,Burbank,70000,4,1,1,Bachelors,532,276466
+347,Engineer,Candace,1956-12-29,United States,Ohio,Burbank,70000,4,1,1,Bachelors,532,276466
+348,Fernandez,Cindy,1983-05-28,United States,Oregon,Corvallis,20000,0,0,2,Partial Hi,268,124758
+349,Fernandez,Carmen,1970-01-24,United States,Wisconsin,Mosinee,100000,0,3,2,Partial Co,0,0
+350,Foster,Connor,1968-12-08,United States,Oregon,Salem,70000,1,0,1,Graduate D,260,98670
+351,Garcia,Candace,1972-05-12,United States,California,Santa Cruz,10000,1,0,0,Graduate D,248,137824
+352,Goel,Casey,1978-12-15,United States,Oregon,Lebanon,80000,4,4,0,Graduate D,298,133558
+353,Goel,Cedric,1969-11-19,United States,Washington,Bellingham,70000,5,4,3,Partial Co,566,207613
+354,Gomez,Cheryl,1966-08-14,United States,California,Mill Valley,10000,1,0,0,Partial Co,204,92187
+355,Gonzalez,Cory,1958-04-21,United States,Washington,Bellevue,90000,4,1,4,High Schoo,1,2049
+356,Gonzalez,Carmen,1967-12-07,United States,Washington,Issaquah,70000,5,4,1,Graduate D,289,128693
+357,Gonzalez,Connor,1960-04-25,United States,Washington,Issaquah,50000,2,1,2,Partial Co,289,128693
+358,Gray,Caitlin,1957-10-08,United States,Arizona,Phoenix,40000,2,1,2,High Schoo,0,0
+359,Gray,Catherine,1961-05-23,United States,California,Burbank,50000,2,1,2,High Schoo,532,276466
+359,Gray,Catherine,1961-05-23,United States,Ohio,Burbank,50000,2,1,2,High Schoo,532,276466
+360,Gray,Catherine,1961-05-23,United States,California,Burbank,50000,2,1,2,High Schoo,532,276466
+360,Gray,Catherine,1961-05-23,United States,Ohio,Burbank,50000,2,1,2,High Schoo,532,276466
+361,Grey,Catherine,1961-05-23,United States,California,Burbank,50000,2,1,2,High Schoo,532,276466
+361,Grey,Catherine,1961-05-23,United States,Ohio,Burbank,50000,2,1,2,High Schoo,532,276466
+362,Guo,Colin,1986-01-25,United States,Washington,Kirkland,20000,0,0,1,Partial Hi,262,100168
+363,Hayes,Caroline,1968-06-15,United States,California,Concord,90000,2,0,1,Bachelors,559,210445
+364,He,Christy,1948-01-02,United States,Washington,Olympia,50000,3,0,2,Graduate D,258,116289
+365,Hernandez,Carolyn,1989-03-12,United States,California,Long Beach,10000,0,0,1,Partial Co,262,146801
+366,Hernandez,Craig,1976-05-26,United States,Washington,Everett,50000,0,0,0,Graduate D,237,91471
+367,Hill,Charles,1976-03-31,United States,Washington,Bothell,50000,3,3,1,Bachelors,5,1667
+368,Howard,Cole,1976-05-11,United States,Oregon,Portland,50000,0,0,0,Graduate D,259,110649
+369,Hu,Colin,1967-09-17,United States,California,Colma,50000,4,0,0,Graduate D,484,233961
+370,Hu,Clayton,1982-02-19,United States,Washington,Marysville,60000,0,0,1,Graduate D,254,118732
+371,Huang,Curtis,1987-01-02,United States,Indiana,Michigan City,10000,1,1,0,High Schoo,0,0
+372,Huang,Clayton,1962-05-19,United States,California,San Francisco,90000,4,1,2,Partial Co,131,68659
+373,Huang,Cara,1969-08-08,United States,California,Concord,80000,5,4,4,Partial Co,559,210445
+374,Jai,Caleb,1966-02-05,United States,California,Colma,40000,1,0,1,Partial Co,484,233961
+375,Jai,Cedric,1981-08-10,United States,California,San Gabriel,70000,5,0,0,Graduate D,258,119804
+376,Jai,Corey,1979-11-17,United States,Washington,Olympia,40000,1,0,0,Bachelors,258,116289
+377,Jai,Christian,1976-02-06,United States,Utah,Park City,120000,0,0,3,Graduate D,0,0
+378,Jenkins,Caroline,1970-10-18,United States,California,Beverly Hills,40000,4,3,3,High Schoo,485,202696
+379,Jenkins,Cameron,1983-02-17,United States,Washington,Lynnwood,50000,1,0,0,Graduate D,261,101892
+380,Jimenez,Carolyn,1952-05-22,United States,California,Colma,100000,2,3,3,Graduate D,484,233961
+381,Kelly,Chris,1979-10-11,United States,California,Burbank,110000,3,2,4,Bachelors,532,276466
+381,Kelly,Chris,1979-10-11,United States,Ohio,Burbank,110000,3,2,4,Bachelors,532,276466
+382,Kelly,Christina,1979-10-11,United States,California,Burbank,110000,3,2,4,Bachelors,532,276466
+382,Kelly,Christina,1979-10-11,United States,Ohio,Burbank,110000,3,2,4,Bachelors,532,276466
+383,Kumar,Christine,1968-05-25,United States,Washington,Lynnwood,40000,1,0,1,Partial Co,261,101892
+384,Lal,Christine,1975-03-08,United States,California,Beverly Hills,50000,3,3,3,Bachelors,485,202696
+385,Lal,Cedric,1981-12-05,United States,California,Concord,50000,0,0,0,Graduate D,559,210445
+386,Lal,Clayton,1973-11-24,United States,California,Modesto,10000,3,2,2,Partial Hi,0,0
+387,Lal,Colleen,1945-08-22,United States,Ohio,Cincinnati,60000,2,0,2,Graduate D,10,281
+388,Lal,Calvin,1980-03-05,United States,Washington,Bremerton,20000,2,2,1,High Schoo,494,227081
+389,Li,Christian,1976-11-01,United States,Maine,Kittery,40000,4,3,2,High Schoo,0,0
+390,Li,Candice,1965-10-06,United States,Washington,Issaquah,60000,2,1,1,Partial Co,289,128693
+391,Liu,Cara,1972-07-31,United States,Oregon,Beaverton,10000,3,2,2,Partial Hi,547,161959
+392,Long,Connor,1986-09-13,United States,California,Colma,40000,0,0,2,High Schoo,484,233961
+393,Lopez,Candace,1964-09-07,United States,California,Canoga Park,40000,1,0,1,Partial Co,4,4803
+394,Lopez,Cory,1977-02-05,United States,Oregon,Salem,50000,0,0,1,Partial Co,260,98670
+395,Lu,Clarence,1986-12-13,United States,California,Berkeley,30000,0,0,1,Partial Co,567,258138
+396,Lu,Cedric,1969-02-15,United States,California,Newport Beach,90000,1,0,1,Bachelors,230,115767
+397,Luo,Clayton,1982-02-01,United States,California,Chula Vista,40000,2,2,0,Partial Co,583,233416
+399,Luo,Cristina,1988-12-21,United States,California,Downey,20000,4,4,3,High Schoo,295,125997
+400,Ma,Clarence,1977-02-05,United States,California,Grossmont,10000,1,0,0,Bachelors,287,111776
+401,Ma,Crystal,1980-07-08,United States,Washington,Spokane,50000,1,1,0,Graduate D,227,69105
+402,Madan,Clifford,1976-09-08,United States,Washington,Marysville,40000,4,3,3,High Schoo,254,118732
+403,Martin,Cameron,1964-12-21,United States,California,Burlingame,90000,2,1,1,High Schoo,535,225663
+404,Martin,Carrie,1954-04-07,United States,Missouri,Ferguson,40000,4,0,2,High Schoo,0,0
+405,Martinez,Chloe,1973-09-30,United States,Oregon,Salem,70000,5,4,0,Graduate D,260,98670
+406,Martinez,Cindy,1968-06-10,United States,Washington,Lacey,30000,1,0,0,Graduate D,0,0
+407,Miller,Christian,1990-03-22,United States,California,Downey,10000,0,0,1,Partial Co,295,125997
+408,Nara,Colin,1977-01-14,United States,California,Colma,50000,0,0,1,Partial Co,484,233961
+409,Nara,Carly,1987-04-15,United States,Florida,Orlando,50000,0,0,2,Partial Co,0,0
+410,Nath,Corey,1976-08-12,United States,California,La Jolla,70000,5,5,3,Bachelors,265,105378
+411,Nath,Cristina,1981-12-23,United States,California,El Cajon,90000,0,0,3,Partial Hi,270,138841
+412,Navarro,Carrie,1977-05-30,United States,California,Torrance,80000,5,5,4,Bachelors,277,148429
+413,Navarro,Krista,1951-05-21,United States,New York,New Hartford,40000,2,0,2,Bachelors,0,0
+414,Nelson,Charles,1980-03-05,United States,California,Oakland,50000,1,1,0,Bachelors,251,125898
+415,Ortega,Clinton,1986-10-02,United States,California,Woodland Hills,100000,0,5,4,High Schoo,281,170277
+416,Pal,Calvin,1974-09-20,United States,California,Berkeley,30000,2,2,1,Partial Co,567,258138
+417,Pal,Colleen,1968-05-08,United States,Georgia,Clarkston,130000,2,3,4,Bachelors,2,29
+418,Pal,Carly,1973-05-11,United States,California,Torrance,60000,3,2,2,Bachelors,277,148429
+419,Pal,Carl,1985-01-02,United States,Mississippi,Biloxi,60000,0,0,3,Partial Hi,2,82
+420,Pal,Cassie,1984-12-05,United States,Washington,Puyallup,70000,5,5,2,Graduate D,265,112490
+421,Patel,Cesar,1986-02-18,United States,California,Colma,50000,0,0,1,Partial Co,484,233961
+422,Patel,Carolyn,1967-10-01,United States,Washington,Ballard,40000,2,0,1,Partial Co,186,45308
+423,Patterson,Connor,1978-05-02,United States,Texas,Irving,110000,1,1,2,Graduate D,0,0
+424,Perez,Courtney,1964-01-30,United States,California,Glendale,50000,2,1,2,Partial Co,290,118357
+425,Perez,Cindy,1961-09-10,United States,Washington,Lynnwood,90000,4,1,2,Partial Co,261,101892
+426,Peterson,Cody,1970-01-19,United States,Michigan,Port Huron,60000,1,0,1,Partial Co,0,0
+427,Powell,Caroline,1971-05-15,United States,California,Concord,100000,3,2,4,Partial Co,559,210445
+428,Rai,Carl,1985-02-09,United States,Oregon,Corvallis,10000,0,0,2,Partial Hi,268,124758
+429,Rai,Corey,1978-07-15,United States,Oregon,Oregon City,70000,5,0,0,Graduate D,226,91490
+430,Raje,Clarence,1985-01-06,United States,California,Burlingame,20000,0,0,1,Partial Co,535,225663
+431,Raje,Calvin,1976-06-16,United States,Oregon,Woodburn,50000,0,0,0,Graduate D,240,90052
+432,Raje,Cedric,1960-09-20,United States,Washington,Bellingham,50000,2,1,2,High Schoo,566,207613
+433,Raman,Clifford,1988-04-10,United States,Washington,Bremerton,30000,4,4,2,Partial Co,494,227081
+434,Ramos,Carrie,1972-12-04,United States,California,Colma,40000,1,0,1,Partial Co,484,233961
+435,Ramos,Clinton,1982-04-05,United States,Oregon,Beaverton,40000,4,4,2,Partial Co,547,161959
+436,Rana,Clifford,1983-04-17,United States,California,Colma,70000,0,0,2,Partial Co,484,233961
+437,Roberts,Courtney,1966-01-25,United States,California,Chula Vista,40000,1,0,1,Partial Co,583,233416
+438,Roberts,Charles,1977-02-08,United States,California,Santa Monica,30000,1,1,1,Bachelors,280,160427
+439,Rodriguez,Carmen,1982-04-23,United States,California,Bellflower,40000,0,0,0,Bachelors,537,302278
+440,Rodriguez,Cassandra,1977-09-10,United States,Oregon,Portland,110000,2,1,3,Graduate D,259,110649
+441,Rodriguez,Candace,1958-11-06,United States,Texas,La Marque,30000,3,0,2,Partial Co,0,0
+442,Romero,Casey,1971-03-06,United States,California,Colma,90000,2,1,1,Partial Co,484,233961
+443,Romero,Carolyn,1974-06-17,United States,Illinois,Peoria,20000,2,2,2,High Schoo,0,0
+444,Ross,Carson,1972-10-29,United States,California,Beverly Hills,60000,3,2,0,Graduate D,485,202696
+445,Ross,Cameron,1972-09-15,United States,California,Woodland Hills,90000,4,1,2,Partial Co,281,170277
+447,Sai,Carolyn,1969-01-15,United States,Maine,Kittery,80000,5,0,0,Graduate D,0,0
+448,Sai,Carmen,1980-12-09,United States,Washington,Lynnwood,130000,0,5,4,Partial Hi,261,101892
+449,Sai,Carla,1970-05-13,United States,Oregon,Lebanon,50000,1,0,1,Partial Co,298,133558
+450,Sanchez,Carmen,1978-10-07,United States,Arizona,Chandler,70000,0,0,1,Bachelors,2,2104
+451,Sanchez,Cory,1947-10-13,United States,Washington,Seattle,50000,2,0,1,Graduate D,234,75164
+452,Sara,Carla,1981-12-10,United States,Oregon,Woodburn,40000,4,4,2,Partial Co,240,90052
+453,Sara,Carolyn,1954-10-23,United States,Washington,Walla Walla,20000,4,0,2,High Schoo,265,138734
+454,Scott,Courtney,1962-12-07,United States,California,Palo Alto,20000,2,0,2,High Schoo,283,113856
+455,Serrano,Craig,1977-03-14,United States,Florida,Miami,120000,0,1,4,Bachelors,0,0
+456,Shan,Corey,1986-12-06,United States,California,Downey,10000,1,1,0,High Schoo,295,125997
+457,Sharma,Christine,1972-01-02,United States,Arizona,Surprise,70000,5,4,3,Partial Co,0,0
+458,Sharma,Christy,1955-03-02,United States,California,Colma,60000,4,0,2,Bachelors,484,233961
+459,Sharma,Colin,1979-02-07,United States,California,Santa Monica,30000,2,2,2,Partial Co,280,160427
+460,She,Christy,1985-08-14,United States,California,Colma,40000,0,0,2,High Schoo,484,233961
+461,She,Carly,1955-01-30,United States,Georgia,Atlanta,40000,4,0,2,High Schoo,0,0
+462,She,Chad,1985-09-07,United States,Washington,Kirkland,30000,0,0,1,Partial Co,262,100168
+463,Shen,Christy,1974-08-01,United States,California,Bellflower,20000,2,2,0,High Schoo,537,302278
+464,Shen,Clarence,1979-05-09,United States,California,Los Angeles,40000,0,0,0,Graduate D,240,112983
+465,Shen,Cassie,1971-04-20,United States,Washington,Redmond,40000,4,3,3,High Schoo,247,78824
+466,Simmons,Chloe,1966-09-20,United States,Oregon,Oregon City,50000,2,0,2,Partial Hi,226,91490
+467,Srini,Cory,1985-07-10,United States,Washington,Seattle,30000,0,0,2,High Schoo,234,75164
+468,Suarez,Carrie,1983-01-30,United States,Washington,Olympia,10000,0,0,2,Partial Hi,258,116289
+469,Sun,Curtis,1958-12-30,United States,California,Glendale,50000,2,1,2,Partial Co,290,118357
+470,Sun,Clarence,1974-09-22,United States,Washington,Bremerton,20000,2,2,1,High Schoo,494,227081
+471,Suri,Candace,1979-10-09,United States,Washington,Bothell,60000,1,0,0,Graduate D,5,1667
+472,Tang,Clarence,1951-08-14,United States,California,Burlingame,80000,5,0,2,Bachelors,535,225663
+473,Thomas,Chloe,1985-03-19,United States,Oregon,W. Linn,40000,0,0,2,High Schoo,225,99233
+474,Thompson,Christopher,1949-04-18,United States,California,Colma,90000,5,0,2,Bachelors,484,233961
+475,Torres,Chase,1985-08-05,United States,California,National City,70000,0,0,2,High Schoo,260,115171
+476,Torres,Carlos,1970-06-22,United States,Washington,Burien,10000,1,1,0,High Schoo,579,230359
+477,Torres,Clinton,1986-09-06,United States,Washington,Kenmore,30000,0,0,2,Partial Hi,0,0
+479,Torres,Caitlin,1979-11-06,United States,Washington,Lynnwood,50000,1,1,1,Bachelors,261,101892
+480,Verma,Carmen,1971-08-30,United States,Georgia,Mcdonough,90000,2,1,1,Partial Co,0,0
+481,Verma,Cesar,1979-09-07,United States,Montana,Billings,100000,0,5,4,Partial Hi,3,92
+482,Wang,Claudia,1982-01-05,United States,California,Lakewood,50000,1,1,0,Graduate D,229,119741
+483,Wang,Clarence,1965-10-16,United States,California,Oakland,70000,3,0,2,Partial Co,251,125898
+484,Watson,Catherine,1986-08-19,United States,Washington,Everett,60000,1,0,0,Graduate D,237,91471
+485,Williams,Cameron,1971-02-22,United States,Washington,Issaquah,50000,2,0,2,Partial Hi,289,128693
+486,Wright,Charles,1978-04-26,United States,California,Burbank,110000,1,1,3,Graduate D,532,276466
+486,Wright,Charles,1978-04-26,United States,Ohio,Burbank,110000,1,1,3,Graduate D,532,276466
+487,Wu,Candice,1966-09-20,United States,Florida,Tampa,70000,2,1,0,Partial Co,0,0
+488,Wu,Claudia,1954-03-10,United States,Oregon,Lake Oswego,80000,5,0,2,Bachelors,251,123850
+489,Xie,Christine,1981-11-21,United States,Georgia,Mcdonough,50000,1,1,0,Graduate D,0,0
+490,Xie,Cassie,1954-01-08,United States,Oregon,Milwaukie,30000,2,0,2,Partial Co,296,132017
+491,Xu,Corey,1976-01-13,United States,California,Bellflower,40000,0,0,0,Bachelors,537,302278
+492,Xu,Clarence,1986-11-30,United States,California,Coronado,50000,0,0,2,Partial Co,356,146836
+493,Xu,Christy,1970-04-19,United States,Oregon,Lebanon,40000,4,2,2,High Schoo,298,133558
+494,Xu,Christy,1974-10-03,United States,Texas,Carrollton,30000,2,2,0,Partial Co,4,71
+495,Xu,Carl,1986-10-02,United States,Washington,Everett,50000,3,3,0,Bachelors,237,91471
+496,Yang,Cara,1981-12-23,United States,California,Concord,10000,0,0,2,Partial Hi,559,210445
+497,Yang,Christy,1982-09-08,United States,Oregon,Beaverton,50000,0,0,0,Graduate D,547,161959
+498,Yang,Candice,1971-01-05,United States,Washington,Redmond,40000,4,3,3,High Schoo,247,78824
+499,Ye,Curtis,1956-05-09,United States,California,Citrus Heights,60000,4,0,2,Bachelors,4,2452
+500,Ye,Colleen,1947-03-13,United States,California,Glendale,130000,2,3,4,Bachelors,290,118357
+502,Yuan,Christy,1960-09-17,United States,Florida,Sarasota,30000,3,0,2,High Schoo,0,0
+503,Zhang,Colin,1978-01-17,United States,Washington,Yakima,70000,5,5,3,Bachelors,249,94460
+504,Zhao,Curtis,1980-09-08,United States,California,Lincoln Acres,60000,1,0,0,Graduate D,271,126762
+505,Zhao,Christy,1969-03-06,United States,Florida,Bradenton,70000,5,5,3,Graduate D,2,38
+506,Zhao,Cedric,1983-12-11,United States,Mississippi,Gulfport,110000,0,5,3,Partial Co,0,0
+507,Zhao,Cara,1985-11-25,United States,Oregon,Salem,30000,0,0,2,High Schoo,260,98670
+508,Zhu,Claudia,1969-01-15,United States,California,Chula Vista,20000,3,0,2,Partial Hi,583,233416
+509,Zhu,Curtis,1944-08-21,United States,California,Lemon Grove,40000,3,0,2,Partial Co,299,184566
+510,Zhu,Cara,1961-04-13,United States,Washington,Olympia,70000,5,2,2,Partial Hi,258,116289
+511,Aggarwal,Derek,1988-11-17,United States,California,Colma,20000,0,0,2,Partial Hi,484,233961
+512,Aggarwal,Donna,1959-08-15,United States,California,National City,50000,2,1,2,Partial Co,260,115171
+513,Aggarwal,Devon,1964-05-18,United States,Oregon,Portland,30000,1,0,1,High Schoo,259,110649
+514,Allen,Dalton,1953-04-18,United States,California,Citrus Heights,90000,5,0,2,Bachelors,4,2452
+515,Alvarez,Derrick,1984-09-16,United States,California,San Diego,50000,0,0,2,High Schoo,276,99590
+516,Anand,Devon,1947-09-21,United States,California,Concord,10000,2,0,1,Bachelors,559,210445
+517,Anand,Dawn,1965-10-06,United States,Washington,Everett,90000,2,1,1,Partial Co,237,91471
+518,Arun,Dominic,1966-08-22,United States,Washington,Kenmore,50000,1,0,1,Partial Co,0,0
+519,Bailey,Devin,1956-05-24,United States,California,Imperial Beach,50000,5,0,3,Bachelors,251,97583
+520,Barnes,Devin,1963-10-13,United States,Minnesota,Duluth,50000,2,0,2,Partial Hi,0,0
+521,Bhat,Deborah,1970-12-01,United States,California,Bell Gardens,20000,1,1,0,Partial Co,3,5920
+522,Bhat,Dustin,1969-11-21,United States,Washington,Walla Walla,40000,4,2,2,High Schoo,265,138734
+523,Blanco,Diana,1987-11-22,United States,California,Lakewood,50000,0,0,1,Partial Co,229,119741
+524,Blanco,Dwayne,1971-10-14,United States,California,Concord,10000,1,0,0,Graduate D,559,210445
+525,Cai,Dawn,1975-01-04,United States,California,Concord,90000,4,4,3,Partial Co,559,210445
+526,Cai,Damien,1984-10-29,United States,California,Daly City,20000,0,0,1,High Schoo,234,86249
+527,Cai,Darryl,1971-09-14,United States,Washington,Bremerton,10000,1,0,0,Graduate D,494,227081
+528,Castro,Dwayne,1984-05-03,United States,California,Colma,30000,0,0,1,Partial Co,484,233961
+529,Castro,Deanna,1968-12-25,United States,Wyoming,Cheyenne,90000,1,0,1,Bachelors,3,5900
+530,Chander,Deborah,1987-05-25,United States,California,Concord,20000,0,0,0,Partial Co,559,210445
+531,Chandra,Denise,1973-03-04,United States,California,Chula Vista,40000,1,0,0,Bachelors,583,233416
+532,Chandra,Douglas,1943-03-17,United States,California,City Of Commerce,90000,4,0,1,Bachelors,4,2400
+533,Coleman,Dakota,1963-01-12,United States,Oregon,Lake Oswego,90000,4,2,2,Partial Co,251,123850
+534,Cook,Devin,1982-05-11,United States,Washington,Spokane,50000,1,1,0,Graduate D,227,69105
+535,Davis,Dalton,1975-07-04,United States,Washington,Lynnwood,60000,0,0,0,Graduate D,261,101892
+536,Davis,Devin,1959-08-29,United States,Oregon,Portland,10000,2,1,3,Partial Hi,259,110649
+537,Deng,Derek,1987-03-10,United States,California,Colma,30000,0,0,2,Partial Hi,484,233961
+538,Diaz,Dwayne,1972-03-04,United States,California,Chula Vista,40000,1,0,1,Partial Co,583,233416
+539,Diaz,Diana,1982-04-23,United States,California,Burlingame,120000,0,5,4,Partial Hi,535,225663
+540,Diaz,Diane,1982-10-01,United States,Oregon,Woodburn,50000,1,0,0,Graduate D,240,90052
+541,Dominguez,Danny,1983-02-02,United States,Oregon,Oregon City,70000,0,0,2,Partial Co,226,91490
+542,Edwards,Devin,1976-03-21,United States,California,Palo Alto,90000,0,0,0,Bachelors,283,113856
+543,Engineer,Deanna,1975-11-12,United States,Washington,Edmonds,80000,5,5,3,Graduate D,272,104809
+544,Gao,Damien,1950-04-27,United States,California,Colma,130000,2,3,4,Bachelors,484,233961
+545,Garcia,Denise,1978-08-30,United States,California,Chula Vista,30000,1,0,0,Bachelors,583,233416
+546,Gil,Derrick,1967-03-09,United States,Oregon,Lake Oswego,50000,5,0,3,Bachelors,251,123850
+547,Goel,Damien,1968-09-19,United States,California,Colma,20000,2,0,1,Partial Co,484,233961
+548,Gomez,Darren,1979-09-02,United States,California,Colma,80000,4,4,1,Graduate D,484,233961
+549,Gomez,Diane,1975-11-15,United States,California,Palo Alto,110000,0,0,3,Graduate D,283,113856
+550,Gomez,Diana,1956-02-06,United States,California,Concord,60000,4,0,2,Bachelors,559,210445
+551,Gonzales,Devin,1983-12-12,United States,California,Colma,70000,5,5,3,Bachelors,484,233961
+552,Gonzales,Destiny,1961-03-05,United States,Oregon,Portland,20000,2,1,2,Partial Hi,259,110649
+553,Griffin,Dalton,1973-10-05,United States,California,Colma,50000,4,2,2,Bachelors,484,233961
+554,Gutierrez,Derrick,1978-12-05,United States,California,Colma,40000,0,0,0,Graduate D,484,233961
+555,Gutierrez,Diane,1986-09-15,United States,California,Concord,100000,0,5,3,High Schoo,559,210445
+556,Harris,Dalton,1968-08-21,United States,California,Spring Valley,70000,1,0,1,Graduate D,257,134365
+557,Hayes,Dakota,1968-08-20,United States,Washington,Bellingham,70000,2,0,1,Graduate D,566,207613
+558,Henderson,Dylan,1981-12-05,United States,Washington,Spokane,40000,4,4,2,Partial Co,227,69105
+559,Hernandez,Desiree,1984-04-17,United States,California,Colma,40000,3,3,2,Partial Co,484,233961
+560,Hernandez,Dana,1956-12-19,United States,Washington,Ballard,50000,2,1,1,Bachelors,186,45308
+561,Huang,Darryl,1962-05-14,United States,California,Chula Vista,20000,2,0,1,Partial Co,583,233416
+562,Jai,Deborah,1990-03-15,United States,California,Upland,30000,0,0,2,High Schoo,0,0
+563,Jai,Donna,1977-10-07,United States,California,San Gabriel,50000,2,2,1,Bachelors,258,119804
+564,Jimenez,Dwayne,1985-09-11,United States,Washington,Bremerton,30000,0,0,1,Partial Co,494,227081
+565,Johnson,Dylan,1982-10-20,United States,California,Colma,50000,0,0,0,Graduate D,484,233961
+566,King,Dalton,1975-10-21,United States,California,Palo Alto,50000,0,0,0,Graduate D,283,113856
+567,Kumar,Damien,1968-11-01,United States,California,Colma,50000,4,0,0,Graduate D,484,233961
+568,Kumar,Dale,1981-12-12,United States,Oregon,Oregon City,70000,4,0,0,Graduate D,226,91490
+569,Lewis,Devin,1971-02-15,United States,California,Palo Alto,60000,1,0,1,Partial Co,283,113856
+570,Liang,Dawn,1988-04-12,United States,California,Burlingame,30000,0,0,1,High Schoo,535,225663
+571,Lopez,Douglas,1955-12-11,United States,California,Gilroy,70000,5,0,2,Bachelors,0,0
+572,Lu,Dennis,1976-09-06,United States,California,Sherman Oaks,50000,0,0,1,Partial Co,0,0
+573,Luo,Derek,1987-05-23,United States,California,Coronado,40000,0,0,2,Partial Hi,356,146836
+574,Madan,Dominique,1953-09-04,United States,California,Colma,80000,5,0,2,Bachelors,484,233961
+575,Martinez,Darren,1983-11-18,United States,Florida,Altamonte Springs,30000,0,0,1,Partial Co,0,0
+576,Mehta,Darren,1973-08-05,United States,California,Los Angeles,10000,3,2,1,Partial Hi,240,112983
+577,Miller,Devin,1956-08-31,United States,California,Imperial Beach,50000,2,1,1,Partial Co,251,97583
+578,Nara,Darrell,1965-01-05,United States,California,Colma,110000,3,4,4,Partial Co,484,233961
+579,Nara,Donna,1978-04-25,United States,California,Spring Valley,40000,0,0,0,Graduate D,257,134365
+580,Nath,Devon,1963-05-19,United States,California,Colma,110000,3,4,4,Bachelors,484,233961
+581,Nath,Damien,1973-05-19,United States,California,Novato,80000,4,3,2,Partial Co,262,115640
+582,Nath,Darrell,1983-12-12,United States,Maryland,Baltimore,30000,0,0,1,Partial Co,0,0
+583,Nath,Drew,1985-03-16,United States,California,Torrance,30000,0,0,1,Partial Co,277,148429
+584,Ortega,Diane,1976-05-07,United States,California,Milpitas,30000,1,1,1,Bachelors,0,0
+585,Ortega,Derrick,1990-02-16,United States,Oregon,Milwaukie,50000,0,0,2,High Schoo,296,132017
+586,Perez,Darren,1966-10-10,United States,California,Chula Vista,50000,2,0,2,High Schoo,583,233416
+587,Peterson,Dalton,1970-05-04,United States,Washington,Everett,90000,2,1,1,High Schoo,237,91471
+588,Price,Dalton,1976-05-01,United States,California,Bellflower,30000,2,2,0,Partial Co,537,302278
+589,Rai,Dawn,1985-10-17,United States,New York,New York,50000,0,0,1,Partial Co,0,0
+590,Rai,Derek,1952-07-31,United States,Washington,Bremerton,20000,2,0,0,Partial Co,494,227081
+591,Rai,Deborah,1960-08-09,United States,Washington,Issaquah,50000,2,1,2,High Schoo,289,128693
+592,Raji,Deborah,1975-12-31,United States,Washington,Seattle,40000,0,0,0,Bachelors,234,75164
+593,Ramos,Desiree,1977-08-27,United States,Washington,Bremerton,90000,4,4,2,Partial Co,494,227081
+594,Rana,Donald,1976-04-08,United States,California,Chula Vista,10000,4,4,2,Partial Hi,583,233416
+595,Rana,Deanna,1969-09-20,United States,California,Colma,10000,1,1,0,High Schoo,484,233961
+596,Rana,Dominique,1973-05-11,United States,Texas,Baytown,20000,3,3,1,High Schoo,2,25
+597,Robinson,Daniel,1982-02-08,United States,California,Chula Vista,50000,1,1,0,Graduate D,583,233416
+598,Rodriguez,Dominique,1951-01-03,United States,Oregon,Milwaukie,70000,5,0,2,Graduate D,296,132017
+599,Rogers,Devin,1984-07-10,United States,California,Concord,60000,0,0,3,Partial Hi,559,210445
+600,Russell,Destiny,1982-12-25,United States,Washington,Sedro Woolley,50000,0,0,0,Graduate D,231,116147
+601,Sai,Denise,1956-11-07,United States,California,Chula Vista,100000,3,4,4,High Schoo,583,233416
+602,Sai,Donald,1981-08-19,United States,California,Colma,90000,0,0,3,Partial Hi,484,233961
+603,Sanchez,Deanna,1971-05-06,United States,Michigan,Novi,50000,1,0,1,Partial Co,0,0
+604,Sara,Denise,1980-01-17,United States,Texas,Carrollton,30000,2,2,0,Partial Co,4,71
+605,Scott,Devin,1982-09-22,United States,California,Chula Vista,50000,0,0,0,Graduate D,583,233416
+606,Shan,Dale,1945-01-20,United States,California,Concord,40000,3,0,2,Partial Co,559,210445
+607,Sharma,David,1952-11-17,United States,California,Chula Vista,40000,2,0,2,Bachelors,583,233416
+608,Sharma,Darrell,1971-12-17,United States,California,Newport Beach,60000,1,0,1,Partial Co,230,115767
+609,Sharma,Dale,1952-12-22,United States,Georgia,Atlanta,70000,5,0,2,Bachelors,0,0
+610,Sharma,Damien,1970-08-21,United States,Washington,Seattle,30000,4,0,0,Graduate D,234,75164
+611,She,Devon,1972-02-12,United States,Michigan,Monroe,60000,1,0,1,Bachelors,0,0
+611,She,Devon,1972-02-12,United States,Washington,Monroe,60000,1,0,1,Bachelors,0,0
+613,Shen,Donna,1980-08-02,United States,Oregon,Woodburn,50000,1,1,0,Graduate D,240,90052
+614,Shen,Darrell,1986-12-11,United States,Washington,Bellingham,40000,0,0,2,Partial Hi,566,207613
+615,Smith,Daniel,1958-11-06,United States,California,La Jolla,10000,2,1,2,High Schoo,265,105378
+616,Smith,Dylan,1958-02-16,United States,Oregon,Milwaukie,30000,3,0,2,Partial Co,296,132017
+618,Srini,Dominique,1977-06-14,United States,California,Coronado,30000,1,1,0,Bachelors,356,146836
+619,Suarez,Derrick,1987-08-11,United States,California,Santa Monica,30000,0,0,1,High Schoo,280,160427
+620,Subram,Darren,1973-08-07,United States,Idaho,Idaho Falls,50000,4,4,3,Bachelors,0,0
+621,Tang,Dustin,1966-11-30,United States,California,El Segundo,70000,2,1,0,Partial Co,0,0
+622,Tang,Darrell,1969-02-16,United States,Oregon,Portland,100000,1,1,3,Bachelors,259,110649
+623,Thomas,Destiny,1946-03-17,United States,California,Concord,40000,3,0,2,Partial Co,559,210445
+624,Thompson,David,1976-05-12,United States,Washington,Everett,50000,0,0,0,Graduate D,237,91471
+625,Verma,Dominique,1979-10-11,United States,Washington,Bothell,40000,2,0,1,Partial Co,5,1667
+626,Wang,David,1985-07-14,United States,California,Concord,40000,0,0,2,High Schoo,559,210445
+627,Wang,Damien,1971-12-31,United States,Washington,Olympia,30000,1,0,1,Partial Co,258,116289
+628,Washington,Devin,1962-10-01,United States,Missouri,Kansas City,70000,4,3,1,High Schoo,0,0
+629,White,Dylan,1969-05-22,United States,Connecticut,Hamden,40000,2,0,1,Partial Co,0,0
+630,Wu,Damien,1982-11-08,United States,California,Beverly Hills,70000,0,0,2,Partial Co,485,202696
+631,Xie,Dale,1981-12-15,United States,Oregon,Woodburn,20000,0,0,2,Partial Hi,240,90052
+632,Xu,Darrell,1986-04-21,United States,California,Concord,50000,1,1,0,Graduate D,559,210445
+633,Xu,Donna,1980-02-14,United States,California,Concord,100000,0,5,4,Partial Hi,559,210445
+634,Xu,Devon,1981-05-06,United States,Nevada,Las Vegas,80000,0,0,4,Partial Hi,0,0
+635,Xu,Dawn,1980-02-04,United States,Washington,Seattle,70000,0,0,1,Bachelors,234,75164
+636,Xu,Damien,1987-04-19,United States,California,Downey,30000,0,0,2,Partial Hi,295,125997
+637,Yang,Dylan,1970-12-09,United States,California,Chula Vista,50000,2,0,2,Partial Hi,583,233416
+638,Yang,Damien,1973-10-15,United States,California,Oakland,50000,4,4,3,Bachelors,251,125898
+639,Yuan,Devon,1976-03-31,United States,Washington,Bellingham,120000,0,0,3,Graduate D,566,207613
+640,Zeng,Damien,1971-02-04,United States,Florida,Miami,80000,5,4,3,Partial Co,0,0
+641,Zhang,David,1977-01-20,United States,California,Mill Valley,20000,1,1,1,Partial Co,204,92187
+642,Zhu,Darryl,1977-02-20,United States,California,Bellflower,20000,1,1,1,Partial Co,537,302278
+643,Aggarwal,Edwin,1976-04-12,United States,Washington,Bremerton,70000,4,0,0,Graduate D,494,227081
+644,Alexander,Emma,1977-04-05,United States,California,Redwood City,100000,1,0,2,Bachelors,228,101144
+645,Allen,Edward,1975-01-17,United States,California,Colma,90000,4,4,3,Partial Co,484,233961
+646,Alonso,Erika,1981-04-03,United States,California,Burlingame,100000,0,5,4,High Schoo,535,225663
+647,Alonso,Erik,1981-01-02,United States,California,Concord,80000,0,0,4,Partial Hi,559,210445
+648,Barnes,Emma,1957-08-05,United States,Washington,Port Orchard,30000,2,1,4,Partial Hi,227,106961
+649,Bennett,Edward,1986-04-21,United States,California,Los Angeles,30000,1,1,2,Bachelors,240,112983
+650,Blanco,Eddie,1945-03-18,United States,California,Burlingame,60000,2,0,2,Graduate D,535,225663
+651,Bryant,Eduardo,1987-12-04,United States,California,Burbank,40000,0,0,2,Partial Hi,532,276466
+651,Bryant,Eduardo,1987-12-04,United States,Ohio,Burbank,40000,0,0,2,Partial Hi,532,276466
+652,Bryant,Elijah,1982-09-24,United States,Washington,Marysville,60000,0,0,2,Partial Co,254,118732
+653,Butler,Eric,1948-12-24,United States,California,West Covina,70000,5,0,2,Graduate D,246,115931
+654,Cai,Ernest,1986-08-05,United States,Florida,Kendall,30000,0,0,2,Partial Hi,0,0
+655,Cai,Edwin,1955-01-21,United States,California,San Diego,40000,5,0,2,High Schoo,276,99590
+656,Cai,Eugene,1979-05-09,United States,Washington,Yakima,90000,1,0,0,Graduate D,249,94460
+657,Castro,Erik,1959-11-03,United States,California,Colma,30000,3,0,2,Partial Co,484,233961
+658,Chandra,Erick,1959-03-13,United States,Washington,Kelso,30000,4,0,2,High Schoo,0,0
+659,Diaz,Eddie,1975-04-23,United States,Washington,Olympia,40000,1,0,0,Bachelors,258,116289
+660,Edwards,Eduardo,1989-01-11,United States,Washington,Seattle,40000,3,3,1,Partial Co,234,75164
+661,Evans,Edward,1973-08-02,United States,Washington,Bellingham,80000,4,3,1,Partial Co,566,207613
+662,Fernandez,Edgar,1977-10-02,United States,Oregon,Oregon City,50000,2,2,1,Bachelors,226,91490
+663,Flores,Elizabeth,1977-03-10,United States,Texas,San Antonio,70000,4,3,0,Partial Co,0,0
+664,Flores,Eric,1953-08-07,United States,Washington,Tacoma,30000,5,0,2,Partial Hi,251,101862
+665,Foster,Elizabeth,1983-09-30,United States,California,Chula Vista,50000,0,0,2,High Schoo,583,233416
+666,Foster,Elijah,1962-11-11,United States,Wisconsin,Racine,50000,3,0,2,Graduate D,0,0
+667,Garcia,Evelyn,1945-08-31,United States,California,Novato,30000,2,0,2,Partial Co,262,115640
+668,Gonzalez,Elijah,1964-03-19,United States,California,Glendale,80000,3,2,1,Partial Co,290,118357
+669,Gonzalez,Emmanuel,1987-01-17,United States,Florida,Orlando,40000,0,0,2,Partial Hi,0,0
+670,Green,Eduardo,1985-03-18,United States,Oregon,Beaverton,60000,1,0,0,Graduate D,547,161959
+671,Green,Elijah,1950-01-13,United States,Washington,Ballard,60000,3,0,2,Graduate D,186,45308
+672,Guo,Erica,1948-08-04,United States,California,Daly City,20000,1,0,0,Bachelors,234,86249
+673,Hayes,Eduardo,1966-11-12,United States,California,National City,50000,2,1,2,High Schoo,260,115171
+674,Henderson,Emily,1988-11-23,United States,California,Downey,30000,0,0,2,High Schoo,295,125997
+675,Hernandez,Eric,1972-09-17,United States,Washington,Everett,80000,4,3,2,Partial Co,237,91471
+676,Hill,Eduardo,1977-05-10,United States,Washington,Tacoma,50000,2,2,1,Bachelors,251,101862
+677,Howard,Eduardo,1964-05-18,United States,Minnesota,Branch,50000,2,0,2,Partial Hi,3,91
+678,Hu,Eugene,1974-05-11,United States,Arizona,Phoenix,50000,4,0,0,Graduate D,0,0
+679,Jimenez,Erika,1971-12-18,United States,California,Chula Vista,100000,3,2,4,Partial Co,583,233416
+680,Jones,Eduardo,1976-03-20,United States,California,National City,50000,1,0,1,Partial Co,260,115171
+681,Kapoor,Ebony,1976-10-18,United States,California,Daly City,20000,1,1,1,Partial Co,234,86249
+682,Lewis,Emily,1945-03-09,United States,California,San Carlos,60000,2,0,2,Graduate D,234,114476
+683,Li,Erica,1970-05-24,United States,California,Beverly Hills,50000,1,0,1,Partial Co,485,202696
+684,Li,Ethan,1979-01-04,United States,California,Oakland,70000,5,0,0,Graduate D,251,125898
+685,Ma,Edwin,1968-10-05,United States,California,Colma,20000,2,0,1,Partial Co,484,233961
+686,Ma,Erica,1980-04-12,United States,Washington,Kirkland,20000,2,2,1,High Schoo,262,100168
+687,Ma,Ernest,1978-10-20,United States,Washington,Lynnwood,50000,2,2,0,Bachelors,261,101892
+688,Martin,Emma,1970-11-22,United States,California,Colma,40000,4,3,3,High Schoo,484,233961
+689,Mehta,Emmanuel,1972-01-23,United States,California,Colma,70000,2,1,0,Partial Co,484,233961
+690,Miller,Ethan,1982-04-12,United States,California,Visalia,70000,0,0,2,Partial Co,0,0
+691,Mitchell,Eric,1977-03-21,United States,California,Downey,30000,1,0,1,Partial Co,295,125997
+692,Moore,Eduardo,1959-08-22,United States,Washington,Bellingham,40000,2,1,2,Partial Hi,566,207613
+693,Moreno,Eddie,1946-04-06,United States,Minnesota,Duluth,60000,2,0,2,Graduate D,0,0
+694,Moreno,Erika,1989-10-21,United States,Oregon,Beaverton,10000,0,0,1,Partial Co,547,161959
+695,Moreno,Erik,1971-08-17,United States,Washington,Newport Hills,60000,1,0,1,Bachelors,0,0
+696,Morris,Evan,1982-01-16,United States,California,Bellflower,20000,1,1,1,Partial Co,537,302278
+697,Navarro,Ebony,1965-12-13,United States,California,Concord,10000,2,0,0,Partial Co,559,210445
+699,Powell,Emma,1972-12-04,United States,California,Redwood City,100000,0,2,1,Partial Co,228,101144
+700,Raman,Erick,1975-08-20,United States,California,Chula Vista,70000,4,0,0,Graduate D,583,233416
+701,Ramos,Erika,1972-01-07,United States,California,Grossmont,10000,1,0,0,Graduate D,287,111776
+702,Roberts,Evan,1978-01-03,United States,California,Concord,80000,0,0,1,Bachelors,559,210445
+703,Robinson,Edward,1979-07-26,United States,Oregon,Woodburn,50000,1,1,0,Bachelors,240,90052
+704,Sanchez,Evelyn,1978-05-07,United States,California,Redwood City,90000,0,0,1,Partial Co,228,101144
+705,Sanchez,Ebony,1973-11-29,United States,California,Palo Alto,70000,0,0,1,Bachelors,283,113856
+706,Sara,Emmanuel,1982-04-20,United States,California,Newport Beach,80000,5,5,2,Graduate D,230,115767
+707,Simmons,Edward,1984-01-01,United States,California,San Gabriel,60000,1,0,0,Graduate D,258,119804
+708,Simmons,Elijah,1955-04-18,United States,New Hampshire,Nashua,50000,5,0,2,Bachelors,0,0
+709,Smith,Elizabeth,1988-04-15,United States,Massachusetts,Wrentham,30000,0,0,1,Partial Co,0,0
+710,Smith,Emma,1969-04-18,United States,Washington,Everett,40000,2,0,1,Partial Co,237,91471
+711,Turner,Elijah,1951-10-30,United States,California,El Cajon,90000,5,0,2,Bachelors,270,138841
+712,Verma,Emmanuel,1968-08-20,United States,California,Concord,50000,4,0,0,Graduate D,559,210445
+713,Ward,Erin,1962-11-07,United States,California,West Covina,50000,3,0,2,Graduate D,246,115931
+714,Washington,Eduardo,1986-01-13,United States,California,Burbank,60000,0,0,2,Partial Co,532,276466
+714,Washington,Eduardo,1986-01-13,United States,Ohio,Burbank,60000,0,0,2,Partial Co,532,276466
+715,Washington,Ethan,1970-11-01,United States,California,West Covina,50000,2,0,2,High Schoo,246,115931
+716,Wood,Emma,1956-12-16,United States,California,Chula Vista,60000,5,0,3,Bachelors,583,233416
+717,Wright,Eduardo,1977-03-10,United States,California,Burbank,100000,1,0,2,Bachelors,532,276466
+717,Wright,Eduardo,1977-03-10,United States,Ohio,Burbank,100000,1,0,2,Bachelors,532,276466
+718,Yang,Ernest,1966-06-06,United States,Washington,Seattle,20000,1,0,0,Bachelors,234,75164
+719,Zeng,Edwin,1975-01-04,United States,California,Downey,20000,2,2,1,High Schoo,295,125997
+720,Zheng,Ernest,1986-02-21,United States,California,Chula Vista,70000,0,0,2,High Schoo,583,233416
+721,Zhou,Eugene,1947-03-19,United States,California,Lemon Grove,60000,3,0,2,Graduate D,299,184566
+722,Aggarwal,Franklin,1975-09-09,United States,Tennessee,Crossville,40000,0,0,0,Bachelors,0,0
+723,Alonso,Frank,1971-09-06,United States,Washington,Issaquah,40000,3,2,2,High Schoo,289,128693
+724,Alvarez,Felicia,1975-05-17,United States,Florida,North Miami Beach,100000,0,3,2,Partial Co,0,0
+725,Anderson,Fernando,1971-01-04,United States,Florida,Miami,70000,5,4,3,Partial Co,0,0
+726,Arun,Frederick,1981-01-10,United States,California,El Cajon,100000,0,5,4,High Schoo,270,138841
+727,Bell,Faith,1971-12-14,United States,California,Downey,20000,1,0,0,Graduate D,295,125997
+728,Bennett,Faith,1984-02-02,United States,California,Palo Alto,50000,0,0,0,Graduate D,283,113856
+729,Cai,Franklin,1969-02-04,United States,California,Santa Cruz,50000,4,0,0,Graduate D,248,137824
+730,Cooper,Faith,1961-11-15,United States,California,Colma,80000,4,1,3,High Schoo,484,233961
+731,Deng,Franklin,1985-05-19,United States,Tennessee,Nashville,10000,2,2,0,High Schoo,0,0
+732,Diaz,Francis,1971-09-25,United States,California,Lincoln Acres,40000,3,2,2,High Schoo,271,126762
+733,Fernandez,Frederick,1979-11-05,United States,California,Bellflower,40000,2,2,0,Partial Co,537,302278
+734,Foster,Fernando,1966-11-07,United States,Oregon,W. Linn,60000,2,1,1,Partial Co,225,99233
+735,Garcia,Fernando,1978-12-17,United States,Rhode Island,West Kingston,60000,1,0,0,Graduate D,0,0
+736,Guo,Franklin,1988-05-09,United States,Washington,Edmonds,70000,0,0,2,Partial Co,272,104809
+737,Henderson,Fernando,1977-12-20,United States,California,Concord,110000,2,1,3,Graduate D,559,210445
+738,Hernandez,Felicia,1974-02-10,United States,California,Chula Vista,60000,4,4,3,Bachelors,583,233416
+739,Jones,Fernando,1958-07-27,United States,Washington,Puyallup,40000,2,1,2,High Schoo,265,112490
+740,Kapoor,Frederick,1971-06-03,United States,Illinois,Wood Dale,10000,1,0,0,Bachelors,0,0
+741,Kumar,Franklin,1976-08-18,United States,California,Colma,70000,5,5,3,Bachelors,484,233961
+742,Liang,Franklin,1982-02-19,United States,Oregon,Lake Oswego,110000,0,5,4,High Schoo,251,123850
+743,Lopez,Frederick,1985-01-06,United States,California,Colma,20000,0,0,1,High Schoo,484,233961
+744,Lu,Franklin,1974-07-28,United States,Washington,Sequim,70000,5,5,4,Bachelors,0,0
+745,Malhotra,Francisco,1971-01-21,United States,California,Eureka,50000,1,0,1,Partial Co,0,0
+746,Martin,Francis,1985-09-07,United States,Oregon,Oregon City,70000,4,0,0,Graduate D,226,91490
+747,Mehta,Frederick,1978-04-22,United States,California,Bellflower,10000,2,2,1,High Schoo,537,302278
+748,Morris,Faith,1985-09-18,United States,California,Downey,10000,0,0,2,Partial Hi,295,125997
+749,Munoz,Francis,1979-03-26,United States,Washington,Burien,20000,0,0,1,Partial Co,579,230359
+750,Nara,Franklin,1971-05-21,United States,California,Fontana,60000,1,0,1,Partial Co,0,0
+751,Ortega,Frank,1971-05-19,United States,California,La Jolla,50000,1,0,1,Partial Co,265,105378
+752,Parker,Fernando,1967-10-15,United States,California,Long Beach,40000,2,0,1,Partial Co,262,146801
+753,Powell,Fernando,1965-08-13,United States,Oregon,Salem,50000,2,0,2,Partial Hi,260,98670
+754,Richardson,Faith,1989-10-23,United States,California,Concord,30000,0,0,2,High Schoo,559,210445
+755,Rivera,Faith,1977-04-18,United States,California,Coronado,30000,1,1,1,Bachelors,356,146836
+756,Roberts,Fernando,1956-01-31,United States,Washington,Marysville,50000,5,0,3,Bachelors,254,118732
+757,Rubio,Francis,1972-09-17,United States,California,Concord,70000,0,0,2,Bachelors,559,210445
+758,Sanders,Faith,1962-08-09,United States,California,Colma,70000,4,3,1,High Schoo,484,233961
+759,Serrano,Felicia,1978-04-26,United States,Michigan,Southfield,90000,4,4,2,Partial Co,0,0
+760,Simmons,Fernando,1973-03-21,United States,Washington,Marysville,60000,3,2,0,Graduate D,254,118732
+761,White,Fernando,1972-12-20,United States,California,Downey,20000,4,4,1,High Schoo,295,125997
+762,Wu,Franklin,1974-07-10,United States,Washington,Lynnwood,70000,0,0,1,Bachelors,261,101892
+763,Young,Fernando,1969-12-07,United States,Washington,Everett,100000,0,3,2,Partial Co,237,91471
+764,Zeng,Franklin,1974-05-17,United States,Texas,Austin,30000,1,1,2,Bachelors,0,0
+765,Allen,Gabrielle,1967-12-18,United States,Connecticut,Westport,30000,1,0,0,Graduate D,0,0
+766,Alvarez,Gerald,1966-06-13,United States,Georgia,Marietta,90000,2,1,1,Partial Co,0,0
+767,Bailey,Gabrielle,1978-02-22,United States,Oregon,Milwaukie,80000,4,3,0,Bachelors,296,132017
+768,Blanco,Gerald,1958-06-08,United States,Washington,Tacoma,100000,3,4,4,Partial Co,251,101862
+769,Brooks,Gabriella,1968-10-16,United States,Washington,Wenatchee,60000,4,3,0,Bachelors,0,0
+770,Chande,Gilbert,1975-02-10,United States,California,Burlingame,20000,1,1,0,Partial Co,535,225663
+771,Chande,Grant,1979-03-08,United States,California,Colma,50000,2,2,0,Bachelors,484,233961
+772,Chander,Gilbert,1948-06-03,United States,California,Lemon Grove,70000,5,0,2,Graduate D,299,184566
+773,Deng,Gregory,1963-05-10,United States,Oregon,Lake Oswego,70000,4,3,1,Partial Co,251,123850
+774,Edwards,Gabriel,1972-03-30,United States,California,Colma,30000,1,0,1,Partial Co,484,233961
+775,Engineer,Geoffrey,1989-10-07,United States,California,Baldwin Park,10000,0,0,1,Partial Co,0,0
+776,Fernandez,Gerald,1980-05-19,United States,California,Concord,50000,0,0,0,Graduate D,559,210445
+777,Flores,Gavin,1962-03-02,United States,California,National City,60000,2,1,2,High Schoo,260,115171
+778,Flores,Gabrielle,1955-06-22,United States,Oregon,W. Linn,30000,5,0,4,Partial Hi,225,99233
+779,Foster,Grace,1979-01-23,United States,Washington,Burien,50000,0,0,0,Graduate D,579,230359
+780,Foster,Gavin,1967-11-01,United States,Washington,Issaquah,60000,3,2,1,Bachelors,289,128693
+781,Garcia,Gerald,1983-03-02,United States,California,Santa Cruz,50000,1,0,0,Graduate D,248,137824
+782,Gomez,Gloria,1987-06-01,United States,California,Colma,40000,0,0,2,Partial Hi,484,233961
+783,Gomez,Gina,1980-08-19,United States,California,San Francisco,110000,0,5,4,Partial Hi,131,68659
+784,Hayes,Gabriel,1979-05-19,United States,Washington,Bellevue,70000,5,5,2,Graduate D,1,2049
+785,He,Glenn,1964-01-30,United States,California,San Diego,50000,2,0,2,Partial Co,276,99590
+786,Henderson,Gabriel,1979-07-24,United States,North Carolina,Winston-Salem,50000,4,0,0,Graduate D,0,0
+787,Hernandez,Gloria,1976-02-01,United States,California,Camarillo,50000,0,0,0,Graduate D,4,1286
+788,Hill,Gabrielle,1990-02-16,United States,California,Concord,60000,0,0,3,Partial Hi,559,210445
+789,Jimenez,Gloria,1968-02-17,United States,California,El Segundo,130000,0,0,4,Graduate D,0,0
+790,Lal,Gregory,1957-01-16,United States,California,Concord,30000,2,0,2,Partial Co,559,210445
+791,Lin,Gilbert,1989-12-25,United States,Oregon,Lebanon,30000,0,0,2,High Schoo,298,133558
+792,Lu,Gilbert,1969-09-17,United States,California,Chula Vista,70000,5,4,3,Partial Co,583,233416
+793,Luo,Grant,1989-08-17,United States,Washington,Olympia,10000,0,0,1,Partial Co,258,116289
+794,Malhotra,George,1970-10-31,United States,California,Santa Cruz,10000,1,0,0,Bachelors,248,137824
+795,Mehta,Geoffrey,1947-10-21,United States,California,Colma,120000,2,4,3,Graduate D,484,233961
+796,Moreno,Gloria,1952-03-09,United States,California,Colma,50000,2,0,1,Graduate D,484,233961
+797,Munoz,Gina,1978-07-18,United States,Washington,Bellingham,70000,0,0,2,Bachelors,566,207613
+798,Nelson,Gabrielle,1950-05-06,United States,California,Concord,90000,5,0,2,Bachelors,559,210445
+799,Ortega,Gina,1973-12-23,United States,California,Los Angeles,40000,1,0,0,Bachelors,240,112983
+800,Phillips,Gabrielle,1985-04-16,United States,California,Colma,60000,0,0,3,Partial Hi,484,233961
+801,Prasad,Geoffrey,1978-05-04,United States,California,Berkeley,60000,2,2,1,Bachelors,567,258138
+802,Ramos,Gina,1962-04-11,United States,California,Chula Vista,70000,5,2,2,Partial Hi,583,233416
+803,Richardson,Gabrielle,1964-01-08,United States,California,Chula Vista,100000,3,4,3,High Schoo,583,233416
+804,Robinson,Grace,1950-10-18,United States,Florida,Orlando,50000,4,0,2,Bachelors,0,0
+805,Rogers,Gabriella,1974-11-07,United States,California,Berkeley,50000,3,3,2,Bachelors,567,258138
+806,Rogers,Grace,1986-05-23,United States,Virginia,Falls Church,50000,0,0,1,Partial Co,0,0
+807,Rubio,Gina,1957-08-02,United States,Washington,Chehalis,40000,2,1,2,High Schoo,1,4
+808,Sai,Geoffrey,1967-10-01,United States,Washington,Marysville,30000,3,0,2,High Schoo,254,118732
+809,Sanchez,Gabrielle,1985-04-23,United States,California,Coronado,30000,0,0,1,Partial Co,356,146836
+810,Sanders,Grace,1933-04-16,United States,Washington,Burien,20000,2,0,1,Partial Co,579,230359
+811,Sanz,Gary,1986-07-16,United States,California,San Carlos,40000,0,0,2,Partial Hi,234,114476
+812,Sharma,Gregory,1981-03-24,United States,Washington,Bellingham,110000,0,0,3,Graduate D,566,207613
+813,Srini,Geoffrey,1989-11-15,United States,California,Chula Vista,20000,0,0,2,Partial Hi,583,233416
+814,Suarez,Gary,1976-11-23,United States,California,Mill Valley,30000,1,1,1,Bachelors,204,92187
+815,Suarez,Gerald,1973-03-13,United States,Washington,Bremerton,40000,1,0,0,Bachelors,494,227081
+816,Suarez,Gloria,1975-08-02,United States,Washington,Everett,50000,3,3,0,Bachelors,237,91471
+817,Torres,Gary,1973-11-20,United States,Massachusetts,Norwood,40000,1,0,0,Bachelors,0,0
+818,Wang,Gilbert,1988-11-23,United States,California,Colma,20000,0,0,2,Partial Hi,484,233961
+819,Wu,Gilbert,1974-12-07,United States,Illinois,Norridge,20000,2,2,1,High Schoo,0,0
+820,Yang,Glenn,1956-06-04,United States,Washington,Everett,80000,5,0,2,Partial Co,237,91471
+821,Yuan,Gilbert,1985-11-08,United States,Illinois,Chicago,10000,0,0,2,High Schoo,12,2820
+822,Alexander,Hunter,1975-05-03,United States,California,Colma,50000,3,3,2,Bachelors,484,233961
+823,Alvarez,Hector,1966-09-16,United States,Washington,Lynnwood,110000,2,4,4,Partial Co,261,101892
+824,Baker,Haley,1985-01-19,United States,California,Camarillo,40000,3,3,0,Partial Co,4,1286
+825,Bell,Hailey,1955-12-15,United States,California,Concord,60000,5,0,3,Bachelors,559,210445
+826,Bennett,Haley,1969-05-16,United States,Washington,Everett,40000,2,0,1,Partial Co,237,91471
+827,Dominguez,Hector,1957-03-03,United States,Georgia,Augusta,50000,2,1,1,Partial Co,0,0
+828,Engineer,Harold,1987-11-17,United States,California,Concord,30000,0,0,1,High Schoo,559,210445
+829,Gonzalez,Holly,1947-10-30,United States,California,Colma,120000,2,4,3,Graduate D,484,233961
+830,Gonzalez,Harold,1975-11-30,United States,California,Downey,10000,4,4,1,Partial Hi,295,125997
+831,Green,Haley,1962-09-20,United States,Oregon,Lake Oswego,80000,4,2,2,Partial Co,251,123850
+832,Green,Hunter,1962-05-21,United States,Texas,Houston,10000,3,0,2,Partial Co,0,0
+833,Guo,Heather,1973-02-21,United States,Oregon,Oregon City,50000,4,2,2,Bachelors,226,91490
+834,Hall,Hailey,1966-11-15,United States,Ohio,North Randall,50000,2,0,2,Partial Hi,0,0
+835,Harris,Hunter,1986-10-29,United States,Washington,Everett,40000,0,0,2,High Schoo,237,91471
+836,Hughes,Hannah,1989-12-30,United States,California,Downey,30000,0,0,2,High Schoo,295,125997
+837,Kapoor,Holly,1982-04-03,United States,Washington,Redmond,70000,5,5,3,Bachelors,247,78824
+838,Kelly,Hailey,1966-10-24,United States,California,Concord,50000,1,0,1,Partial Co,559,210445
+839,Liu,Heather,1976-08-10,United States,California,Lakewood,120000,0,1,4,Bachelors,229,119741
+840,Madan,Holly,1978-10-09,United States,California,Spring Valley,10000,2,2,0,High Schoo,257,134365
+841,Madan,Heidi,1971-04-03,United States,New York,Clay,60000,1,0,1,Partial Co,2,1735
+842,Malhotra,Henry,1985-03-18,United States,Washington,Puyallup,50000,0,0,2,Partial Co,265,112490
+843,Martin,Hunter,1988-04-01,United States,Arizona,Mesa,40000,0,0,2,High Schoo,0,0
+844,Martin,Hannah,1987-03-08,United States,Massachusetts,Saugus,30000,0,0,1,Partial Co,0,0
+845,Miller,Hannah,1977-11-01,United States,California,Colma,90000,4,4,2,Partial Co,484,233961
+846,Patel,Holly,1949-04-05,United States,Ohio,Cincinnati,60000,3,0,2,Graduate D,10,281
+847,Perez,Haley,1967-09-30,United States,Michigan,Monroe,60000,1,0,1,Bachelors,0,0
+847,Perez,Haley,1967-09-30,United States,Washington,Monroe,60000,1,0,1,Bachelors,0,0
+848,Peterson,Haley,1960-12-13,United States,Washington,Puyallup,50000,2,1,2,High Schoo,265,112490
+849,Powell,Hailey,1975-12-18,United States,California,San Gabriel,50000,3,3,0,Bachelors,258,119804
+850,Prasad,Holly,1963-09-10,United States,Washington,Lynnwood,30000,1,0,1,High Schoo,261,101892
+851,Reed,Haley,1978-12-17,United States,Tennessee,Memphis,20000,1,0,0,Bachelors,0,0
+852,Roberts,Haley,1974-09-20,United States,California,Grossmont,70000,2,0,1,Graduate D,287,111776
+853,Rodriguez,Henry,1965-09-13,United States,California,City Of Commerce,110000,3,4,4,Partial Co,4,2400
+854,Rodriguez,Holly,1986-12-19,United States,California,Santa Cruz,10000,0,0,2,High Schoo,248,137824
+855,Rubio,Hector,1984-04-06,United States,California,Concord,40000,3,3,2,Partial Co,559,210445
+856,Sai,Henry,1978-03-26,United States,California,Colma,10000,3,3,0,High Schoo,484,233961
+857,Sanchez,Hailey,1976-05-08,United States,California,Chula Vista,70000,4,0,0,Graduate D,583,233416
+858,Sara,Holly,1988-03-19,United States,Oregon,Beaverton,30000,0,0,1,High Schoo,547,161959
+859,Srini,Harold,1980-04-05,United States,Texas,Houston,30000,0,0,0,Bachelors,0,0
+860,Suri,Harold,1970-11-01,United States,California,Concord,40000,4,3,3,High Schoo,559,210445
+861,Taylor,Hannah,1979-04-18,United States,California,Burlingame,50000,0,0,0,Graduate D,535,225663
+862,Verma,Harold,1964-02-22,United States,California,Downey,130000,3,4,4,Partial Co,295,125997
+863,Watson,Haley,1979-01-14,United States,South Dakota,Denby,30000,1,1,2,Bachelors,0,0
+864,Wright,Hailey,1968-05-08,United States,California,Bellflower,50000,4,0,0,Graduate D,537,302278
+865,Ye,Heather,1962-12-07,United States,California,Colma,30000,2,0,2,Partial Co,484,233961
+866,Arun,Ivan,1971-01-16,United States,Florida,Miami,80000,5,4,3,Partial Co,0,0
+867,Baker,Isaac,1975-05-20,United States,Washington,Olympia,60000,0,0,1,Graduate D,258,116289
+868,Butler,Ian,1962-08-27,United States,California,Irvine,80000,4,2,2,Partial Co,0,0
+869,Carter,Ian,1979-01-22,United States,Washington,Lynnwood,50000,2,2,0,Bachelors,261,101892
+870,Chandra,Ivan,1983-04-08,United States,California,Coronado,20000,0,0,2,Partial Hi,356,146836
+871,Cook,Isaiah,1974-01-02,United States,Washington,Washougal,60000,5,4,0,Bachelors,0,0
+872,Cooper,Isabella,1948-10-24,United States,California,San Carlos,60000,3,0,2,Graduate D,234,114476
+873,Cooper,Isaiah,1976-05-01,United States,Oregon,Beaverton,50000,0,0,0,Graduate D,547,161959
+874,Evans,Ian,1962-05-17,United States,Alabama,Huntsville,30000,3,0,2,High Schoo,0,0
+875,Garcia,Ian,1928-09-08,United States,California,Los Angeles,10000,3,0,2,Bachelors,240,112983
+876,Gonzales,Isabelle,1980-08-01,United States,California,Colma,10000,0,0,2,Partial Hi,484,233961
+877,Griffin,Isabel,1968-09-03,United States,Texas,San Antonio,60000,4,3,0,Bachelors,0,0
+879,Hayes,Isabelle,1967-04-05,United States,Illinois,Chicago,30000,2,0,2,High Schoo,12,2820
+880,Hernandez,Ian,1982-01-07,United States,California,Concord,60000,1,0,0,Graduate D,559,210445
+881,Hill,Ian,1975-05-17,United States,Washington,Everett,60000,0,0,0,Graduate D,237,91471
+882,Hughes,Isabel,1940-12-06,United States,California,Colma,20000,2,0,1,Partial Co,484,233961
+883,Jackson,Ian,1946-10-20,United States,Washington,Kirkland,10000,2,0,1,Bachelors,262,100168
+884,Jenkins,Isabelle,1983-07-23,United States,California,Colma,30000,0,0,1,Partial Co,484,233961
+885,Jenkins,Isabella,1981-01-01,United States,Washington,Bothell,50000,1,0,0,Graduate D,5,1667
+886,Kelly,Isaiah,1968-09-30,United States,California,Long Beach,50000,4,0,0,Graduate D,262,146801
+887,Madan,Ivan,1969-05-25,United States,California,Downey,20000,2,0,1,Partial Co,295,125997
+888,Miller,Isabella,1988-01-10,United States,Washington,Issaquah,50000,0,0,1,Partial Co,289,128693
+889,Nelson,Ian,1980-08-23,United States,California,Orange,30000,0,0,1,High Schoo,0,0
+890,Parker,Ian,1975-08-15,United States,Connecticut,East Haven,50000,0,0,0,Graduate D,0,0
+891,Patel,Ivan,1980-01-16,United States,Washington,Burien,120000,0,5,4,Partial Hi,579,230359
+892,Patterson,Isabella,1959-09-22,United States,California,Colma,110000,4,5,2,Partial Co,484,233961
+893,Powell,Isabelle,1987-06-16,United States,Washington,Marysville,50000,0,0,2,Partial Co,254,118732
+894,Ramirez,Isabella,1989-08-23,United States,California,Santa Monica,20000,0,0,2,Partial Hi,280,160427
+895,Rivera,Isabella,1977-05-31,United States,Washington,Everett,50000,2,2,1,Bachelors,237,91471
+896,Roberts,Isaac,1956-10-31,United States,California,Colma,60000,5,0,3,Bachelors,484,233961
+897,Sanchez,Ivan,1985-05-09,United States,California,Colma,20000,0,0,1,High Schoo,484,233961
+898,Srini,Ivan,1989-01-11,United States,California,Lakewood,50000,0,0,1,Partial Co,229,119741
+899,Stewart,Isaac,1981-09-22,United States,California,Chula Vista,50000,1,1,0,Graduate D,583,233416
+900,Taylor,Ian,1964-08-15,United States,Oregon,Portland,30000,1,0,2,High Schoo,259,110649
+901,Thompson,Ian,1981-05-12,United States,Rhode Island,Warwick,60000,1,0,0,Graduate D,0,0
+902,Torres,Isaac,1983-01-30,United States,Washington,Bremerton,110000,1,1,3,Graduate D,494,227081
+903,Turner,Ian,1974-11-01,United States,California,Colma,30000,2,2,1,Partial Co,484,233961
+904,Turner,Isabella,1987-11-22,United States,California,Lakewood,50000,0,0,1,Partial Co,229,119741
+905,Washington,Isabel,1949-03-30,United States,Washington,Olympia,50000,3,0,2,Graduate D,258,116289
+906,Wilson,Isabella,1943-01-31,United States,California,Chula Vista,50000,2,0,2,Graduate D,583,233416
+907,Alexander,Jordyn,1979-02-01,United States,Texas,Houston,30000,0,0,0,Bachelors,0,0
+908,Allen,Julia,1982-04-13,United States,California,Beverly Hills,60000,0,0,1,Graduate D,485,202696
+909,Alonso,Javier,1980-10-31,United States,California,Colma,90000,0,0,4,Partial Hi,484,233961
+910,Alvarez,Jerome,1980-05-01,United States,California,Bellflower,100000,0,5,4,High Schoo,537,302278
+911,Alvarez,Jacquelyn,1987-12-24,United States,Washington,Bremerton,20000,0,0,1,High Schoo,494,227081
+912,Anand,Jon,1957-08-05,United States,California,Chula Vista,90000,4,1,4,Partial Hi,583,233416
+913,Arun,Joe,1951-03-28,United States,Washington,Port Orchard,50000,3,0,2,Bachelors,227,106961
+914,Baker,Jason,1975-11-22,United States,North Carolina,Rocky Mount,60000,0,0,0,Graduate D,0,0
+916,Baker,Jordan,1990-02-01,United States,Washington,Kenmore,50000,0,0,1,Partial Co,0,0
+917,Bennett,Jasmine,1973-10-16,United States,Texas,Cedar Park,40000,1,0,0,Bachelors,3,93
+918,Bhat,Johnny,1984-01-02,United States,California,Woodland Hills,80000,0,0,3,High Schoo,281,170277
+919,Blanco,Joy,1976-09-13,United States,California,Redwood City,120000,0,1,4,Bachelors,228,101144
+920,Blanco,Jonathon,1988-03-19,United States,California,Lakewood,50000,0,0,1,Partial Co,229,119741
+921,Brown,Jeremiah,1980-10-14,United States,Washington,Sedro Woolley,60000,1,0,0,Graduate D,231,116147
+922,Bryant,Jacqueline,1980-05-23,United States,Washington,Ballard,60000,1,0,0,Graduate D,186,45308
+923,Butler,Jocelyn,1977-03-09,United States,California,Mill Valley,10000,3,3,0,High Schoo,204,92187
+924,Campbell,Jose,1972-10-18,United States,Washington,Marysville,60000,3,2,0,Graduate D,254,118732
+926,Castro,Javier,1979-07-24,United States,Oregon,Salem,70000,0,0,1,Bachelors,260,98670
+927,Chande,Julie,1980-05-26,United States,California,Mill Valley,30000,0,0,0,Bachelors,204,92187
+928,Chandra,Jillian,1988-10-31,United States,Washington,Tacoma,90000,0,0,3,High Schoo,251,101862
+929,Chen,Jose,1982-02-22,United States,California,Colma,30000,0,0,1,High Schoo,484,233961
+930,Clark,Julia,1966-04-18,United States,Washington,Walla Walla,50000,2,0,2,High Schoo,265,138734
+931,Coleman,Jeremiah,1989-03-22,United States,New York,Melville,30000,0,0,2,Partial Hi,0,0
+932,Collins,Jesse,1970-07-20,United States,California,Glendale,70000,4,3,0,High Schoo,290,118357
+933,Cook,Julia,1977-02-05,United States,Washington,Burien,30000,5,0,0,Graduate D,579,230359
+934,Cooper,Jared,1986-10-29,United States,California,Burlingame,110000,0,5,4,High Schoo,535,225663
+935,Cooper,Jasmine,1963-08-14,United States,Oregon,W. Linn,50000,2,1,2,Partial Co,225,99233
+936,Cooper,Jesse,1988-10-31,United States,Washington,Kirkland,10000,1,1,0,High Schoo,262,100168
+937,Deng,Jaclyn,1977-04-05,United States,Oregon,Beaverton,30000,1,1,0,Bachelors,547,161959
+938,Deng,Jon,1969-06-16,United States,Washington,Ballard,40000,2,0,1,Partial Co,186,45308
+939,Deng,Jenny,1971-09-04,United States,Washington,Bellingham,50000,1,0,1,Bachelors,566,207613
+940,Diaz,Joy,1977-09-11,United States,California,Colma,30000,1,0,0,Bachelors,484,233961
+941,Dominguez,Jonathon,1976-02-09,United States,Michigan,Monroe,90000,2,0,0,Bachelors,0,0
+941,Dominguez,Jonathon,1976-02-09,United States,Washington,Monroe,90000,2,0,0,Bachelors,0,0
+942,Engineer,Jillian,1955-08-16,United Kingdom,England,Birmingham,30000,2,0,2,Partial Co,121,53596
+942,Engineer,Jillian,1955-08-16,United States,Alabama,Birmingham,30000,2,0,2,Partial Co,121,53596
+944,Flores,Jennifer,1954-04-21,United States,California,Colma,50000,4,0,2,Bachelors,484,233961
+945,Flores,Jackson,1984-03-18,United States,California,Concord,40000,3,3,1,Partial Co,559,210445
+946,Foster,Jeremiah,1961-05-11,United States,Georgia,Columbus,80000,5,2,2,High Schoo,7,1694
+946,Foster,Jeremiah,1961-05-11,United States,Ohio,Columbus,80000,5,2,2,High Schoo,7,1694
+947,Foster,Jordyn,1985-02-18,United States,Washington,Marysville,50000,0,0,2,Partial Co,254,118732
+948,Foster,Julian,1968-10-21,United States,Washington,Lynnwood,40000,2,0,1,Partial Co,261,101892
+949,Foster,James,1974-07-11,United States,Washington,Woodinville,70000,2,0,1,Graduate D,0,0
+950,Gao,Jenny,1971-11-24,United States,California,Grossmont,30000,5,0,0,Graduate D,287,111776
+951,Gao,Jeffery,1975-11-14,United States,Washington,Bremerton,40000,0,0,0,Bachelors,494,227081
+952,Garcia,Jacob,1983-03-21,United States,California,Concord,80000,0,0,1,Bachelors,559,210445
+953,Garcia,Joe,1986-02-07,United States,Texas,College Station,20000,0,0,1,Partial Hi,6,1597
+954,Garcia,Jarrod,1974-07-09,United States,Washington,Bellingham,60000,3,3,1,Bachelors,566,207613
+955,Garcia,Johnathan,1974-10-12,United States,Washington,Everett,90000,4,4,3,Partial Co,237,91471
+956,Gil,Jessie,1971-11-08,United States,California,Burbank,60000,1,0,1,Bachelors,532,276466
+956,Gil,Jessie,1971-11-08,United States,Ohio,Burbank,60000,1,0,1,Bachelors,532,276466
+957,Gil,Jamie,1980-12-16,United States,California,Berkeley,50000,1,1,0,Graduate D,567,258138
+958,Gil,Joy,1970-02-10,United States,California,Spring Valley,30000,3,0,0,Bachelors,257,134365
+959,Goel,Jerry,1976-02-06,United States,California,Santa Ana,40000,1,0,1,Partial Co,0,0
+960,Goel,Jaclyn,1964-12-05,United States,Washington,Burien,10000,2,0,1,Partial Co,579,230359
+961,Gomez,Jaime,1952-10-16,United States,Oregon,W. Linn,60000,3,0,2,Graduate D,225,99233
+962,Gonzales,Julian,1976-02-05,United States,California,San Gabriel,60000,0,0,0,Graduate D,258,119804
+963,Gonzalez,Jonathan,1974-09-10,United States,Washington,Olympia,20000,2,2,2,High Schoo,258,116289
+964,Gray,Julia,1967-10-15,United States,California,West Covina,50000,2,1,3,Partial Hi,246,115931
+965,Gray,Jennifer,1978-04-10,United States,New York,Valley Stream,90000,4,4,2,Partial Co,0,0
+966,Gray,Jade,1974-02-08,United States,Washington,Issaquah,50000,4,2,2,Bachelors,289,128693
+967,Griffin,Jackson,1978-12-21,United States,Washington,Burien,40000,0,0,0,Graduate D,579,230359
+968,Hall,Jennifer,1970-07-27,United States,Utah,Ogden,60000,1,0,1,Bachelors,0,0
+969,Hayes,Jordyn,1951-06-24,United States,California,Concord,70000,5,0,2,Bachelors,559,210445
+970,Hayes,Jordan,1975-11-25,United States,California,Sand City,50000,0,0,0,Graduate D,0,0
+971,Henderson,Jennifer,1989-03-26,United States,California,Chula Vista,20000,4,4,2,High Schoo,583,233416
+972,Henderson,Jason,1973-12-15,United States,California,Colma,50000,4,2,2,Bachelors,484,233961
+973,Hernandez,Janet,1966-10-21,United States,California,Colma,70000,2,1,0,Partial Co,484,233961
+974,Hernandez,Jason,1978-05-07,United States,Oregon,W. Linn,80000,0,0,1,Bachelors,225,99233
+975,Hill,Jesse,1959-11-12,United States,California,National City,40000,2,1,3,Partial Hi,260,115171
+976,Howard,Jasmine,1969-01-30,United States,California,Chula Vista,40000,3,0,0,Graduate D,583,233416
+977,Hu,Jaclyn,1969-01-03,United States,Tennessee,Millington,10000,1,1,1,High Schoo,0,0
+978,Hughes,Jason,1949-08-11,United States,Oregon,Beaverton,10000,2,0,1,Bachelors,547,161959
+979,Jackson,Jacob,1985-04-10,United States,California,Santa Monica,30000,0,0,1,Partial Co,280,160427
+980,Jai,Jenny,1978-06-07,United States,Florida,Miami,110000,1,1,3,Graduate D,0,0
+981,Jai,Jason,1973-09-22,United States,Texas,Baytown,30000,1,1,2,Bachelors,2,25
+982,Jimenez,Jesus,1967-01-23,United States,Virginia,Newport News,130000,3,4,3,Partial Co,0,0
+983,Jimenez,Jay,1964-12-16,United States,California,Downey,20000,1,0,0,Bachelors,295,125997
+984,Johnson,Justin,1985-03-31,United States,California,Chula Vista,50000,0,0,2,High Schoo,583,233416
+985,Jones,Jonathan,1988-11-29,United States,Oregon,Corvallis,20000,4,4,3,High Schoo,268,124758
+986,Jones,Jacob,1978-12-18,United States,Oregon,Oregon City,60000,2,0,0,Graduate D,226,91490
+987,Kelly,Jeremiah,1981-10-31,United States,California,Norwalk,80000,0,0,1,Bachelors,0,0
+988,Kelly,Jada,1954-07-19,United States,Washington,Olympia,60000,3,1,3,Partial Hi,258,116289
+989,King,James,1981-11-19,United States,Montana,Great Falls,50000,1,1,0,Graduate D,0,0
+990,Kumar,Jon,1970-08-21,United States,California,Colma,30000,4,0,0,Graduate D,484,233961
+991,Kumar,Jonathan,1977-01-13,United States,Washington,Bellingham,80000,5,5,4,Bachelors,566,207613
+992,Lal,Jason,1979-03-26,United States,North Carolina,Charlotte,60000,1,0,0,Graduate D,2,7
+993,Lal,Jaime,1962-04-15,United States,Washington,Olympia,120000,4,5,3,Bachelors,258,116289
+994,Li,Jessie,1984-04-06,United States,California,Chula Vista,20000,0,0,1,Partial Co,583,233416
+995,Liang,Jake,1983-04-19,United States,California,Concord,90000,0,0,3,High Schoo,559,210445
+996,Lin,Jessie,1973-08-07,United States,California,Beverly Hills,50000,4,4,3,Bachelors,485,202696
+997,Lopez,Joel,1972-08-31,United States,California,Torrance,30000,2,2,2,Partial Co,277,148429
+998,Lopez,Jarrod,1979-11-11,United States,California,Concord,90000,2,0,0,Bachelors,559,210445
+999,Lopez,Johnathan,1960-05-26,United States,Washington,Marysville,50000,2,1,2,High Schoo,254,118732
+1000,Lu,Jessie,1987-12-03,United States,California,Downey,10000,0,0,1,Partial Co,295,125997
+1001,Lu,Jake,1981-07-26,United States,California,El Cajon,100000,0,5,3,High Schoo,270,138841
+1002,Malhotra,Jermaine,1977-12-22,United States,Kentucky,Campbellsville,30000,1,0,0,Bachelors,5,216
+1003,Martin,Jacob,1979-11-30,United States,California,San Ramon,40000,2,2,2,Partial Co,0,0
+1004,Martin,Jill,1984-03-18,United States,Washington,Lynnwood,40000,3,3,2,Partial Co,261,101892
+1005,Martin,Jennifer,1990-05-14,United States,Oregon,Lebanon,30000,0,0,2,High Schoo,298,133558
+1006,Martin,Julio,1957-08-30,United States,Oregon,Lake Oswego,40000,2,1,2,High Schoo,251,123850
+1007,Martinez,Jennifer,1980-10-06,United States,Washington,Lynnwood,50000,1,1,0,Graduate D,261,101892
+1008,Mehta,Johnathan,1980-03-17,United States,California,Colma,50000,1,1,1,Bachelors,484,233961
+1009,Mehta,Janelle,1984-10-14,United States,Washington,Lynnwood,40000,0,0,0,Graduate D,261,101892
+1010,Miller,John,1970-11-01,United States,Washington,Edmonds,40000,4,2,2,High Schoo,272,104809
+1011,Mitchell,Jordan,1967-09-21,United States,Washington,Marysville,50000,2,1,2,High Schoo,254,118732
+1012,Moore,Jacob,1988-12-20,United States,Illinois,Tuscola,30000,3,3,2,Partial Co,0,0
+1013,Moore,Joshua,1951-11-29,United States,California,West Covina,60000,3,0,2,Graduate D,246,115931
+1014,Moreno,Javier,1984-01-02,United States,California,Colma,100000,1,0,0,Graduate D,484,233961
+1015,Moreno,Jerome,1968-01-08,United States,Tennessee,Nashville,30000,1,0,0,Graduate D,0,0
+1017,Morgan,Jasmine,1953-10-17,United States,California,Burbank,60000,4,0,2,Graduate D,532,276466
+1017,Morgan,Jasmine,1953-10-17,United States,Ohio,Burbank,60000,4,0,2,Graduate D,532,276466
+1018,Morgan,Jeremiah,1961-08-21,United States,Washington,Issaquah,50000,2,1,2,High Schoo,289,128693
+1019,Morris,Juan,1988-07-23,United States,Washington,Kenmore,40000,0,0,2,High Schoo,0,0
+1020,Morris,Jade,1978-02-17,United States,Washington,Issaquah,50000,4,2,2,Bachelors,289,128693
+1021,Morris,Jasmine,1968-11-01,United States,Washington,Sedro Woolley,40000,2,0,1,Partial Co,231,116147
+1022,Munoz,Joe,1974-07-11,United States,California,Chula Vista,50000,3,3,3,Bachelors,583,233416
+1023,Munoz,Jerome,1952-04-19,United States,California,Colma,20000,1,0,0,Partial Co,484,233961
+1024,Nara,Julie,1952-06-21,United States,Indiana,Indianapolis,10000,3,0,1,Partial Co,0,0
+1026,Nath,Julie,1970-09-04,United States,Washington,Everett,80000,5,4,3,Partial Co,237,91471
+1027,Navarro,Jamie,1970-04-13,United States,California,Burbank,70000,5,4,3,Partial Co,532,276466
+1027,Navarro,Jamie,1970-04-13,United States,Ohio,Burbank,70000,5,4,3,Partial Co,532,276466
+1028,Navarro,Joanna,1970-05-04,United States,California,San Francisco,50000,2,1,2,Partial Co,131,68659
+1029,Navarro,Josue,1968-09-20,United States,Washington,Bellevue,110000,3,4,4,Bachelors,1,2049
+1030,Ortega,Josue,1952-08-25,United States,California,Chula Vista,30000,1,0,0,Bachelors,583,233416
+1031,Ortega,Jerome,1952-11-22,United States,Michigan,Redford,50000,2,0,1,Graduate D,0,0
+1032,Ortega,Jaime,1951-08-14,United States,Washington,Bellingham,50000,4,0,2,Bachelors,566,207613
+1033,Patterson,Jack,1967-04-22,United States,Illinois,Chicago,30000,2,0,2,High Schoo,12,2820
+1034,Perez,Julia,1986-03-10,United States,Tennessee,Maryville,20000,0,0,1,High Schoo,0,0
+1035,Powell,Jose,1980-05-20,United States,California,Chula Vista,40000,2,2,2,Partial Co,583,233416
+1036,Powell,Julia,1981-02-22,United States,California,Lincoln Acres,40000,2,2,1,Partial Co,271,126762
+1037,Powell,Jennifer,1976-01-01,United States,California,Concord,60000,1,0,1,Bachelors,559,210445
+1038,Price,Julian,1965-04-05,United States,California,Colma,40000,1,0,1,Partial Co,484,233961
+1039,Price,Jordyn,1955-03-23,United States,Oregon,Lake Oswego,50000,5,0,2,Bachelors,251,123850
+1040,Price,Jessica,1977-01-16,United States,Washington,Burien,10000,2,0,0,Partial Co,579,230359
+1041,Rai,Julie,1969-06-15,United States,California,Chula Vista,50000,4,0,0,Graduate D,583,233416
+1042,Raje,Jaclyn,1969-02-11,United States,Washington,Burien,20000,2,0,1,Partial Co,579,230359
+1043,Raji,Jon,1976-06-13,United States,California,Chula Vista,40000,0,0,0,Bachelors,583,233416
+1044,Raji,Julie,1984-11-21,United States,California,Colma,90000,0,0,2,High Schoo,484,233961
+1045,Raji,Jodi,1972-12-20,United States,California,Torrance,70000,0,0,1,Bachelors,277,148429
+1046,Raji,Jerry,1980-01-17,United States,Washington,Kirkland,20000,2,2,1,High Schoo,262,100168
+1047,Ramirez,Jade,1966-02-01,United States,California,Colma,40000,1,0,1,Partial Co,484,233961
+1048,Rana,Janelle,1985-01-05,United States,Washington,Burien,10000,0,0,2,Partial Hi,579,230359
+1049,Richardson,Jennifer,1974-05-04,United States,Washington,Olympia,30000,2,2,0,Partial Co,258,116289
+1050,Richardson,Jacqueline,1987-05-02,United States,Oregon,Corvallis,30000,0,0,1,Partial Co,268,124758
+1051,Rivera,Julia,1987-06-08,United States,California,San Carlos,50000,0,0,2,Partial Co,234,114476
+1052,Roberts,Jose,1971-11-30,United States,Oregon,Portland,50000,1,0,1,Bachelors,259,110649
+1053,Robinson,Jose,1987-12-25,United States,Washington,Bellingham,30000,0,0,2,Partial Hi,566,207613
+1054,Rodriguez,Joe,1973-12-26,United States,California,San Gabriel,50000,4,4,3,Bachelors,258,119804
+1055,Romero,Javier,1978-01-10,United States,California,Santa Cruz,20000,1,1,0,Partial Co,248,137824
+1056,Romero,Jamie,1981-08-10,United States,Washington,Bellingham,120000,0,0,2,Graduate D,566,207613
+1057,Romero,Jill,1972-04-24,United States,Washington,Everett,80000,5,4,3,Partial Co,237,91471
+1058,Rubio,Joanna,1972-01-23,United States,California,Elk Grove,60000,1,0,1,Bachelors,0,0
+1059,Rubio,Joy,1986-10-02,United States,Texas,Dallas,10000,0,0,2,High Schoo,0,0
+1060,Rubio,Janet,1967-04-04,United States,Washington,Burien,120000,2,4,4,High Schoo,579,230359
+1061,Rubio,Jonathon,1975-11-30,United States,Washington,Edmonds,90000,2,0,0,Bachelors,272,104809
+1062,Ruiz,Jesus,1976-01-21,United States,California,Chula Vista,90000,2,0,0,Bachelors,583,233416
+1063,Ruiz,Joe,1977-03-10,United States,California,Colma,90000,5,4,3,Partial Co,484,233961
+1064,Sai,Jarrod,1943-05-20,United States,California,Burbank,90000,4,0,1,Bachelors,532,276466
+1064,Sai,Jarrod,1943-05-20,United States,Ohio,Burbank,90000,4,0,1,Bachelors,532,276466
+1065,Sai,Joe,1962-08-24,United States,Oregon,Lebanon,40000,2,0,1,Bachelors,298,133558
+1066,Sanchez,Jasmine,1964-05-25,United States,Oregon,Milwaukie,60000,2,0,2,Partial Hi,296,132017
+1067,Sanchez,Jillian,1983-04-08,United States,Washington,Spokane,30000,0,0,1,High Schoo,227,69105
+1068,Sanz,Jonathon,1976-08-23,United States,California,Colma,30000,4,0,0,Graduate D,484,233961
+1069,Sanz,Joy,1988-05-12,United States,Washington,Bremerton,30000,3,3,2,Partial Co,494,227081
+1070,Sara,Janelle,1986-12-03,United States,California,San Carlos,40000,0,0,2,Partial Hi,234,114476
+1071,Scott,Julia,1982-12-17,United States,California,Burlingame,100000,0,5,2,High Schoo,535,225663
+1072,Scott,James,1984-02-02,United States,California,Downey,10000,2,2,1,High Schoo,295,125997
+1073,Sharma,Jenny,1978-04-10,United States,California,Coronado,10000,3,2,2,Partial Hi,356,146836
+1074,Sharma,Justin,1987-05-24,United States,Oregon,Salem,40000,0,0,2,High Schoo,260,98670
+1075,Sharma,Jaime,1988-11-17,United States,Texas,Dallas,10000,0,0,1,Partial Co,0,0
+1076,Sharma,Jonathan,1980-08-02,United States,Washington,Bremerton,60000,0,0,1,Graduate D,494,227081
+1077,She,Jon,1962-08-05,United States,Oregon,Portland,20000,2,0,2,High Schoo,259,110649
+1078,Simmons,Jonathan,1980-02-04,United States,California,Bellflower,40000,2,2,2,Partial Co,537,302278
+1079,Simmons,Jocelyn,1981-08-30,United States,Washington,Lynnwood,100000,0,5,3,High Schoo,261,101892
+1080,Simmons,Julian,1981-10-11,United States,Washington,Bellevue,90000,0,0,3,High Schoo,1,2049
+1081,Srini,Jermaine,1966-05-22,United States,California,Colma,10000,3,0,2,Partial Co,484,233961
+1082,Srini,Joel,1968-09-30,United States,Oregon,Portland,40000,2,0,2,Partial Co,259,110649
+1083,Srini,Janelle,1981-05-12,United States,Washington,Bellingham,70000,5,4,3,Partial Co,566,207613
+1084,Stewart,Juan,1955-02-05,United States,California,Fullerton,50000,5,0,2,Bachelors,0,0
+1085,Stewart,Jacqueline,1968-07-04,United States,Texas,Garland,10000,1,1,1,High Schoo,0,0
+1086,Suarez,Joe,1974-05-27,United States,Michigan,Midland,60000,4,4,3,Bachelors,0,0
+1088,Subram,Jillian,1987-07-02,United States,California,Colma,20000,0,0,0,Bachelors,484,233961
+1089,Subram,Johnathan,1971-02-22,United States,Michigan,Pontiac,70000,5,4,3,Partial Co,0,0
+1090,Subram,Jay,1966-01-03,United States,Utah,Salt Lake City,50000,1,0,1,Partial Co,0,0
+1091,Sun,Jake,1982-01-22,United States,California,Colma,90000,0,0,3,High Schoo,484,233961
+1092,Sun,Jessie,1978-03-02,United States,Washington,Lynnwood,40000,0,0,0,Graduate D,261,101892
+1093,Suri,Joel,1964-08-16,United States,California,Colma,70000,4,3,1,High Schoo,484,233961
+1094,Suri,Jermaine,1984-02-25,United States,Washington,Bellevue,100000,0,5,2,High Schoo,1,2049
+1095,Taylor,James,1989-02-16,United States,California,Concord,40000,0,0,2,High Schoo,559,210445
+1096,Thompson,Jeremiah,1983-04-03,United States,Washington,Edmonds,30000,0,0,1,Partial Co,272,104809
+1097,Thompson,Jacob,1970-09-17,United States,Washington,Walla Walla,50000,1,0,1,Partial Co,265,138734
+1098,Torres,Jesus,1976-01-13,United States,California,Newport Beach,80000,5,5,3,Graduate D,230,115767
+1099,Turner,Jason,1965-04-02,United States,California,Bellflower,40000,1,0,1,Partial Co,537,302278
+1100,Vazquez,Joy,1976-12-04,United States,California,Grossmont,80000,5,5,2,Graduate D,287,111776
+1101,Verma,Janelle,1983-09-04,United States,California,Berkeley,10000,0,0,2,Partial Hi,567,258138
+1102,Wang,Jonathan,1960-05-02,United States,California,Glendale,50000,2,1,2,Partial Co,290,118357
+1103,Wang,Justin,1972-11-11,United States,Texas,Stafford,90000,0,0,1,Partial Co,0,0
+1104,Washington,Jessica,1956-09-16,United States,California,West Covina,50000,2,1,1,Partial Co,246,115931
+1105,White,Justin,1985-05-27,United States,Washington,Burien,60000,0,0,3,Partial Hi,579,230359
+1106,Williams,Jeremiah,1979-04-25,United States,California,Berkeley,60000,1,0,0,Graduate D,567,258138
+1107,Wilson,John,1968-10-09,United States,California,Coronado,50000,4,0,0,Graduate D,356,146836
+1108,Xie,Jon,1968-08-20,United States,California,Colma,110000,3,4,4,Bachelors,484,233961
+1109,Xie,Jenny,1979-03-12,United States,California,Concord,70000,5,5,2,Graduate D,559,210445
+1110,Xie,Johnny,1971-02-09,United States,Wyoming,Cheyenne,50000,1,0,1,Partial Co,3,5900
+1111,Xu,Jeffery,1973-08-02,United States,California,Lakewood,110000,3,2,4,Bachelors,229,119741
+1112,Xu,Jaime,1975-05-07,United States,Washington,Bellingham,80000,0,0,1,Bachelors,566,207613
+1113,Ye,Jake,1986-08-16,United States,California,Long Beach,10000,1,1,0,High Schoo,262,146801
+1114,Yuan,Jodi,1981-08-10,United States,Oregon,Woodburn,40000,2,2,0,Partial Co,240,90052
+1115,Zeng,Jorge,1974-10-19,United States,Arizona,Gilbert,80000,5,5,4,Bachelors,0,0
+1116,Zhang,Jordan,1960-03-15,United States,Georgia,Byron,50000,2,1,2,Partial Co,1,4
+1117,Zhang,Jessie,1985-04-02,United States,Oregon,Oregon City,50000,0,0,2,High Schoo,226,91490
+1119,Zheng,Jon,1967-09-09,United States,Missouri,Branson,120000,5,1,4,Bachelors,3,81
+1120,Aggarwal,Katie,1974-07-16,United States,California,Colma,40000,1,0,0,Bachelors,484,233961
+1121,Aggarwal,Kelsey,1973-02-09,United States,Washington,Newport Hills,100000,4,0,2,Bachelors,0,0
+1122,Allen,Kevin,1966-10-12,United States,California,Colma,50000,2,0,2,Partial Hi,484,233961
+1123,Allen,Kyle,1961-01-06,United States,Oregon,Lake Oswego,60000,2,1,1,Partial Co,251,123850
+1124,Alonso,Kristi,1970-12-02,United States,California,Chula Vista,50000,1,0,1,Partial Co,583,233416
+1125,Alvarez,Kellie,1978-11-17,United States,California,Concord,70000,5,0,0,Graduate D,559,210445
+1126,Anand,Karl,1978-12-26,United States,California,Los Angeles,30000,0,0,0,Bachelors,240,112983
+1127,Anand,Kristin,1977-01-16,United States,Washington,Lynnwood,90000,2,1,2,High Schoo,261,101892
+1128,Anand,Kelsey,1979-03-19,United States,Washington,Burien,50000,0,0,0,Graduate D,579,230359
+1129,Arun,Kari,1976-12-22,United States,California,Colma,10000,3,3,1,Partial Hi,484,233961
+1130,Arun,Kristopher,1983-12-12,United States,California,Downey,10000,0,0,2,Partial Hi,295,125997
+1131,Bhat,Kristin,1965-06-01,United States,California,Colma,50000,5,0,0,Graduate D,484,233961
+1132,Bhat,Karl,1972-01-14,United States,California,Vista,80000,5,4,3,Partial Co,0,0
+1133,Bhat,Kurt,1988-08-15,United States,Washington,Seattle,40000,0,0,2,High Schoo,234,75164
+1134,Blanco,Kathleen,1956-11-16,United States,California,National City,50000,2,1,1,Partial Co,260,115171
+1135,Castro,Kellie,1966-11-12,United States,Oregon,Woodburn,20000,2,1,2,Partial Hi,240,90052
+1136,Chande,Karl,1957-10-20,United States,California,Imperial Beach,50000,2,1,2,Partial Co,251,97583
+1137,Chande,Kenneth,1970-02-05,United States,Washington,Newport Hills,70000,5,4,3,Partial Co,0,0
+1138,Chander,Kristin,1967-02-16,United States,California,La Mesa,120000,2,4,4,High Schoo,0,0
+1139,Chander,Kara,1987-01-29,United States,Oregon,Beaverton,20000,0,0,0,Partial Co,547,161959
+1140,Chander,Kelsey,1985-08-15,United States,Washington,Olympia,20000,0,0,1,High Schoo,258,116289
+1141,Chander,Kenneth,1970-09-02,United States,Texas,Corpus Christi,20000,1,0,0,Graduate D,0,0
+1142,Chander,Kate,1971-05-10,United States,Wyoming,Cheyenne,60000,1,0,1,Partial Co,3,5900
+1143,Chen,Karen,1969-03-02,United States,California,Concord,20000,2,0,1,Partial Co,559,210445
+1144,Clark,Kayla,1985-04-02,United States,California,La Jolla,90000,0,0,4,Partial Hi,265,105378
+1145,Coleman,Kyle,1980-12-11,United States,Washington,Lynnwood,30000,0,0,1,High Schoo,261,101892
+1146,Davis,Kaitlyn,1962-08-13,United States,California,El Cajon,110000,3,4,4,Bachelors,270,138841
+1147,Davis,Katherine,1976-02-15,United States,New York,Endicott,110000,0,0,4,Graduate D,0,0
+1148,Deng,Kelsey,1946-09-14,United States,Washington,Marysville,50000,3,0,2,Graduate D,254,118732
+1149,Diaz,Kari,1977-09-09,United States,California,Santa Cruz,10000,1,0,0,Graduate D,248,137824
+1150,Dominguez,Krista,1965-06-17,United States,Connecticut,Stamford,10000,2,0,1,Partial Co,0,0
+1151,Dominguez,Kathleen,1989-03-09,United States,California,Daly City,20000,5,5,1,High Schoo,234,86249
+1152,Dominguez,Kristy,1962-05-25,United States,Washington,Issaquah,50000,2,1,2,High Schoo,289,128693
+1153,Kelly,Christine,1979-10-11,United States,California,Burbank,110000,3,2,4,Bachelors,532,276466
+1153,Kelly,Christine,1979-10-11,United States,Ohio,Burbank,110000,3,2,4,Bachelors,532,276466
+1154,Fernandez,Kaitlin,1962-12-16,United States,California,Bellflower,110000,3,4,4,Bachelors,537,302278
+1155,Foster,Kevin,1961-11-03,United States,California,Concord,60000,3,1,2,High Schoo,559,210445
+1156,Garcia,Kaitlin,1972-08-27,United States,Texas,Sugar Land,90000,0,0,1,Partial Co,0,0
+1157,Gonzales,Kelly,1970-01-17,United States,California,Concord,50000,1,0,1,Partial Co,559,210445
+1158,Gonzalez,Kristina,1967-12-31,United States,Oregon,Portland,40000,2,0,1,Partial Co,259,110649
+1159,Gonzalez,Kari,1950-09-10,United States,Texas,Dallas,30000,1,0,0,Bachelors,0,0
+1160,Guo,Kelli,1973-05-05,United States,Texas,Plano,50000,4,2,2,Bachelors,0,0
+1161,He,Kristen,1947-12-12,United States,California,Lemon Grove,70000,4,0,2,Graduate D,299,184566
+1162,He,Krystal,1985-06-21,United States,Washington,Burien,30000,0,0,1,Partial Co,579,230359
+1163,Henderson,Kevin,1974-09-30,United States,California,Modesto,30000,1,1,2,Bachelors,0,0
+1164,Hernandez,Kendra,1950-11-06,United States,Washington,Burien,20000,1,0,0,Bachelors,579,230359
+1165,Howard,Kaylee,1986-08-04,United States,Virginia,Chantilly,40000,0,0,2,High Schoo,2,39
+1166,Jenkins,Kevin,1977-10-21,United States,Washington,Bremerton,10000,2,2,1,High Schoo,494,227081
+1167,Jimenez,Kellie,1956-09-23,United States,California,Beverly Hills,30000,2,0,2,Partial Co,485,202696
+1168,Jimenez,Kristi,1970-04-07,United States,Connecticut,Waterbury,10000,1,1,1,High Schoo,0,0
+1169,Jimenez,Kari,1984-07-16,United States,California,El Cajon,90000,0,0,2,High Schoo,270,138841
+1171,King,Kyle,1982-10-23,United States,Washington,Bothell,50000,0,0,0,Graduate D,5,1667
+1172,Kumar,Kathryn,1983-01-04,United States,California,National City,90000,0,0,3,High Schoo,260,115171
+1173,Kumar,Kelvin,1979-08-30,United States,Washington,Bellingham,80000,4,4,1,Graduate D,566,207613
+1174,Lal,Kristin,1978-07-07,United States,California,Bellflower,10000,2,2,0,High Schoo,537,302278
+1175,Lal,Katrina,1951-01-20,United States,Washington,Olympia,40000,2,0,2,Bachelors,258,116289
+1176,Liang,Kristen,1975-07-01,United States,California,Colma,70000,4,0,0,Graduate D,484,233961
+1177,Lin,Krystal,1966-12-30,United States,California,Novato,70000,3,2,0,Partial Co,262,115640
+1179,Liu,Kelvin,1977-11-30,United States,California,Lincoln Acres,50000,2,2,1,Bachelors,271,126762
+1180,Lu,Kelvin,1967-12-22,United States,California,Novato,100000,1,1,3,Bachelors,262,115640
+1181,Luo,Kate,1955-03-02,United States,Washington,Port Orchard,40000,4,0,2,High Schoo,227,106961
+1182,Ma,Karen,1956-05-17,United States,California,Colma,100000,2,3,4,Bachelors,484,233961
+1183,Malhotra,Kaitlin,1974-10-06,United States,South Carolina,Bluffton,50000,3,3,3,Bachelors,8,2434
+1184,Martin,Kendra,1977-01-11,United States,California,Daly City,40000,0,0,0,Bachelors,234,86249
+1185,Martin,Kari,1959-05-09,United States,Washington,Chehalis,50000,2,1,2,Partial Co,1,4
+1186,Moreno,Kristy,1977-06-22,United States,Washington,Everett,30000,1,1,0,Bachelors,237,91471
+1187,Morris,Kimberly,1953-11-14,United States,California,Burbank,70000,5,0,2,Bachelors,532,276466
+1187,Morris,Kimberly,1953-11-14,United States,Ohio,Burbank,70000,5,0,2,Bachelors,532,276466
+1188,Murphy,Katherine,1986-10-03,United States,Texas,Killeen,40000,0,0,2,Partial Hi,0,0
+1189,Nara,Kristin,1956-07-07,United States,Georgia,Columbus,30000,3,0,2,Partial Co,7,1694
+1189,Nara,Kristin,1956-07-07,United States,Ohio,Columbus,30000,3,0,2,Partial Co,7,1694
+1190,Nara,Kelli,1979-06-13,United States,Washington,Tacoma,50000,2,2,0,Bachelors,251,101862
+1191,Nath,Kurt,1988-12-21,United States,California,Colma,10000,0,0,1,Partial Co,484,233961
+1192,Nath,Kristin,1954-12-17,United States,Oregon,W. Linn,30000,2,1,2,Partial Hi,225,99233
+1193,Navarro,Christa,1951-05-21,United States,New York,New Hartford,40000,2,0,2,Bachelors,0,0
+1194,Nelson,Kyle,1972-02-06,United States,Michigan,Monroe,110000,1,3,1,Bachelors,0,0
+1194,Nelson,Kyle,1972-02-06,United States,Washington,Monroe,110000,1,3,1,Bachelors,0,0
+1195,Pal,Kelvin,1944-07-27,United States,California,San Bruno,40000,3,0,2,Partial Co,0,0
+1196,Pal,Kathryn,1974-09-20,United States,California,Mill Valley,10000,1,1,1,High Schoo,204,92187
+1197,Pal,Kate,1980-09-08,United States,California,Concord,40000,2,2,1,Partial Co,559,210445
+1198,Patel,Kari,1985-04-17,United States,Washington,Burien,60000,0,0,4,Partial Hi,579,230359
+1199,Perry,Kayla,1980-06-15,United States,Washington,Yakima,80000,4,4,1,Graduate D,249,94460
+1200,Peterson,Katherine,1963-02-23,United States,California,Palo Alto,10000,2,1,2,High Schoo,283,113856
+1201,Powell,Kyle,1967-05-13,United States,Washington,Redmond,70000,2,1,0,Partial Co,247,78824
+1202,Prasad,Kristina,1968-12-22,United States,California,Long Beach,30000,0,0,0,Bachelors,262,146801
+1203,Prasad,Kristopher,1961-06-16,United States,Oregon,Milwaukie,30000,3,0,2,High Schoo,296,132017
+1204,Rai,Karla,1944-03-13,United States,California,Glendale,50000,2,0,2,Graduate D,290,118357
+1205,Rai,Kathryn,1981-08-11,United States,California,Ontario,30000,0,0,1,High Schoo,0,0
+1206,Raje,Kristin,1965-08-13,United States,California,Burlingame,100000,3,4,4,Partial Co,535,225663
+1207,Raje,Kara,1984-07-18,United States,California,San Diego,50000,0,0,2,Partial Co,276,99590
+1208,Raji,Katie,1982-06-23,United States,California,Chula Vista,80000,5,5,4,Bachelors,583,233416
+1209,Raji,Kenneth,1974-01-13,United States,California,La Jolla,60000,4,4,3,Bachelors,265,105378
+1210,Raji,Kelsey,1979-01-23,United States,Texas,Cedar Park,30000,2,2,2,Partial Co,3,93
+1211,Raman,Kristopher,1982-11-29,United States,Washington,Lynnwood,20000,0,0,2,Partial Hi,261,101892
+1212,Ramirez,Kaylee,1969-08-16,United States,California,Colma,50000,1,0,1,Partial Co,484,233961
+1213,Ramirez,Kaitlyn,1953-06-05,United States,Oregon,Corvallis,80000,5,0,2,Bachelors,268,124758
+1214,Rana,Kari,1986-08-17,United States,Washington,Seattle,30000,0,0,1,Partial Co,234,75164
+1215,Reed,Katelyn,1982-03-24,United States,California,Novato,50000,1,1,0,Graduate D,262,115640
+1216,Richardson,Kaitlyn,1988-07-23,United States,Washington,Kenmore,30000,0,0,2,Partial Hi,0,0
+1217,Robinson,Kayla,1989-10-01,United States,Utah,Salt Lake City,30000,0,0,2,High Schoo,0,0
+1218,Romero,Kristy,1978-04-24,United States,California,Concord,50000,4,2,2,Bachelors,559,210445
+1219,Rubio,Kristine,1972-09-15,United States,Alabama,Mobile,50000,2,0,2,High Schoo,0,0
+1220,Rubio,Kari,1960-09-30,United States,California,Colma,40000,2,0,2,Partial Co,484,233961
+1221,Rubio,Krista,1964-05-18,United States,California,Woodland Hills,100000,3,4,3,High Schoo,281,170277
+1222,Rubio,Kristi,1957-12-08,United States,Missouri,Saint Louis,90000,4,1,3,High Schoo,0,0
+1223,Ruiz,Kathleen,1982-11-11,United States,California,Colma,10000,0,0,2,Partial Hi,484,233961
+1224,Sanchez,Kristina,1962-08-24,United States,California,Bellflower,30000,1,0,1,Bachelors,537,302278
+1225,Sanz,Kathleen,1973-12-16,United States,Massachusetts,Braintree,20000,2,2,2,High Schoo,1,2049
+1226,Serrano,Krista,1977-03-21,United States,California,Colma,40000,0,0,0,Bachelors,484,233961
+1227,Serrano,Kristy,1981-11-03,United States,Oregon,Oregon City,20000,0,0,2,Partial Hi,226,91490
+1228,Shan,Kenneth,1979-02-07,United States,California,Newport Beach,110000,1,0,0,Graduate D,230,115767
+1229,Shan,Kara,1988-02-15,United States,Tennessee,Memphis,20000,0,0,0,Bachelors,0,0
+1230,Sharma,Kristin,1976-04-03,United States,California,Chula Vista,20000,1,1,1,High Schoo,583,233416
+1231,Sharma,Kara,1979-04-24,United States,Illinois,Moline,50000,0,0,0,Graduate D,0,0
+1232,Sharma,Kate,1981-01-14,United States,California,West Covina,40000,2,2,1,Partial Co,246,115931
+1234,She,Katrina,1975-12-17,United States,Washington,Issaquah,90000,2,0,0,Bachelors,289,128693
+1235,Shen,Kate,1952-11-10,United States,Florida,Lakeland,50000,2,0,1,Graduate D,0,0
+1236,Shen,Kenneth,1970-05-23,United States,Illinois,Chicago,20000,1,1,0,Partial Co,12,2820
+1237,Shen,Kurt,1973-09-13,United States,Georgia,La Grange,80000,4,3,1,Partial Co,0,0
+1238,Smith,Kayla,1961-01-30,United States,Washington,Seattle,40000,3,0,2,Partial Co,234,75164
+1239,Suarez,Kathleen,1984-01-24,United States,California,Oxnard,40000,3,3,2,Partial Co,0,0
+1240,Suarez,Kellie,1968-09-12,United States,Oregon,Portland,50000,4,0,0,Graduate D,259,110649
+1241,Suri,Kristi,1976-01-19,United States,New York,De Witt,100000,0,0,1,Graduate D,0,0
+1242,Tang,Kathryn,1980-08-25,United States,Colorado,Denver,100000,0,5,4,High Schoo,0,0
+1243,Tang,Katie,1946-10-25,United States,California,Vacaville,40000,2,0,2,Bachelors,0,0
+1244,Torres,Kay,1980-05-26,United States,Oregon,Beaverton,50000,1,0,0,Graduate D,547,161959
+1245,Torres,Kendra,1967-09-20,United States,California,Chula Vista,50000,4,0,0,Graduate D,583,233416
+1246,Torres,Kristine,1988-05-08,United States,Washington,Seattle,20000,0,0,0,Bachelors,234,75164
+1247,Turner,Katelyn,1966-08-24,United States,Washington,Bothell,20000,2,1,2,Partial Hi,5,1667
+1248,Ward,Kimberly,1967-11-17,United States,Missouri,Kansas City,130000,2,3,4,Bachelors,0,0
+1249,Xie,Kara,1986-04-12,United States,California,Beverly Hills,50000,1,1,0,Graduate D,485,202696
+1250,Yang,Kristen,1976-11-18,United States,New York,Central Valley,50000,0,0,1,Partial Co,5,50
+1251,Ye,Kelvin,1945-05-27,United States,California,Colma,60000,2,0,2,Graduate D,484,233961
+1252,Yuan,Kelli,1970-12-31,United States,Washington,Marysville,40000,4,3,3,High Schoo,254,118732
+1253,Yuan,Kenneth,1972-12-17,United States,Oregon,Corvallis,10000,3,2,2,Partial Hi,268,124758
+1254,Zheng,Karen,1986-03-26,United States,California,Burbank,30000,0,0,2,High Schoo,532,276466
+1254,Zheng,Karen,1986-03-26,United States,Ohio,Burbank,30000,0,0,2,High Schoo,532,276466
+1255,Zheng,Kelli,1966-11-14,United States,California,Chula Vista,10000,1,0,0,Partial Co,583,233416
+1256,Zhu,Kristen,1951-02-11,United States,California,Downey,10000,2,0,1,Partial Co,295,125997
+1257,Alexander,Lucas,1958-02-07,United States,New Hampshire,Plaistow,30000,2,1,3,Partial Hi,0,0
+1258,Alonso,Lori,1981-05-12,United States,California,Lincoln Acres,50000,3,3,0,Bachelors,271,126762
+1259,Blanco,Linda,1957-12-16,United States,California,San Francisco,40000,2,1,2,High Schoo,131,68659
+1260,Butler,Logan,1981-12-12,United States,California,Mill Valley,50000,1,1,0,Bachelors,204,92187
+1261,Cai,Louis,1973-09-03,United States,California,Concord,80000,4,3,1,Partial Co,559,210445
+1262,Castro,Larry,1970-12-03,United States,California,Colma,40000,4,3,3,High Schoo,484,233961
+1263,Castro,Lori,1952-03-14,United States,California,Concord,30000,1,0,0,Bachelors,559,210445
+1264,Castro,Leslie,1972-08-31,United States,Utah,Bountiful,100000,0,2,1,Partial Co,3,4355
+1265,Chander,Lacey,1978-11-15,United States,California,Colma,20000,0,0,1,Partial Co,484,233961
+1266,Chander,Louis,1975-03-15,United States,Oregon,Corvallis,20000,2,2,1,High Schoo,268,124758
+1267,Cooper,Lucas,1952-05-15,United States,Oregon,Beaverton,10000,3,0,1,Partial Co,547,161959
+1268,Evans,Luis,1988-01-19,United States,California,Berkeley,50000,1,0,0,Graduate D,567,258138
+1269,Evans,Logan,1973-04-15,United States,Michigan,Zeeland,100000,0,2,1,Partial Co,0,0
+1270,Flores,Lauren,1969-05-12,United States,Washington,Sedro Woolley,40000,2,0,1,Partial Co,231,116147
+1271,Gao,Leah,1976-01-09,United States,California,Santa Monica,30000,2,2,0,Partial Co,280,160427
+1272,Green,Logan,1981-05-26,United States,Michigan,Southgate,50000,1,1,0,Graduate D,0,0
+1273,Green,Lucas,1984-05-13,United States,Washington,Edmonds,50000,0,0,2,High Schoo,272,104809
+1274,He,Lisa,1976-10-20,United States,California,Chula Vista,40000,5,5,1,High Schoo,583,233416
+1275,He,Leah,1979-10-06,United States,California,Hayward,40000,2,2,0,Partial Co,0,0
+1276,Hernandez,Latasha,1977-04-07,United States,Florida,Miami,120000,0,1,4,Bachelors,0,0
+1277,Hernandez,Lee,1948-07-18,United States,Oregon,W. Linn,50000,3,0,2,Graduate D,225,99233
+1278,Hernandez,Lance,1962-11-19,United States,Washington,Bellevue,30000,4,0,2,High Schoo,1,2049
+1279,Hill,Luke,1969-04-23,United States,California,Concord,60000,4,3,0,Bachelors,559,210445
+1280,Jai,Louis,1986-04-01,United States,Oregon,Lebanon,40000,0,0,2,High Schoo,298,133558
+1281,James,Lucas,1984-02-14,United States,California,Burbank,50000,0,0,2,High Schoo,532,276466
+1281,James,Lucas,1984-02-14,United States,Ohio,Burbank,50000,0,0,2,High Schoo,532,276466
+1282,Kapoor,Lydia,1965-04-04,United States,Missouri,Odessa,110000,3,4,4,Partial Co,0,0
+1283,Kapoor,Levi,1988-01-19,United States,Washington,Tacoma,130000,4,5,4,High Schoo,251,101862
+1284,King,Luis,1985-03-22,United States,California,Chula Vista,30000,0,0,1,Partial Co,583,233416
+1285,Kumar,Latoya,1975-10-20,United States,California,Coronado,20000,1,1,1,High Schoo,356,146836
+1286,Lewis,Logan,1969-06-15,United States,California,Colma,20000,3,0,2,Partial Hi,484,233961
+1287,Li,Luke,1970-05-04,United States,Oregon,Lebanon,50000,1,0,1,Partial Co,298,133558
+1288,Lin,Leah,1964-09-17,United States,California,Glendale,110000,3,4,4,Partial Co,290,118357
+1289,Lin,Louis,1983-12-06,United States,Oregon,Oregon City,60000,0,0,2,Partial Co,226,91490
+1290,Liu,Leah,1972-11-05,United States,Washington,Issaquah,90000,0,0,1,Partial Co,289,128693
+1291,Long,Lucas,1982-07-17,United States,North Carolina,Kannapolis,50000,2,2,1,Bachelors,0,0
+1292,Lopez,Levi,1981-03-10,United States,Washington,Lynnwood,100000,0,5,4,High Schoo,261,101892
+1293,Lu,Laura,1975-04-23,United States,Michigan,Howell,70000,5,5,4,Bachelors,0,0
+1294,Lu,Lacey,1988-01-17,United States,Indiana,Indianapolis,20000,0,0,0,Bachelors,0,0
+1295,Madan,Lydia,1961-01-11,United States,California,National City,70000,5,2,2,Partial Hi,260,115171
+1296,Martinez,Levi,1986-01-13,United States,California,Colma,20000,0,0,1,High Schoo,484,233961
+1297,Mehta,Lydia,1988-09-29,United States,California,Torrance,30000,0,0,1,Partial Co,277,148429
+1298,Morgan,Lucas,1975-10-20,United States,Washington,Issaquah,50000,1,0,1,Partial Co,289,128693
+1299,Morris,Lauren,1968-05-30,United States,California,Daly City,50000,4,0,0,Graduate D,234,86249
+1300,Nara,Lindsey,1982-06-02,United States,California,Hanford,30000,0,0,1,High Schoo,0,0
+1301,Nath,Lacey,1966-06-15,United States,California,Colma,90000,2,1,1,Partial Co,484,233961
+1302,Pal,Latoya,1975-03-23,United States,California,Downey,10000,1,1,1,High Schoo,295,125997
+1303,Patterson,Lucas,1979-04-18,United States,California,San Gabriel,80000,4,3,1,Partial Co,258,119804
+1304,Perez,Luke,1966-11-06,United States,Michigan,Monroe,60000,2,0,2,High Schoo,0,0
+1304,Perez,Luke,1966-11-06,United States,Washington,Monroe,60000,2,0,2,High Schoo,0,0
+1305,Rai,Lindsey,1977-06-22,United States,California,Santa Cruz,20000,1,1,1,Partial Co,248,137824
+1306,Rai,Lindsay,1981-08-11,United States,South Carolina,Bluffton,50000,3,3,0,Bachelors,8,2434
+1307,Raji,Louis,1985-09-18,United States,Oregon,Salem,50000,0,0,1,Partial Co,260,98670
+1308,Rodriguez,Lydia,1956-05-03,United States,Washington,Marysville,20000,4,0,2,High Schoo,254,118732
+1309,Russell,Logan,1978-07-18,United States,California,Colma,110000,1,0,0,Graduate D,484,233961
+1310,Sanz,Lee,1976-12-18,United States,Washington,Bremerton,40000,0,0,0,Bachelors,494,227081
+1311,Scott,Luke,1945-12-04,United States,California,Concord,60000,2,0,2,Graduate D,559,210445
+1312,Sharma,Leonard,1946-08-02,United States,California,Lemon Grove,40000,2,0,2,Bachelors,299,184566
+1313,Sharma,Louis,1965-03-12,United States,California,Burlingame,70000,4,3,1,High Schoo,535,225663
+1314,She,Lindsey,1959-12-23,United States,Oregon,Lake Oswego,80000,5,2,2,High Schoo,251,123850
+1315,Simmons,Lauren,1958-11-10,United States,Washington,Issaquah,50000,2,1,2,Partial Co,289,128693
+1316,Simmons,Logan,1943-09-06,United States,Washington,Yakima,50000,2,0,2,Graduate D,249,94460
+1317,Smith,Lauren,1977-12-10,United States,California,Redwood City,100000,3,2,4,Partial Co,228,101144
+1318,Smith,Logan,1984-01-18,United States,Washington,Bellingham,30000,0,0,1,Partial Co,566,207613
+1319,Srini,Levi,1965-09-11,United States,California,Bellflower,80000,5,2,2,High Schoo,537,302278
+1320,Stewart,Lauren,1980-05-03,United States,California,Berkeley,60000,1,0,0,Graduate D,567,258138
+1321,Sun,Lisa,1987-12-31,United States,Colorado,Longmont,30000,0,0,1,High Schoo,0,0
+1322,Sun,Laura,1968-08-14,United States,Oregon,Beaverton,30000,3,0,0,Bachelors,547,161959
+1323,Tang,Lacey,1956-11-10,United States,California,National City,100000,3,4,4,High Schoo,260,115171
+1324,Torres,Lori,1989-02-06,United States,California,Colma,20000,4,4,2,High Schoo,484,233961
+1325,Torres,Leslie,1983-03-02,United States,California,Colma,70000,5,5,4,Bachelors,484,233961
+1326,Torres,Latasha,1980-08-30,United States,Washington,Ballard,10000,0,0,2,Partial Hi,186,45308
+1327,Torres,Lance,1988-08-13,United States,Washington,Kenmore,30000,0,0,2,Partial Hi,0,0
+1328,Turner,Luis,1988-01-19,United States,Oregon,Corvallis,20000,5,5,3,High Schoo,268,124758
+1329,Vazquez,Lori,1973-06-10,United States,California,Downey,30000,3,3,0,Partial Co,295,125997
+1330,Wang,Leah,1973-05-12,United States,Washington,Issaquah,100000,0,2,1,Partial Co,289,128693
+1331,Xie,Latoya,1947-03-11,United States,California,Colma,160000,1,3,3,Bachelors,484,233961
+1332,Xie,Lacey,1954-04-26,United States,California,Chula Vista,70000,5,0,2,Bachelors,583,233416
+1333,Yang,Laura,1971-12-19,United States,California,Escondido,60000,1,0,1,Bachelors,0,0
+1334,Yuan,Lindsay,1985-03-09,United States,California,Colma,50000,0,0,2,Partial Co,484,233961
+1335,Zeng,Laura,1951-07-19,United States,Washington,Kenmore,50000,2,0,1,Graduate D,0,0
+1336,Zhang,Logan,1971-09-14,United States,Oregon,Milwaukie,100000,3,2,4,Partial Co,296,132017
+1337,Zhang,Lisa,1970-06-06,United States,Texas,Garland,10000,1,1,0,High Schoo,0,0
+1338,Zhao,Leah,1978-04-15,United States,California,Colma,70000,5,5,3,Bachelors,484,233961
+1339,Adams,Madeline,1965-01-11,United States,California,Daly City,40000,1,0,1,Partial Co,234,86249
+1340,Aggarwal,Misty,1948-03-10,United States,California,Alhambra,100000,2,3,3,Graduate D,0,0
+1341,Aggarwal,Mindy,1956-02-02,United States,Washington,Port Orchard,40000,5,0,4,High Schoo,227,106961
+1342,Alexander,Mariah,1983-06-20,United States,California,Santa Cruz,50000,1,0,0,Graduate D,248,137824
+1343,Alexander,Marissa,1973-09-30,United States,California,Concord,60000,3,3,2,Bachelors,559,210445
+1344,Allen,Maria,1982-04-18,United States,California,Lakewood,50000,1,1,0,Graduate D,229,119741
+1345,Alonso,Melody,1975-03-23,United States,California,Beverly Hills,40000,4,2,2,High Schoo,485,202696
+1346,Alonso,Michele,1979-12-06,United States,California,Chula Vista,90000,0,0,4,Partial Hi,583,233416
+1347,Alonso,Melinda,1984-08-02,United States,California,Colma,100000,1,0,0,Graduate D,484,233961
+1348,Alonso,Marie,1971-04-26,United States,California,Long Beach,10000,1,0,0,Bachelors,262,146801
+1349,Alonso,Mallory,1980-07-09,United States,Washington,Spokane,30000,0,0,1,High Schoo,227,69105
+1350,Alvarez,Monique,1977-02-17,United States,California,Auburn,30000,5,0,0,Graduate D,0,0
+1351,Anand,Mindy,1975-10-07,United States,Michigan,Holland,100000,0,0,0,Graduate D,0,0
+1351,Anand,Mindy,1975-10-07,United States,Ohio,Holland,100000,0,0,0,Graduate D,0,0
+1352,Arun,Molly,1958-04-08,United States,Washington,Puyallup,40000,2,1,2,High Schoo,265,112490
+1353,Arun,Martin,1974-07-25,United States,Washington,Union Gap,40000,0,0,1,High Schoo,0,0
+1354,Bailey,Mason,1980-04-12,United States,North Carolina,Greensboro,60000,1,0,0,Graduate D,0,0
+1355,Bailey,Melanie,1969-07-19,United States,Nevada,Fernley,100000,3,4,3,High Schoo,0,0
+1356,Barnes,Morgan,1944-07-08,United States,Minnesota,Branch,40000,3,0,2,Partial Co,3,91
+1357,Bell,Mariah,1966-03-05,United States,Michigan,Monroe,70000,4,3,0,Partial Co,0,0
+1357,Bell,Mariah,1966-03-05,United States,Washington,Monroe,70000,4,3,0,Partial Co,0,0
+1358,Blanco,Melinda,1980-02-24,United States,California,San Francisco,100000,0,5,4,Partial Hi,131,68659
+1359,Bryant,Megan,1978-10-20,United States,California,Concord,50000,2,2,0,Bachelors,559,210445
+1360,Bryant,Marcus,1962-05-15,United States,Missouri,Saint Louis,80000,4,1,3,High Schoo,0,0
+1361,Cai,Martha,1978-10-17,United States,California,Beverly Hills,90000,1,0,0,Graduate D,485,202696
+1362,Cai,Margaret,1982-05-06,United States,Washington,Ballard,120000,0,5,4,Partial Hi,186,45308
+1363,Campbell,Mary,1976-05-04,United States,California,Colma,110000,0,0,4,Graduate D,484,233961
+1364,Campbell,Miguel,1968-10-08,United States,California,Fremont,50000,4,0,0,Graduate D,189,78157
+1365,Carter,Morgan,1976-11-07,United States,California,Chula Vista,60000,0,0,1,Graduate D,583,233416
+1366,Castro,Marvin,1968-06-10,United States,Arizona,Chandler,130000,0,1,2,Graduate D,2,2104
+1367,Castro,Monique,1972-06-25,United States,California,Oakland,40000,3,2,2,High Schoo,251,125898
+1368,Castro,Max,1973-08-02,United States,California,Stockton,20000,3,3,0,High Schoo,0,0
+1369,Chande,Maurice,1968-11-23,United States,California,Concord,80000,3,0,0,Graduate D,559,210445
+1370,Chander,Mitchell,1961-12-14,United States,California,Colma,60000,3,1,2,High Schoo,484,233961
+1371,Chandra,Martin,1980-05-01,United States,California,Downey,20000,0,0,1,Partial Co,295,125997
+1372,Chandra,Meredith,1972-12-18,United States,Oregon,Milwaukie,90000,0,0,1,Partial Co,296,132017
+1373,Chandra,Manuel,1975-11-18,United States,Washington,Seattle,120000,0,0,3,Graduate D,234,75164
+1374,Cook,Melanie,1971-11-12,United States,California,Long Beach,10000,1,0,0,Graduate D,262,146801
+1375,Cook,Mariah,1974-10-10,United States,California,West Covina,90000,4,4,3,Partial Co,246,115931
+1376,Cook,Makayla,1961-05-25,United States,California,San Carlos,30000,3,0,2,High Schoo,234,114476
+1377,Cooper,Megan,1988-04-07,United States,Utah,Tooele,30000,0,0,2,Partial Hi,0,0
+1378,Cooper,Makayla,1965-01-12,United States,Washington,Everett,20000,3,0,2,Partial Hi,237,91471
+1379,Cooper,Mason,1966-01-15,United States,Washington,Issaquah,60000,2,0,2,High Schoo,289,128693
+1380,Cox,Mason,1979-02-01,United States,Washington,Bothell,60000,1,0,0,Graduate D,5,1667
+1381,Deng,Mario,1980-12-13,United States,California,Oxnard,30000,0,0,1,High Schoo,0,0
+1382,Diaz,Michele,1973-10-05,United States,California,Colma,30000,1,0,0,Graduate D,484,233961
+1383,Diaz,Max,1960-08-15,United States,California,Concord,50000,2,1,2,High Schoo,559,210445
+1384,Diaz,Madison,1983-02-04,United States,Washington,Bellingham,40000,1,1,0,Bachelors,566,207613
+1385,Dominguez,Max,1973-08-30,United States,Washington,Walla Walla,50000,4,4,3,Bachelors,265,138734
+1386,Engineer,Monica,1979-12-05,United States,California,Colma,50000,1,1,1,Bachelors,484,233961
+1387,Engineer,Marco,1981-04-08,United States,Kentucky,Somerset,20000,1,1,1,High Schoo,0,0
+1388,Fernandez,Mayra,1986-02-05,United States,Florida,Destin,30000,0,0,2,High Schoo,0,0
+1389,Fernandez,Monica,1986-02-02,United States,Washington,Newport Hills,30000,0,0,2,High Schoo,0,0
+1390,Garcia,Molly,1948-11-03,United States,California,San Carlos,70000,5,0,2,Graduate D,234,114476
+1391,Garcia,Meagan,1972-04-06,United States,California,Santa Cruz,10000,1,0,0,Bachelors,248,137824
+1392,Goel,Mitchell,1967-12-29,United States,California,Berkeley,70000,5,4,1,Graduate D,567,258138
+1393,Gomez,Meghan,1939-02-09,United States,Oregon,Beaverton,10000,4,0,2,High Schoo,547,161959
+1394,Gonzales,Maria,1980-09-03,United States,Oregon,Oregon City,60000,1,0,0,Graduate D,226,91490
+1395,Gonzalez,Meeghan,1960-12-13,United States,Alabama,Huntsville,30000,3,0,2,High Schoo,0,0
+1396,Gonzalez,Manuel,1958-09-16,United States,Washington,Olympia,130000,4,5,4,High Schoo,258,116289
+1397,Gray,Maria,1974-11-06,United States,Oregon,Beaverton,20000,2,2,2,High Schoo,547,161959
+1398,Green,Maria,1970-11-30,United States,Texas,Round Rock,50000,1,0,1,Partial Co,0,0
+1399,Gutierrez,Mathew,1950-06-11,United States,California,Concord,130000,2,3,4,Bachelors,559,210445
+1400,Gutierrez,Marc,1977-10-07,United States,Washington,Edmonds,40000,3,2,2,High Schoo,272,104809
+1401,Hall,Miguel,1962-11-19,United States,Wyoming,Casper,50000,3,0,2,Graduate D,4,1214
+1402,Henderson,Melissa,1987-09-25,United States,Florida,Hollywood,40000,0,0,2,High Schoo,0,0
+1403,Hernandez,Marie,1963-10-18,United States,California,Colma,50000,2,0,2,Partial Co,484,233961
+1404,Hill,Marcus,1977-01-14,United States,Oregon,Lebanon,50000,0,0,1,Partial Co,298,133558
+1405,Howard,Mackenzie,1984-04-16,United States,California,Colma,50000,0,0,2,High Schoo,484,233961
+1406,Hu,Margaret,1982-02-02,United States,Idaho,Lewiston,20000,0,0,2,Partial Hi,0,0
+1407,Hu,Mandy,1954-11-09,United States,Oregon,W. Linn,30000,2,1,3,Partial Hi,225,99233
+1408,Hughes,Mya,1943-04-13,United States,California,Colma,50000,2,0,2,Graduate D,484,233961
+1409,Hughes,Miguel,1967-09-17,United States,California,Concord,60000,1,0,1,Bachelors,559,210445
+1410,Jackson,Michael,1967-10-07,United States,Oregon,Woodburn,30000,2,0,2,High Schoo,240,90052
+1411,James,Melissa,1966-09-25,United States,California,Glendale,120000,2,4,4,High Schoo,290,118357
+1412,Jenkins,Marissa,1973-10-01,United States,California,San Jose,50000,4,2,2,Bachelors,0,0
+1413,Jimenez,Micheal,1981-03-21,United States,California,San Gabriel,130000,5,5,4,Partial Hi,258,119804
+1414,Jimenez,Mathew,1967-12-15,United States,New Hampshire,Tilton,130000,2,3,4,Bachelors,0,0
+1415,Johnson,Michael,1965-09-14,United States,California,Chula Vista,70000,4,3,0,Partial Co,583,233416
+1416,Kapoor,Mayra,1986-09-15,United States,Oregon,W. Linn,110000,0,5,4,Partial Hi,225,99233
+1417,Kumar,Mario,1976-03-20,United States,Washington,Olympia,30000,1,1,2,Bachelors,258,116289
+1418,Lal,Melvin,1967-05-04,United States,Oregon,Lake Oswego,70000,5,2,2,Partial Hi,251,123850
+1419,Lee,Megan,1988-08-13,United States,California,Torrance,20000,4,4,3,High Schoo,277,148429
+1420,Lee,Michael,1969-05-31,United States,California,Concord,60000,4,3,0,Bachelors,559,210445
+1421,Lewis,Matthew,1967-03-09,United States,California,Woodland Hills,90000,4,1,2,Partial Co,281,170277
+1422,Liu,Martha,1981-11-17,United States,California,La Jolla,80000,0,0,3,Partial Hi,265,105378
+1423,Lopez,Miguel,1965-12-20,United States,California,Burbank,120000,3,4,4,High Schoo,532,276466
+1423,Lopez,Miguel,1965-12-20,United States,Ohio,Burbank,120000,3,4,4,High Schoo,532,276466
+1424,Ma,Marshall,1972-09-20,United States,California,Berkeley,50000,4,2,2,Bachelors,567,258138
+1425,Martin,Marvin,1971-09-09,United States,California,Lincoln Acres,50000,1,0,1,Bachelors,271,126762
+1426,Martinez,Morgan,1975-03-06,United States,California,Downey,10000,4,3,2,Partial Hi,295,125997
+1427,Mehta,Martin,1951-10-17,United States,Florida,Vero Beach,50000,4,0,2,Bachelors,0,0
+1428,Mitchell,Mackenzie,1989-08-22,United States,Washington,Seattle,10000,0,0,1,Partial Co,234,75164
+1429,Moore,Morgan,1975-02-10,United States,California,Glendale,80000,0,0,1,Bachelors,290,118357
+1430,Moreno,Micheal,1985-09-06,United States,California,Colma,20000,0,0,1,Partial Hi,484,233961
+1431,Morgan,Mason,1973-09-13,United States,California,Berkeley,30000,2,2,2,Partial Co,567,258138
+1432,Morgan,Morgan,1986-12-06,United States,Oregon,Milwaukie,50000,0,0,2,Partial Co,296,132017
+1433,Morris,Mariah,1977-03-21,United States,California,Spring Valley,40000,0,0,0,Bachelors,257,134365
+1434,Morris,Makayla,1986-03-28,United States,California,Woodland Hills,70000,0,0,2,High Schoo,281,170277
+1435,Munoz,Melinda,1973-02-14,United States,California,Colma,100000,0,2,1,Partial Co,484,233961
+1436,Munoz,Max,1959-05-25,United States,Oregon,Salem,30000,4,0,2,High Schoo,260,98670
+1437,Munoz,Michele,1982-02-01,United States,Washington,Puyallup,120000,0,1,4,Bachelors,265,112490
+1438,Murphy,Makayla,1957-02-04,United States,Washington,Marysville,30000,3,0,2,Partial Co,254,118732
+1439,Nath,Marshall,1944-09-23,United States,Arizona,Tucson,30000,4,0,2,High Schoo,0,0
+1440,Ortega,Melody,1978-01-08,United States,Michigan,Saginaw,90000,4,4,1,Bachelors,0,0
+1441,Ortega,Micheal,1974-08-26,United States,California,Concord,60000,3,3,1,Bachelors,559,210445
+1442,Ortega,Mallory,1979-11-17,United States,Oregon,Beaverton,30000,3,0,0,Bachelors,547,161959
+1443,Pal,Marshall,1984-03-25,United States,California,Concord,50000,0,0,2,High Schoo,559,210445
+1444,Parker,Maria,1953-10-10,United States,California,San Diego,30000,5,0,2,Partial Hi,276,99590
+1446,Patel,Molly,1985-05-09,United States,Washington,Bellevue,70000,0,0,3,Partial Hi,1,2049
+1447,Perez,Mason,1973-05-04,United States,Washington,Bremerton,30000,2,2,2,Partial Co,494,227081
+1448,Perez,Mackenzie,1989-07-08,United States,Washington,Spokane,30000,0,0,1,Partial Co,227,69105
+1449,Perry,Miranda,1973-09-22,United States,California,Bellflower,50000,4,0,0,Graduate D,537,302278
+1450,Perry,Megan,1990-02-01,United States,California,Burlingame,20000,0,0,2,Partial Hi,535,225663
+1451,Powell,Mya,1982-04-03,United States,California,Concord,20000,0,0,2,Partial Hi,559,210445
+1452,Prasad,Marie,1986-04-01,United States,Texas,Dallas,10000,1,1,0,High Schoo,0,0
+1453,Raje,Mitchell,1987-12-02,United States,Tennessee,Kingsport,30000,4,4,2,Partial Co,0,0
+1454,Raji,Mitchell,1942-09-07,United States,California,Concord,50000,2,0,2,Graduate D,559,210445
+1455,Raman,Marie,1963-10-23,United States,California,Concord,50000,2,0,2,Partial Co,559,210445
+1456,Raman,Marco,1984-05-22,United States,Washington,Everett,40000,3,3,2,Partial Co,237,91471
+1457,Raman,Manuel,1973-12-04,United States,Washington,Seattle,70000,0,0,1,Bachelors,234,75164
+1458,Ramirez,Maria,1980-09-18,United States,Washington,Seattle,30000,0,0,1,High Schoo,234,75164
+1459,Ramos,Max,1945-03-30,United States,Washington,Seattle,60000,2,0,2,Graduate D,234,75164
+1460,Rana,Michele,1949-04-11,United States,California,Concord,90000,5,0,2,Bachelors,559,210445
+1461,Rana,Monica,1975-03-09,United States,Oregon,Corvallis,20000,2,2,1,High Schoo,268,124758
+1462,Reed,Mason,1977-02-15,United States,Colorado,Denver,50000,2,2,1,Bachelors,0,0
+1463,Reed,Melissa,1986-10-24,United States,Oregon,Milwaukie,40000,0,0,2,Partial Hi,296,132017
+1464,Richardson,Makayla,1952-09-03,United States,California,Barstow,30000,1,0,0,Bachelors,1,3578
+1465,Roberts,Morgan,1976-02-29,United States,Oregon,Beaverton,60000,0,0,0,Graduate D,547,161959
+1466,Rodriguez,Madison,1949-02-13,United States,California,Concord,110000,2,4,1,Graduate D,559,210445
+1467,Rodriguez,Marco,1978-08-11,United States,Illinois,Joliet,40000,0,0,0,Graduate D,0,0
+1468,Rodriguez,Meagan,1963-09-05,United States,Connecticut,Farmington,30000,1,0,1,High Schoo,0,0
+1469,Rodriguez,Mayra,1979-10-11,United States,Washington,Ballard,110000,0,5,4,High Schoo,186,45308
+1470,Rodriguez,Michele,1976-04-17,United States,California,Downey,30000,4,0,0,Graduate D,295,125997
+1471,Rogers,Michelle,1978-04-20,United States,Washington,Walla Walla,90000,4,4,1,Bachelors,265,138734
+1472,Romero,Meghan,1967-09-21,United States,Oregon,Woodburn,40000,2,0,1,Partial Co,240,90052
+1473,Romero,Marvin,1981-03-31,United States,Washington,Lynnwood,50000,1,1,0,Graduate D,261,101892
+1474,Ross,Melissa,1979-03-02,United States,Washington,Seattle,60000,3,3,2,Bachelors,234,75164
+1475,Rubio,Melody,1975-02-10,United States,Washington,Burien,10000,1,1,1,High Schoo,579,230359
+1476,Rubio,Meredith,1975-03-05,United States,California,Downey,40000,1,0,0,Bachelors,295,125997
+1477,Ruiz,Mallory,1973-04-02,United States,Washington,Renton,80000,4,3,2,Partial Co,240,97355
+1478,Sanchez,Marcus,1961-09-07,United States,California,Burlingame,110000,4,5,2,Partial Co,535,225663
+1479,Sanchez,Marco,1976-12-30,United States,California,Colma,120000,0,1,4,Bachelors,484,233961
+1480,Sanchez,Maria,1984-05-08,United States,California,Colma,70000,0,0,4,Partial Hi,484,233961
+1481,Sanz,Meredith,1949-01-04,United States,Oregon,Milwaukie,60000,3,0,2,Graduate D,296,132017
+1482,Sanz,Michele,1954-12-20,United States,Washington,Everett,70000,5,1,3,High Schoo,237,91471
+1483,Sara,Marie,1973-09-20,United Kingdom,England,Cambridge,20000,3,3,0,High Schoo,89,35009
+1484,Serrano,Melody,1980-06-16,United States,Nevada,Reno,120000,0,5,4,Partial Hi,0,0
+1485,Shan,Melvin,1980-11-18,United States,Washington,Issaquah,90000,4,4,3,Partial Co,289,128693
+1486,Sharma,Melvin,1952-01-23,United States,California,Newport Beach,50000,2,0,1,Graduate D,230,115767
+1487,Sharma,Michele,1984-04-20,United States,California,Coronado,20000,0,0,2,Partial Hi,356,146836
+1488,Sharma,Marshall,1961-06-18,United States,Washington,Marysville,20000,2,1,2,Partial Hi,254,118732
+1489,Sharma,Mitchell,1946-03-07,United States,Washington,Kelso,50000,2,0,2,Graduate D,0,0
+1490,She,Micah,1970-01-19,United States,Ohio,Cincinnati,70000,5,4,4,High Schoo,10,281
+1491,Simmons,Morgan,1983-02-19,United States,California,Berkeley,50000,1,0,0,Graduate D,567,258138
+1492,Smith,Miguel,1972-06-19,United States,California,Concord,50000,2,0,2,Partial Hi,559,210445
+1493,Srini,Meagan,1963-05-02,United States,Illinois,Chicago,20000,2,0,2,High Schoo,12,2820
+1494,Srini,Michele,1965-09-13,United States,Washington,Issaquah,90000,2,1,1,Partial Co,289,128693
+1495,Srini,Marie,1944-10-22,United States,Washington,Seattle,10000,1,0,0,Graduate D,234,75164
+1496,Suarez,Mallory,1987-05-02,United States,Minnesota,Medford,50000,0,0,2,Partial Co,0,0
+1496,Suarez,Mallory,1987-05-02,United States,Oregon,Medford,50000,0,0,2,Partial Co,0,0
+1497,Subram,Michele,1983-11-20,United States,Washington,Issaquah,50000,0,0,2,High Schoo,289,128693
+1498,Suri,Monica,1979-04-18,United States,California,Chula Vista,90000,1,0,0,Graduate D,583,233416
+1499,Tang,Mitchell,1966-07-16,United States,California,Cerritos,40000,1,0,1,Partial Co,2,1145
+1500,Thompson,Matthew,1944-01-31,United States,California,Burlingame,60000,2,0,2,Graduate D,535,225663
+1501,Torres,Melissa,1977-05-09,United States,California,Colma,60000,0,0,1,Graduate D,484,233961
+1502,Torres,Mallory,1935-05-06,United States,California,Spring Valley,40000,1,0,0,Graduate D,257,134365
+1503,Torres,Mason,1974-10-23,United States,Oregon,Lebanon,60000,3,3,1,Bachelors,298,133558
+1504,Turner,Mackenzie,1960-07-14,United States,California,West Covina,50000,2,1,2,High Schoo,246,115931
+1505,Verma,Manuel,1946-05-23,United States,California,Colma,50000,2,0,2,Graduate D,484,233961
+1506,Walker,Michael,1975-09-06,United States,California,Lincoln Acres,60000,0,0,0,Graduate D,271,126762
+1507,Wang,Mandy,1983-02-07,United States,California,Concord,70000,0,0,2,Partial Co,559,210445
+1508,Washington,Maria,1959-04-26,United States,Washington,Bellingham,50000,2,1,2,Partial Co,566,207613
+1509,Washington,Mya,1980-03-15,United States,Washington,Tacoma,60000,1,0,0,Graduate D,251,101862
+1510,Watson,Melissa,1966-04-06,United States,Washington,Lynnwood,20000,3,0,2,Partial Hi,261,101892
+1511,White,Morgan,1977-04-09,United States,California,Chula Vista,10000,3,3,0,High Schoo,583,233416
+1512,White,Megan,1972-01-14,United States,Utah,Cedar City,100000,3,2,4,Partial Co,3,63
+1513,Wilson,Matthew,1978-09-21,United States,California,San Gabriel,70000,5,5,2,Graduate D,258,119804
+1514,Wright,Madeline,1965-08-11,United States,California,Chula Vista,10000,2,0,0,Partial Co,583,233416
+1515,Yang,Margaret,1966-06-11,United States,Indiana,Indianapolis,10000,2,0,0,Partial Co,0,0
+1516,Yuan,Mario,1971-11-09,United States,California,Beverly Hills,40000,3,2,2,High Schoo,485,202696
+1517,Zhang,Marshall,1984-06-04,United States,California,Colma,40000,3,3,2,Partial Co,484,233961
+1518,Zhang,Mandy,1987-12-23,United States,California,Concord,30000,0,0,1,High Schoo,559,210445
+1519,Zhang,Martha,1980-11-18,United States,Washington,Everett,50000,1,1,0,Graduate D,237,91471
+1520,Zhang,Micah,1988-04-15,United States,Washington,Lynnwood,10000,0,0,2,Partial Hi,261,101892
+1521,Zhao,Margaret,1952-05-15,United States,California,Long Beach,20000,1,0,0,Partial Co,262,146801
+1522,Zheng,Marshall,1982-01-14,United States,California,Chula Vista,100000,0,5,3,High Schoo,583,233416
+1523,Zhou,Marshall,1973-12-18,United States,California,Concord,80000,4,3,1,Partial Co,559,210445
+1524,Zhu,Mandy,1965-09-11,United States,California,Concord,90000,2,1,1,High Schoo,559,210445
+1525,Zhu,Martha,1946-12-11,United States,Florida,Orlando,60000,3,0,2,Graduate D,0,0
+1526,Allen,Nathan,1972-02-05,United States,California,Glendale,80000,5,4,3,Partial Co,290,118357
+1527,Alvarez,Nelson,1963-06-19,United States,Washington,Tacoma,110000,3,4,4,Bachelors,251,101862
+1528,Bennett,Natalie,1964-08-23,United States,California,Lakewood,60000,2,0,2,High Schoo,229,119741
+1529,Castro,Naomi,1990-02-16,United States,Oregon,Beaverton,10000,0,0,1,Partial Co,547,161959
+1530,Clark,Nicholas,1976-11-01,United States,Wyoming,Casper,80000,5,5,4,Bachelors,4,1214
+1531,Coleman,Nathan,1972-08-13,United States,California,La Jolla,60000,3,2,1,Bachelors,265,105378
+1532,Davis,Natalie,1988-05-05,United States,California,Fremont,40000,0,0,2,High Schoo,189,78157
+1533,Diaz,Naomi,1971-08-30,United States,Washington,Kirkland,40000,1,0,0,Bachelors,262,100168
+1534,Evans,Nathan,1984-09-28,United States,California,Concord,40000,0,0,1,High Schoo,559,210445
+1535,Evans,Natalie,1984-07-14,United States,Oregon,Portland,50000,0,0,2,Partial Co,259,110649
+1536,Garcia,Nicole,1984-08-02,United States,California,Torrance,20000,0,0,1,Partial Hi,277,148429
+1537,Garcia,Noah,1975-11-12,United States,Washington,Issaquah,50000,1,0,1,Partial Co,289,128693
+1538,Gil,Neil,1981-03-11,United States,Washington,Everett,80000,5,4,3,Partial Co,237,91471
+1539,Gonzalez,Nathan,1984-02-25,United States,California,Colma,60000,0,0,2,Partial Co,484,233961
+1540,Hall,Nathan,1964-01-25,United States,California,Concord,50000,2,0,2,Partial Hi,559,210445
+1541,Hall,Natalie,1982-07-17,United States,California,Concord,90000,0,0,3,High Schoo,559,210445
+1542,Hernandez,Neil,1982-11-04,United States,Washington,Lynnwood,100000,0,5,2,High Schoo,261,101892
+1543,Jackson,Nathan,1973-09-03,United States,California,Newark,60000,1,0,1,Bachelors,0,0
+1544,Jimenez,Natasha,1977-09-09,United States,Kentucky,Newport,30000,1,0,0,Bachelors,0,0
+1545,Johnson,Nicole,1972-10-22,United States,California,Concord,70000,0,0,1,Bachelors,559,210445
+1546,Johnson,Nicholas,1962-09-01,United States,California,Imperial Beach,30000,1,0,1,Bachelors,251,97583
+1547,Kumar,Noah,1975-10-09,United States,Colorado,Englewood,70000,4,0,0,Graduate D,0,0
+1548,Lee,Natalie,1987-06-01,United States,Oregon,Portland,50000,0,0,2,Partial Co,259,110649
+1549,Li,Noah,1971-07-23,United States,California,Burlingame,20000,1,0,0,Graduate D,535,225663
+1550,Luo,Nicolas,1987-11-17,United States,Indiana,Logansport,20000,0,0,0,Bachelors,0,0
+1551,Madan,Nancy,1967-01-22,United States,California,Colma,50000,1,0,1,Partial Co,484,233961
+1552,Malhotra,Nancy,1973-10-06,United States,Texas,San Antonio,60000,3,3,2,Bachelors,0,0
+1553,Miller,Nicholas,1989-10-13,United States,California,Bellflower,20000,0,0,2,Partial Hi,537,302278
+1554,Miller,Noah,1975-11-15,United States,Florida,Clearwater,60000,1,0,1,Partial Co,9,7721
+1555,Moreno,Natasha,1979-10-31,United States,Michigan,Detroit,90000,2,0,0,Bachelors,0,0
+1556,Moreno,Neil,1980-09-07,United States,Washington,Lynnwood,60000,1,0,0,Graduate D,261,101892
+1557,Morgan,Nicole,1983-08-01,United States,California,Woodland Hills,80000,0,0,3,High Schoo,281,170277
+1558,Munoz,Nelson,1950-12-20,United States,California,Colma,40000,2,0,2,Bachelors,484,233961
+1559,Munoz,Neil,1956-07-25,United States,Washington,Olympia,80000,5,0,2,High Schoo,258,116289
+1560,Nara,Nina,1974-12-21,United States,Oregon,Salem,90000,4,4,3,Partial Co,260,98670
+1561,Nath,Nicolas,1968-10-21,United States,California,Chula Vista,10000,1,1,1,High Schoo,583,233416
+1562,Navarro,Nelson,1983-12-12,United States,Michigan,Monroe,60000,2,2,1,Bachelors,0,0
+1562,Navarro,Nelson,1983-12-12,United States,Washington,Monroe,60000,2,2,1,Bachelors,0,0
+1563,Parker,Noah,1987-01-17,United States,Tennessee,Memphis,10000,1,1,0,High Schoo,0,0
+1564,Patel,Nancy,1977-05-02,United States,California,Downey,30000,1,1,0,Bachelors,295,125997
+1565,Price,Natalie,1946-02-19,United States,California,Walnut Creek,50000,2,0,2,Graduate D,0,0
+1566,Raje,Nichole,1953-10-17,United States,Missouri,Saint Louis,70000,5,1,2,High Schoo,0,0
+1567,Reed,Nathaniel,1974-07-17,United States,Washington,Kent,50000,4,4,1,Bachelors,0,0
+1568,Robinson,Natalie,1974-10-12,United States,Washington,Issaquah,90000,4,4,3,Partial Co,289,128693
+1569,Rodriguez,Nancy,1984-03-23,United States,Oregon,Lake Oswego,80000,0,0,3,High Schoo,251,123850
+1570,Rubio,Naomi,1973-05-22,United States,Oregon,Beaverton,50000,4,2,2,Bachelors,547,161959
+1571,Shan,Nina,1977-12-10,United States,California,Oakland,50000,2,2,1,Bachelors,251,125898
+1572,Sharma,Noah,1958-03-10,United States,California,San Diego,40000,2,1,2,High Schoo,276,99590
+1573,She,Nicolas,1990-04-14,United States,California,Colma,40000,0,0,2,Partial Hi,484,233961
+1574,Shen,Nicolas,1971-05-24,United States,California,Glendale,70000,5,4,3,Partial Co,290,118357
+1575,Smith,Nicholas,1968-10-05,United States,California,Novato,110000,1,1,4,Bachelors,262,115640
+1576,Smith,Nicole,1983-06-04,United States,Minnesota,Minneapolis,60000,0,0,2,Partial Co,0,0
+1577,Stewart,Nathaniel,1980-02-04,United States,Washington,Burien,110000,0,5,4,High Schoo,579,230359
+1578,Thomas,Nicholas,1972-09-01,United States,California,Concord,70000,0,0,2,Bachelors,559,210445
+1579,Torres,Nicole,1969-06-16,United States,Oregon,Woodburn,40000,2,0,1,Partial Co,240,90052
+1580,Wang,Noah,1963-12-20,United States,California,San Diego,40000,3,0,2,Partial Hi,276,99590
+1581,Washington,Natalie,1973-11-12,United States,California,Concord,80000,4,3,1,Partial Co,559,210445
+1582,Wilson,Noah,1990-02-16,United States,Oregon,Beaverton,10000,0,0,1,Partial Co,547,161959
+1583,Wood,Natalie,1975-03-10,United States,California,Downey,70000,5,4,3,Partial Co,295,125997
+1584,Xu,Nichole,1957-11-29,United States,Washington,Puyallup,50000,2,1,2,Partial Co,265,112490
+1585,Bell,Olivia,1970-10-23,United States,California,Berkeley,40000,4,2,2,High Schoo,567,258138
+1586,Butler,Olivia,1972-09-15,United States,Oregon,Lebanon,60000,3,2,1,Bachelors,298,133558
+1587,Davis,Olivia,1980-08-03,United States,Texas,Arlington,10000,4,3,2,Partial Hi,0,0
+1588,Diaz,Oscar,1978-02-22,United States,California,Los Angeles,20000,1,1,1,Partial Co,240,112983
+1589,Diaz,Olivia,1972-10-24,United States,Washington,Bellingham,80000,4,3,2,Partial Co,566,207613
+1590,Guo,Omar,1963-08-14,United States,California,Woodland Hills,90000,4,1,3,High Schoo,281,170277
+1591,Luo,Omar,1985-11-09,United States,California,Union City,30000,0,0,2,High Schoo,0,0
+1592,Martin,Olivia,1975-12-31,United States,Illinois,Carol Stream,50000,0,0,0,Graduate D,2,7
+1593,Moreno,Orlando,1955-04-26,United States,California,Burlingame,70000,5,1,3,High Schoo,535,225663
+1594,Navarro,Orlando,1987-08-31,United States,California,Burlingame,40000,1,1,1,Bachelors,535,225663
+1595,Ortega,Orlando,1979-06-04,United States,California,Newport Beach,80000,4,4,0,Graduate D,230,115767
+1596,Powell,Oscar,1968-11-01,United States,California,Long Beach,10000,1,1,1,High Schoo,262,146801
+1597,Ross,Olivia,1953-02-06,United States,Arizona,Phoenix,120000,2,4,4,Bachelors,0,0
+1598,Ruiz,Orlando,1981-02-14,United States,California,Colma,10000,0,0,2,Partial Hi,484,233961
+1599,Sanders,Olivia,1962-09-15,United States,New Mexico,Santa Fe,90000,4,2,1,Partial Co,0,0
+1600,Shen,Omar,1962-11-20,United States,Washington,Issaquah,60000,3,1,3,Partial Hi,289,128693
+1601,Wood,Olivia,1979-06-06,United States,Oregon,Beaverton,20000,2,0,1,Partial Co,547,161959
+1602,Wood,Oscar,1980-09-07,United States,South Carolina,Gaffney,60000,0,0,0,Graduate D,0,0
+1603,Wu,Omar,1975-11-18,United States,California,Mill Valley,40000,4,2,2,High Schoo,204,92187
+1604,Xie,Omar,1976-08-23,United States,Washington,Kirkland,30000,1,1,0,Bachelors,262,100168
+1605,Aggarwal,Peter,1944-10-07,United States,California,Sacramento,40000,3,0,2,Partial Co,0,0
+1606,Alonso,Pedro,1969-11-11,United States,California,Colma,20000,1,1,0,Partial Co,484,233961
+1607,Arun,Patricia,1982-04-13,United States,Idaho,Sandpoint,30000,0,0,1,High Schoo,0,0
+1608,Arun,Pamela,1980-08-13,United States,California,Vista,50000,1,1,0,Graduate D,0,0
+1609,Castro,Pedro,1970-05-08,United States,California,Berkeley,50000,1,0,1,Partial Co,567,258138
+1610,Chande,Peter,1974-09-22,United States,California,Downey,20000,2,0,1,Partial Co,295,125997
+1611,Cooper,Patrick,1971-01-31,United States,California,Chula Vista,50000,1,0,1,Partial Co,583,233416
+1612,Fernandez,Preston,1979-04-10,United States,Oregon,Beaverton,50000,0,0,0,Graduate D,547,161959
+1613,Fernandez,Patricia,1977-01-16,United States,Washington,Kent,20000,1,1,1,High Schoo,0,0
+1614,Garcia,Pedro,1950-08-27,United States,California,Fremont,40000,2,0,2,Bachelors,189,78157
+1615,Gomez,Paula,1956-09-04,United States,Nevada,Las Vegas,100000,3,4,4,High Schoo,0,0
+1616,Gonzalez,Pamela,1973-01-31,United States,California,Daly City,30000,3,3,0,Partial Co,234,86249
+1617,Jai,Priscilla,1979-03-06,United States,California,Bellflower,40000,0,0,0,Graduate D,537,302278
+1618,Lal,Peter,1979-01-14,United States,Washington,Bellingham,90000,1,0,0,Graduate D,566,207613
+1619,Long,Paige,1980-08-30,United States,Texas,Austin,10000,4,3,2,Partial Hi,0,0
+1620,Malhotra,Preston,1965-09-04,United States,Virginia,Virginia Beach,120000,2,4,4,High Schoo,0,0
+1621,Martin,Philip,1986-01-09,United States,Washington,Burien,20000,0,0,1,High Schoo,579,230359
+1622,Martinez,Patricia,1960-05-31,United States,California,Concord,40000,2,1,3,Partial Hi,559,210445
+1623,Martinez,Preston,1975-02-22,United States,Oregon,Salem,100000,4,1,4,Partial Co,260,98670
+1624,Patel,Phillip,1971-03-25,United States,California,Concord,100000,3,2,4,Partial Co,559,210445
+1625,Patterson,Paige,1965-11-09,United States,Michigan,Monroe,60000,2,0,2,High Schoo,0,0
+1625,Patterson,Paige,1965-11-09,United States,Washington,Monroe,60000,2,0,2,High Schoo,0,0
+1626,Perez,Pamela,1975-10-08,United States,California,Newport Beach,70000,5,4,3,Partial Co,230,115767
+1627,Perez,Pedro,1959-05-13,United States,California,West Covina,40000,2,1,2,High Schoo,246,115931
+1628,Rana,Patricia,1972-10-14,United States,Oregon,Woodburn,20000,2,1,2,Partial Hi,240,90052
+1629,Rivera,Patrick,1959-06-01,United States,Missouri,Jefferson City,50000,2,1,2,Partial Co,0,0
+1630,Sai,Patricia,1968-11-01,United States,California,Colma,50000,4,0,0,Graduate D,484,233961
+1631,Sanchez,Pedro,1945-11-29,United States,Florida,Miami,60000,2,0,2,Graduate D,0,0
+1632,Sanchez,Phillip,1986-10-29,United States,Washington,Lynnwood,120000,0,5,4,Partial Hi,261,101892
+1633,Sanchez,Patricia,1957-08-04,United States,Washington,Lynnwood,30000,4,0,2,High Schoo,261,101892
+1634,Serrano,Philip,1985-05-19,United States,California,San Diego,50000,0,0,2,High Schoo,276,99590
+1635,Serrano,Paula,1989-02-19,United States,Washington,Bremerton,30000,3,3,2,Partial Co,494,227081
+1636,Shan,Priscilla,1974-11-30,United States,California,Concord,50000,3,3,2,Bachelors,559,210445
+1637,Shen,Peter,1971-08-30,United States,California,Concord,90000,2,1,1,Partial Co,559,210445
+1638,Srini,Pedro,1981-03-11,United States,California,Concord,70000,5,0,0,Graduate D,559,210445
+1639,Suarez,Paula,1965-04-15,United States,California,Burbank,110000,3,4,4,Partial Co,532,276466
+1639,Suarez,Paula,1965-04-15,United States,Ohio,Burbank,110000,3,4,4,Partial Co,532,276466
+1640,Torres,Paula,1956-01-30,United States,California,Burlingame,100000,2,3,4,Bachelors,535,225663
+1641,Vazquez,Philip,1973-08-17,United States,Washington,Puyallup,50000,4,4,3,Bachelors,265,112490
+1642,Verma,Preston,1982-05-05,United States,Washington,Olympia,100000,0,5,2,High Schoo,258,116289
+1643,Xie,Priscilla,1955-06-05,United States,Arizona,Phoenix,60000,4,0,2,Bachelors,0,0
+1644,Yuan,Peter,1977-01-09,United States,California,Chula Vista,40000,0,0,0,Bachelors,583,233416
+1645,Aggarwal,Raul,1969-09-24,United States,California,Long Beach,10000,1,1,1,High Schoo,262,146801
+1646,Alonso,Ross,1985-06-15,United States,Washington,Ballard,80000,0,0,2,Partial Co,186,45308
+1647,Alonso,Robin,1964-08-11,United States,Washington,Everett,30000,1,0,1,High Schoo,237,91471
+1648,Alvarez,Rebekah,1980-11-18,United States,Oregon,Salem,70000,0,0,1,Bachelors,260,98670
+1649,Anand,Raul,1980-08-03,United States,California,Colma,60000,1,0,1,Partial Co,484,233961
+1650,Bell,Riley,1946-02-01,United States,Washington,Seattle,60000,2,0,2,Graduate D,234,75164
+1651,Blanco,Ruben,1979-12-19,United States,California,Burlingame,30000,0,0,0,Bachelors,535,225663
+1652,Blanco,Renee,1979-12-07,United States,California,Spring Valley,30000,0,0,0,Bachelors,257,134365
+1653,Blanco,Roberto,1980-06-22,United States,Washington,Seattle,30000,2,2,1,Partial Co,234,75164
+1654,Brooks,Rachel,1961-07-01,United States,California,Burlingame,120000,4,5,3,Bachelors,535,225663
+1656,Carter,Rebecca,1953-08-20,United States,Oregon,Corvallis,30000,5,0,2,Partial Hi,268,124758
+1657,Carter,Richard,1982-05-10,United States,Oregon,W. Linn,80000,0,0,1,Bachelors,225,99233
+1658,Castro,Roberto,1979-01-06,United States,California,Spring Valley,30000,0,0,0,Bachelors,257,134365
+1659,Castro,Rodney,1966-12-20,United States,California,Concord,50000,2,1,2,High Schoo,559,210445
+1660,Chander,Ricardo,1960-04-03,United States,Georgia,Byron,40000,2,1,3,Partial Hi,1,4
+1662,Chandra,Ross,1979-08-20,United States,California,Colma,80000,5,5,2,Graduate D,484,233961
+1663,Chen,Ronnie,1964-09-21,United States,California,Concord,110000,3,4,4,Partial Co,559,210445
+1664,Cook,Riley,1982-10-01,United States,Rhode Island,Woonsocket,40000,0,0,1,High Schoo,0,0
+1665,Cooper,Rachel,1955-08-10,United States,California,Citrus Heights,60000,5,0,3,Bachelors,4,2452
+1666,Diaz,Roy,1987-01-05,United States,Washington,Bremerton,10000,0,0,2,High Schoo,494,227081
+1667,Diaz,Renee,1984-03-12,United States,Washington,Issaquah,100000,1,0,0,Graduate D,289,128693
+1668,Dominguez,Ross,1974-08-08,United States,South Carolina,Myrtle Beach,20000,2,2,1,High Schoo,0,0
+1669,Edwards,Robert,1988-07-19,United States,California,Lakewood,110000,1,1,3,Graduate D,229,119741
+1670,Edwards,Rebecca,1982-04-16,United States,Montana,Missoula,60000,1,0,0,Graduate D,0,0
+1671,Engineer,Ruth,1973-08-25,United States,California,Colma,50000,4,4,3,Bachelors,484,233961
+1672,Engineer,Regina,1979-12-16,United States,Oregon,W. Linn,100000,0,5,4,Partial Hi,225,99233
+1673,Evans,Robert,1989-02-13,United States,California,Chula Vista,20000,5,5,1,High Schoo,583,233416
+1674,Foster,Riley,1981-07-04,United States,Michigan,Saginaw,80000,0,0,1,Bachelors,0,0
+1676,Garcia,Raymond,1979-07-05,United States,California,Palo Alto,90000,2,0,0,Bachelors,283,113856
+1677,Garcia,Ross,1984-08-17,United States,Washington,Olympia,20000,0,0,1,High Schoo,258,116289
+1678,Garcia,Rachael,1985-04-17,United States,Washington,Puyallup,50000,0,0,2,High Schoo,265,112490
+1679,Gil,Rebekah,1972-10-14,United States,California,Chula Vista,50000,4,2,2,Bachelors,583,233416
+1680,Gil,Rodney,1960-11-20,United States,California,Lemon Grove,20000,2,1,2,Partial Hi,299,184566
+1681,Gomez,Ross,1970-02-22,United States,California,Beverly Hills,40000,4,2,2,High Schoo,485,202696
+1682,Gomez,Roy,1967-11-01,United States,California,Chula Vista,80000,4,1,3,High Schoo,583,233416
+1683,Gomez,Roberto,1959-01-14,United States,Oregon,Lake Oswego,50000,2,1,2,Partial Co,251,123850
+1684,Gonzales,Robert,1951-03-03,United States,California,Concord,90000,5,0,2,Bachelors,559,210445
+1685,Gonzalez,Ross,1983-04-17,United States,Kentucky,Saint Matthews,40000,0,0,0,Graduate D,0,0
+1686,Griffin,Riley,1984-10-18,United States,California,Coronado,20000,0,0,1,Partial Hi,356,146836
+1687,Guo,Rafael,1969-02-21,United States,Connecticut,Milford,50000,4,0,0,Graduate D,0,0
+1688,Guo,Ronnie,1974-01-15,United States,California,Daly City,40000,1,0,0,Bachelors,234,86249
+1689,Gutierrez,Robyn,1973-03-21,United States,Washington,Bellingham,40000,2,1,3,Partial Hi,566,207613
+1691,Hall,Richard,1983-12-23,Canada,British Columbia,Westminster,40000,3,3,2,Partial Co,361,108086
+1691,Hall,Richard,1983-12-23,Canada,British Columbia,Westminster,40000,3,3,2,Partial Co,361,108086
+1691,Hall,Richard,1983-12-23,United States,Colorado,Westminster,40000,3,3,2,Partial Co,361,108086
+1692,Hall,Rebecca,1975-07-10,United States,Washington,Lynnwood,50000,0,0,0,Graduate D,261,101892
+1693,He,Roger,1986-04-20,United States,California,Colma,10000,1,1,0,High Schoo,484,233961
+1694,Henderson,Richard,1952-11-28,United States,Washington,Seattle,10000,2,0,1,Bachelors,234,75164
+1695,Henderson,Riley,1987-05-25,United States,Washington,Sedro Woolley,50000,1,1,0,Graduate D,231,116147
+1696,Hernandez,Ricky,1951-04-24,United States,California,Concord,90000,5,0,2,Bachelors,559,210445
+1697,Hernandez,Rodney,1968-10-01,United States,Oregon,Beaverton,20000,2,0,1,Partial Co,547,161959
+1698,Hernandez,Robyn,1974-12-22,United States,Washington,Redmond,90000,4,4,3,Partial Co,247,78824
+1700,Hughes,Robert,1971-08-31,United States,Arizona,Tucson,80000,5,4,3,Partial Co,0,0
+1701,Jenkins,Riley,1963-03-19,United States,California,Concord,30000,1,0,1,Bachelors,559,210445
+1702,Jimenez,Raquel,1963-11-03,United States,California,Chula Vista,100000,3,4,3,High Schoo,583,233416
+1703,Jimenez,Reginald,1964-07-17,United States,California,Lemon Grove,70000,4,3,1,High Schoo,299,184566
+1704,Jimenez,Robin,1965-12-02,United States,Oregon,Portland,50000,2,0,2,High Schoo,259,110649
+1705,Jimenez,Randall,1978-03-11,United States,Tennessee,Pigeon Forge,20000,1,1,0,Partial Co,0,0
+1706,Kapoor,Ruth,1978-02-16,United States,California,Chula Vista,50000,2,2,1,Bachelors,583,233416
+1707,Kumar,Russell,1970-07-27,United States,Oregon,Lebanon,50000,1,0,1,Partial Co,298,133558
+1708,Lal,Raul,1988-11-20,United States,California,Fremont,30000,0,0,2,Partial Hi,189,78157
+1709,Li,Randy,1986-09-13,United States,California,Burbank,30000,0,0,2,Partial Hi,532,276466
+1709,Li,Randy,1986-09-13,United States,Ohio,Burbank,30000,0,0,2,Partial Hi,532,276466
+1710,Li,Roger,1961-08-12,United States,California,Chula Vista,20000,2,0,1,Partial Co,583,233416
+1711,Liang,Ramon,1959-08-06,United States,California,Coronado,30000,3,0,2,Partial Co,356,146836
+1712,Lopez,Regina,1974-06-05,United States,Washington,Olympia,30000,2,2,2,Partial Co,258,116289
+1713,Madan,Rebekah,1979-06-06,United States,Massachusetts,Braintree,10000,3,2,1,Partial Hi,1,2049
+1714,Malhotra,Rachael,1987-06-18,United States,California,Monrovia,20000,0,0,1,High Schoo,0,0
+1715,Malhotra,Ronald,1976-10-31,United States,California,Grossmont,70000,5,5,3,Bachelors,287,111776
+1716,Martin,Robyn,1955-09-02,United States,California,Colma,60000,4,0,3,Bachelors,484,233961
+1717,Martin,Roberto,1966-06-13,United States,California,Lakewood,90000,2,1,2,High Schoo,229,119741
+1718,Martinez,Ruben,1982-10-01,United States,California,Los Angeles,30000,1,1,0,Bachelors,240,112983
+1719,Martinez,Ruth,1970-02-05,United States,Wisconsin,Milwaukee,70000,5,4,3,High Schoo,0,0
+1720,Mehta,Raymond,1971-12-12,United States,Washington,Issaquah,90000,5,4,3,Partial Co,289,128693
+1721,Moreno,Robyn,1985-09-18,United States,California,Chula Vista,40000,0,0,2,High Schoo,583,233416
+1722,Moreno,Ruben,1968-11-08,United States,Indiana,New Castle,20000,2,0,1,Partial Co,0,0
+1723,Moreno,Ross,1978-10-20,United States,Oregon,Corvallis,20000,3,3,1,High Schoo,268,124758
+1724,Morgan,Richard,1964-08-24,United States,New Mexico,Rio Rancho,110000,3,4,4,Partial Co,0,0
+1725,Morris,Riley,1961-09-07,United States,Arizona,Scottsdale,70000,5,2,2,Partial Co,0,0
+1726,Munoz,Roy,1952-10-16,United States,California,Colma,100000,2,3,3,Graduate D,484,233961
+1727,Munoz,Renee,1956-04-19,United States,Missouri,Saint Louis,80000,5,0,2,Partial Co,0,0
+1728,Munoz,Raquel,1982-01-23,United States,Oregon,Woodburn,50000,1,1,0,Graduate D,240,90052
+1729,Navarro,Raquel,1978-10-30,United States,Washington,Ballard,50000,2,2,0,Bachelors,186,45308
+1730,Nelson,Robert,1964-03-07,United States,Washington,Bellingham,50000,2,0,2,Partial Hi,566,207613
+1731,Ortega,Ricky,1989-12-30,United States,California,Colma,20000,0,0,2,Partial Hi,484,233961
+1732,Pal,Raul,1973-07-20,United States,Washington,Kirkland,20000,2,2,2,High Schoo,262,100168
+1733,Patel,Raymond,1984-03-03,United States,California,Concord,50000,0,0,2,High Schoo,559,210445
+1734,Patel,Ruth,1983-01-04,United States,California,Norwalk,110000,1,1,3,Graduate D,0,0
+1735,Patel,Regina,1975-10-08,United States,Oregon,Oregon City,70000,5,0,0,Graduate D,226,91490
+1736,Perez,Raymond,1975-03-10,United States,Michigan,Madison Heights,70000,5,5,4,Bachelors,0,0
+1737,Perry,Richard,1986-12-03,United States,Colorado,Parker,30000,0,0,1,High Schoo,0,0
+1738,Peterson,Rachel,1970-12-22,United States,California,Concord,50000,2,0,2,High Schoo,559,210445
+1739,Prasad,Roy,1968-09-23,United States,Michigan,Detroit,80000,5,0,0,Graduate D,0,0
+1740,Prasad,Ruth,1976-09-05,United States,Oregon,Lebanon,80000,5,5,3,Graduate D,298,133558
+1741,Rai,Ricardo,1987-05-22,United States,Washington,Bremerton,20000,0,0,1,High Schoo,494,227081
+1742,Rana,Rebekah,1966-09-15,United States,Washington,Issaquah,70000,2,1,0,Partial Co,289,128693
+1743,Rodriguez,Roy,1967-05-04,United States,California,Concord,70000,2,1,0,Partial Co,559,210445
+1744,Rodriguez,Rebekah,1967-01-10,United States,California,San Francisco,130000,3,4,3,Partial Co,131,68659
+1745,Romero,Ross,1970-02-23,United States,Oregon,Portland,40000,4,2,2,High Schoo,259,110649
+1746,Ross,Riley,1956-09-07,United States,California,Chula Vista,70000,4,1,1,Bachelors,583,233416
+1747,Rubio,Reginald,1976-05-04,United States,California,Newport Beach,120000,0,0,2,Graduate D,230,115767
+1748,Sanchez,Rebekah,1982-04-06,United States,Oregon,Lake Oswego,90000,0,0,3,Partial Hi,251,123850
+1749,Sanders,Riley,1984-12-17,United States,Washington,Ballard,40000,3,3,1,Partial Co,186,45308
+1750,Scott,Richard,1963-09-23,United States,California,Culver City,30000,1,0,1,High Schoo,0,0
+1751,Serrano,Robyn,1974-02-04,United States,California,La Jolla,80000,4,3,1,Partial Co,265,105378
+1752,Serrano,Robin,1978-07-20,United States,North Carolina,Smithfield,60000,2,0,0,Graduate D,0,0
+1753,Serrano,Roberto,1986-08-19,United States,Tennessee,La Vergne,20000,0,0,1,High Schoo,0,0
+1754,Shan,Roger,1978-02-17,United States,Oregon,Milwaukie,90000,4,4,2,Partial Co,296,132017
+1755,Sharma,Ryan,1963-07-08,United States,Washington,Bellevue,80000,3,2,1,Partial Co,1,2049
+1756,Sharma,Robert,1969-09-29,United States,Wyoming,Rock Springs,70000,5,4,3,Partial Co,0,0
+1757,She,Ronnie,1960-04-17,United States,California,National City,100000,3,4,4,Partial Co,260,115171
+1758,Simmons,Robert,1967-05-13,United States,Oregon,Woodburn,20000,2,1,2,Partial Hi,240,90052
+1759,Srini,Regina,1956-02-16,United States,Washington,Port Orchard,40000,5,0,3,High Schoo,227,106961
+1760,Stewart,Rachel,1971-05-25,United States,New York,Central Valley,40000,4,3,3,High Schoo,5,50
+1761,Suarez,Rodney,1981-04-08,United States,Georgia,Decatur,80000,0,0,4,Partial Hi,0,0
+1763,Subram,Rachael,1977-02-17,United States,Washington,Everett,80000,5,5,4,Bachelors,237,91471
+1764,Sun,Ramon,1969-07-19,United States,Washington,Bellingham,40000,3,0,2,Partial Hi,566,207613
+1765,Suri,Ruben,1985-10-30,United States,Illinois,Wood Dale,20000,0,0,1,Partial Hi,0,0
+1766,Torres,Rachel,1978-02-13,United States,Washington,Shelton,70000,5,5,4,Bachelors,0,0
+1767,Vazquez,Renee,1982-04-03,United States,Washington,Olympia,90000,0,0,3,High Schoo,258,116289
+1768,Wang,Ramon,1953-05-22,United States,California,Chula Vista,50000,2,0,1,Graduate D,583,233416
+1769,Watson,Rachel,1965-09-08,United States,California,Colma,50000,2,0,2,High Schoo,484,233961
+1770,White,Ryan,1986-04-25,United States,California,Burbank,40000,0,0,2,High Schoo,532,276466
+1770,White,Ryan,1986-04-25,United States,Ohio,Burbank,40000,0,0,2,High Schoo,532,276466
+1771,Wilson,Robert,1954-09-29,United States,California,San Diego,40000,5,0,2,High Schoo,276,99590
+1772,Xie,Raul,1966-05-16,United States,California,West Covina,50000,2,0,2,High Schoo,246,115931
+1773,Xu,Rosa,1980-06-22,United States,California,Berkeley,90000,2,0,0,Bachelors,567,258138
+1774,Xu,Ricardo,1971-09-14,United States,California,Concord,70000,5,4,2,Partial Co,559,210445
+1775,Ye,Ronnie,1989-03-15,United States,Oregon,Beaverton,20000,5,5,1,High Schoo,547,161959
+1776,Yuan,Raul,1978-11-15,United States,California,Colma,100000,1,0,0,Graduate D,484,233961
+1777,Yuan,Russell,1962-01-31,United States,Washington,Bellingham,30000,3,0,2,High Schoo,566,207613
+1778,Zheng,Rafael,1970-10-11,United States,Washington,Newport Hills,50000,1,0,1,Partial Co,0,0
+1779,Zheng,Ronnie,1966-10-21,United States,Washington,Edmonds,70000,2,1,0,Partial Co,272,104809
+1780,Zhou,Ronnie,1972-08-12,United States,California,Colma,90000,0,0,1,Partial Co,484,233961
+1781,Zhu,Ramon,1983-02-19,United States,California,Ontario,40000,1,1,1,Bachelors,0,0
+1782,Zhu,Rosa,1975-09-01,United States,California,Santa Monica,10000,4,4,1,Partial Hi,280,160427
+1783,Adams,Sophia,1958-06-06,United States,Washington,Ballard,50000,2,1,2,Partial Co,186,45308
+1784,Adams,Sierra,1988-12-13,United States,Washington,Kenmore,30000,0,0,2,High Schoo,0,0
+1785,Arun,Stefanie,1968-08-23,United States,California,Colma,20000,2,0,1,Partial Co,484,233961
+1786,Bailey,Sebastian,1974-01-02,United States,California,Fremont,70000,0,0,1,Bachelors,189,78157
+1787,Baker,Samuel,1980-10-28,United States,Michigan,Westland,50000,1,1,0,Graduate D,0,0
+1788,Bell,Sean,1964-03-04,United States,California,Concord,80000,3,1,2,Partial Co,559,210445
+1789,Bennett,Stephanie,1974-01-19,United States,California,Coronado,30000,2,2,2,Partial Co,356,146836
+1790,Bhat,Sharon,1972-04-11,United States,Wyoming,Cheyenne,60000,1,0,1,Bachelors,3,5900
+1791,Blanco,Shannon,1978-04-22,United States,California,Palo Alto,70000,0,0,2,Bachelors,283,113856
+1792,Butler,Samantha,1979-10-31,United States,California,Colma,50000,1,1,0,Bachelors,484,233961
+1793,Cai,Sandra,1976-09-22,United States,Michigan,Monroe,80000,5,5,3,Graduate D,0,0
+1793,Cai,Sandra,1976-09-22,United States,Washington,Monroe,80000,5,5,3,Graduate D,0,0
+1794,Carter,Stephanie,1965-08-21,United States,California,Glendale,120000,3,4,4,High Schoo,290,118357
+1795,Castro,Sheila,1981-04-12,United States,Washington,Ballard,30000,0,0,1,High Schoo,186,45308
+1796,Chande,Shawn,1979-08-07,United States,California,Colma,120000,0,5,4,Partial Hi,484,233961
+1797,Chande,Shawna,1970-08-10,United States,Washington,Edmonds,40000,4,3,3,High Schoo,272,104809
+1798,Chandra,Stefanie,1952-08-18,United States,Washington,Bellingham,50000,2,0,1,Graduate D,566,207613
+1799,Chen,Susan,1973-02-20,United States,Washington,Bremerton,30000,1,0,0,Graduate D,494,227081
+1800,Clark,Samuel,1976-11-28,United States,California,Grossmont,50000,2,2,1,Bachelors,287,111776
+1801,Coleman,Seth,1953-11-18,United States,California,Imperial Beach,40000,4,0,2,High Schoo,251,97583
+1802,Collins,Sophia,1971-03-06,United States,California,Burlingame,70000,3,2,0,Partial Co,535,225663
+1803,Cooper,Savannah,1973-02-21,United States,California,Colma,80000,5,4,1,Bachelors,484,233961
+1804,Cooper,Seth,1941-08-27,United States,California,Los Angeles,10000,4,0,2,High Schoo,240,112983
+1805,Cox,Sydney,1987-11-06,United States,California,Concord,40000,0,0,2,High Schoo,559,210445
+1806,Cox,Seth,1973-12-04,United States,Washington,Everett,80000,4,3,1,Partial Co,237,91471
+1807,Diaz,Shannon,1976-07-05,United States,California,National City,50000,0,0,1,Partial Co,260,115171
+1808,Dominguez,Sheila,1982-08-06,United States,California,Colma,50000,1,0,0,Graduate D,484,233961
+1809,Fernandez,Summer,1959-02-21,United States,Minnesota,Minneapolis,30000,3,0,2,Partial Co,0,0
+1810,Flores,Samantha,1965-08-06,United States,Washington,Olympia,120000,3,4,4,High Schoo,258,116289
+1812,Garcia,Shane,1973-11-20,United States,California,Chula Vista,30000,1,0,0,Graduate D,583,233416
+1813,Gil,Sabrina,1971-01-05,United States,California,Long Beach,30000,2,0,2,High Schoo,262,146801
+1814,Gomez,Sabrina,1953-10-07,United States,California,Whittier,70000,5,1,2,High Schoo,0,0
+1815,Griffin,Sydney,1976-01-01,United States,California,Chula Vista,30000,2,2,0,Partial Co,583,233416
+1816,Gutierrez,Sabrina,1951-05-21,United States,Oregon,Beaverton,20000,1,0,0,Bachelors,547,161959
+1817,Hall,Samuel,1973-11-12,United States,California,Oakland,50000,4,4,2,Bachelors,251,125898
+1818,Hall,Sara,1964-09-21,United States,California,Palo Alto,30000,1,0,2,High Schoo,283,113856
+1819,Hall,Sean,1980-02-01,United States,Washington,Lynnwood,70000,4,0,0,Graduate D,261,101892
+1820,Hall,Sierra,1969-04-07,United States,Washington,Bothell,40000,2,0,1,Partial Co,5,1667
+1821,Hayes,Sarah,1980-09-12,United States,California,Berkeley,50000,1,1,0,Graduate D,567,258138
+1822,Huang,Steve,1980-01-03,United States,Colorado,Denver,50000,1,1,1,Bachelors,0,0
+1823,Hughes,Sydney,1973-02-20,United States,California,Colma,60000,3,2,0,Graduate D,484,233961
+1824,Jackson,Sydney,1977-03-26,United States,Oregon,Lebanon,80000,5,5,4,Bachelors,298,133558
+1825,Jai,Sharon,1971-12-17,United States,Oregon,Corvallis,40000,1,0,1,Bachelors,268,124758
+1826,Jenkins,Sarah,1981-02-21,United States,California,Chula Vista,50000,0,0,0,Graduate D,583,233416
+1827,Jimenez,Sheila,1955-03-09,United States,California,Burbank,60000,4,0,2,Bachelors,532,276466
+1827,Jimenez,Sheila,1955-03-09,United States,Ohio,Burbank,60000,4,0,2,Bachelors,532,276466
+1828,Jimenez,Stacy,1950-04-15,United States,California,Concord,100000,2,3,3,Graduate D,559,210445
+1830,Kapoor,Stanley,1972-06-19,United States,California,Chula Vista,60000,1,0,1,Partial Co,583,233416
+1831,Kelly,Sebastian,1980-03-11,United States,California,Burlingame,110000,0,5,4,High Schoo,535,225663
+1832,King,Sierra,1976-12-16,United States,Oregon,Lebanon,50000,0,0,1,Partial Co,298,133558
+1833,Kumar,Shawn,1960-09-04,United States,Washington,Federal Way,80000,5,2,2,High Schoo,0,0
+1834,Kumar,Samuel,1955-09-29,United States,Washington,Port Orchard,50000,5,0,3,Bachelors,227,106961
+1835,Lee,Samuel,1963-11-03,United States,Washington,Everett,20000,3,0,2,Partial Hi,237,91471
+1836,Li,Samuel,1977-05-01,United States,California,Colma,100000,2,0,2,Bachelors,484,233961
+1837,Lopez,Stephanie,1987-05-05,United States,California,Chula Vista,50000,0,0,2,Partial Co,583,233416
+1838,Lopez,Sierra,1981-02-15,United States,California,Concord,60000,1,0,0,Graduate D,559,210445
+1839,Lu,Shannon,1953-04-24,United States,Washington,Everett,40000,2,0,2,Bachelors,237,91471
+1840,Ma,Shannon,1975-02-19,United States,Illinois,Chicago,10000,1,0,0,Graduate D,12,2820
+1841,Madan,Stefanie,1950-11-11,United States,California,West Covina,50000,4,0,2,Bachelors,246,115931
+1842,Malhotra,Summer,1980-10-12,United States,Washington,Lynnwood,30000,0,0,1,High Schoo,261,101892
+1843,Martin,Sarah,1958-06-05,United States,Alabama,Florence,30000,3,0,2,Partial Co,0,0
+1843,Martin,Sarah,1958-06-05,United States,Kentucky,Florence,30000,3,0,2,Partial Co,0,0
+1844,Martin,Sydney,1976-04-17,United States,California,Colma,60000,0,0,0,Graduate D,484,233961
+1845,Martinez,Seth,1952-06-17,United States,California,Concord,160000,1,3,3,Bachelors,559,210445
+1846,Miller,Samuel,1972-07-17,United States,Virginia,Leesburg,90000,2,1,1,High Schoo,0,0
+1847,Mitchell,Sierra,1978-11-03,United States,California,Concord,40000,0,0,0,Graduate D,559,210445
+1848,Mitchell,Stephanie,1963-06-09,United States,Washington,Lynnwood,100000,3,4,4,Partial Co,261,101892
+1849,Moore,Samuel,1965-12-17,United States,Washington,Issaquah,50000,2,0,2,Partial Hi,289,128693
+1850,Moreno,Shannon,1973-11-07,United States,California,Torrance,40000,1,0,0,Bachelors,277,148429
+1851,Munoz,Sabrina,1983-08-05,United States,California,Concord,60000,0,0,2,Partial Co,559,210445
+1852,Nara,Shawna,1976-03-13,Canada,British Columbia,Westminster,50000,0,0,0,Graduate D,361,108086
+1852,Nara,Shawna,1976-03-13,Canada,British Columbia,Westminster,50000,0,0,0,Graduate D,361,108086
+1852,Nara,Shawna,1976-03-13,United States,Colorado,Westminster,50000,0,0,0,Graduate D,361,108086
+1853,Nara,Shaun,1969-02-12,United States,Washington,Edmonds,100000,1,1,3,Bachelors,272,104809
+1854,Nath,Shawna,1974-07-09,United States,California,Burlingame,10000,1,1,1,High Schoo,535,225663
+1855,Nath,Shaun,1979-10-06,United States,Texas,Houston,20000,0,0,1,Partial Co,0,0
+1856,Navarro,Sabrina,1987-04-19,United States,Colorado,Loveland,40000,1,1,1,Bachelors,0,0
+1857,Nelson,Savannah,1968-08-20,United States,California,Woodland Hills,90000,3,2,1,Partial Co,281,170277
+1858,Nelson,Sydney,1984-10-01,United States,California,Torrance,30000,0,0,1,Partial Co,277,148429
+1859,Ortega,Sabrina,1970-09-23,United States,California,Berkeley,40000,4,3,3,High Schoo,567,258138
+1860,Pal,Sharon,1975-10-07,United States,California,Chula Vista,70000,5,4,3,Partial Co,583,233416
+1861,Patel,Shane,1967-03-09,United States,Washington,Marysville,50000,2,1,2,Partial Hi,254,118732
+1862,Patterson,Stephanie,1973-02-14,United States,Utah,Bountiful,90000,0,0,1,Partial Co,3,4355
+1863,Perez,Shane,1964-10-28,United States,California,Burlingame,70000,4,3,1,High Schoo,535,225663
+1864,Perez,Sergio,1981-12-06,United States,California,San Gabriel,60000,1,0,0,Graduate D,258,119804
+1865,Peterson,Seth,1973-06-18,United States,Oregon,Lebanon,70000,0,0,2,Bachelors,298,133558
+1866,Phillips,Stephanie,1978-03-21,United States,California,Bellflower,10000,2,2,1,High Schoo,537,302278
+1867,Phillips,Sean,1985-10-17,United States,California,Concord,80000,4,4,1,Graduate D,559,210445
+1868,Prasad,Shane,1981-05-12,United States,Michigan,Holland,50000,2,0,2,High Schoo,0,0
+1868,Prasad,Shane,1981-05-12,United States,Ohio,Holland,50000,2,0,2,High Schoo,0,0
+1869,Ramos,Shannon,1970-01-22,United States,California,Concord,100000,0,3,2,Partial Co,559,210445
+1870,Reed,Seth,1985-02-24,United States,Oregon,Beaverton,40000,3,3,2,Partial Co,547,161959
+1871,Seth,Reed,1985-02-24,United States,Oregon,Beaverton,40000,3,3,2,Partial Co,547,161959
+1872,Richardson,Seth,1980-01-03,United States,California,Imperial Beach,40000,2,2,2,Partial Co,251,97583
+1873,Richardson,Sydney,1968-09-29,United States,Washington,Lynnwood,40000,2,0,1,Partial Co,261,101892
+1874,Rivera,Sebastian,1983-08-07,United States,Texas,Mesquite,60000,0,0,2,Partial Co,0,0
+1875,Robinson,Samantha,1946-11-25,United States,Oregon,W. Linn,50000,3,0,2,Graduate D,225,99233
+1876,Rogers,Savannah,1973-08-17,United States,New York,Lake George,90000,2,0,1,Bachelors,0,0
+1877,Romero,Stacy,1950-08-30,United States,California,Colma,80000,4,0,2,Bachelors,484,233961
+1878,Rubio,Shannon,1978-12-17,United States,California,Coronado,30000,3,3,0,Partial Co,356,146836
+1879,Sai,Stefanie,1973-06-30,United States,Washington,Issaquah,80000,4,3,1,Partial Co,289,128693
+1880,Sanchez,Stefanie,1977-03-26,United States,Oregon,Beaverton,40000,0,0,0,Bachelors,547,161959
+1881,Sanz,Stacy,1959-08-22,United States,Oregon,Lake Oswego,50000,2,1,2,Partial Co,251,123850
+1882,Sara,Sergio,1950-02-24,United States,Washington,Marysville,50000,3,0,2,Bachelors,254,118732
+1883,Sara,Summer,1955-06-11,United States,Washington,Port Orchard,40000,4,0,2,High Schoo,227,106961
+1884,Scott,Sierra,1982-11-16,United States,Washington,Marysville,80000,0,0,1,Bachelors,254,118732
+1885,Sharma,Sheena,1982-01-16,United States,California,San Mateo,40000,2,2,0,Partial Co,0,0
+1886,She,Steve,1988-07-19,United States,California,Concord,90000,4,4,2,Partial Co,559,210445
+1887,She,Sandra,1987-04-27,United States,Tennessee,Millington,20000,0,0,0,Partial Co,0,0
+1888,Tang,Sheena,1988-10-15,United States,California,Concord,10000,0,0,1,Partial Co,559,210445
+1889,Taylor,Sydney,1977-11-11,United States,California,Colma,110000,1,1,3,Graduate D,484,233961
+1890,Turner,Sydney,1986-01-04,United States,Oregon,Milwaukie,60000,0,0,2,Partial Co,296,132017
+1891,Vazquez,Sabrina,1981-05-03,United States,Washington,Spokane,30000,0,0,1,High Schoo,227,69105
+1892,Ward,Steven,1949-07-15,United States,California,Colma,80000,4,0,2,Bachelors,484,233961
+1893,Washington,Samantha,1974-05-11,United States,Washington,Issaquah,40000,0,0,1,High Schoo,289,128693
+1894,Xie,Shaun,1985-12-01,United States,California,Colma,40000,0,0,2,High Schoo,484,233961
+1895,Xu,Shannon,1966-09-09,United States,Washington,Seattle,50000,1,0,1,Partial Co,234,75164
+1896,Young,Sean,1969-04-18,United States,Washington,Seattle,70000,3,1,0,High Schoo,234,75164
+1897,Yuan,Sheena,1982-08-27,United States,California,Concord,50000,0,0,0,Graduate D,559,210445
+1898,Yuan,Shaun,1981-08-22,United States,California,Concord,40000,4,4,2,Partial Co,559,210445
+1899,Zhang,Steve,1974-05-12,United States,California,Colma,40000,1,0,0,Bachelors,484,233961
+1900,Zhang,Stacey,1975-08-08,United States,California,Lincoln Acres,70000,5,0,0,Graduate D,271,126762
+1901,Zhang,Shannon,1982-10-11,United States,Mississippi,Tupelo,90000,0,0,3,High Schoo,0,0
+1902,Zhang,Samuel,1984-10-14,United States,Oregon,Oregon City,50000,0,0,2,High Schoo,226,91490
+1903,Zhao,Suzanne,1952-02-14,United States,California,San Diego,60000,3,0,2,Graduate D,276,99590
+1904,Zhao,Steve,1971-02-06,United States,Washington,Renton,80000,5,4,3,Partial Co,240,97355
+1905,Zheng,Suzanne,1987-12-02,United States,Washington,Lynnwood,10000,0,0,2,Partial Hi,261,101892
+1906,Zheng,Stacey,1972-10-03,United States,Oregon,Corvallis,10000,3,2,2,Partial Hi,268,124758
+1907,Zhu,Steve,1955-07-28,United States,California,Colma,60000,5,0,3,Bachelors,484,233961
+1908,Adams,Timothy,1967-06-12,United States,Texas,San Antonio,60000,2,0,2,High Schoo,0,0
+1909,Aggarwal,Tommy,1963-09-23,United States,Washington,Bothell,20000,2,0,2,Partial Hi,5,1667
+1910,Aggarwal,Tony,1957-04-30,United States,Washington,Burien,40000,4,0,2,High Schoo,579,230359
+1911,Aggarwal,Terry,1985-10-17,United States,Washington,Kenmore,30000,0,0,2,High Schoo,0,0
+1912,Anand,Tracy,1962-12-18,United States,California,Bellflower,90000,4,2,2,Partial Co,537,302278
+1913,Anand,Terry,1956-05-24,United States,Oregon,Lake Oswego,130000,4,4,4,Partial Co,251,123850
+1914,Arun,Terrance,1979-11-17,United States,Washington,Lynnwood,50000,0,0,0,Graduate D,261,101892
+1915,Bennett,Trevor,1950-12-20,United States,Washington,Bellevue,50000,3,0,2,Bachelors,1,2049
+1916,Bhat,Tasha,1970-12-22,United States,Washington,Redmond,40000,4,3,3,High Schoo,247,78824
+1917,Cai,Todd,1967-07-17,United States,Oregon,Woodburn,40000,1,0,1,Partial Co,240,90052
+1918,Carter,Timothy,1971-04-09,United States,California,Grossmont,50000,1,0,1,Partial Co,287,111776
+1919,Chandra,Toni,1976-01-21,United States,California,Chula Vista,110000,0,0,3,Graduate D,583,233416
+1920,Chandra,Tabitha,1988-10-23,United States,California,Coronado,30000,3,3,2,Partial Co,356,146836
+1921,Clark,Taylor,1966-11-19,United States,Washington,Sedro Woolley,20000,2,1,2,Partial Hi,231,116147
+1922,Deng,Tamara,1988-01-20,United States,Washington,Issaquah,50000,0,0,1,Partial Co,289,128693
+1923,Deng,Tommy,1958-03-22,United States,Washington,Issaquah,30000,2,1,4,Partial Hi,289,128693
+1924,Engineer,Tabitha,1945-08-26,United States,Michigan,Monroe,60000,2,0,2,Graduate D,0,0
+1924,Engineer,Tabitha,1945-08-26,United States,Washington,Monroe,60000,2,0,2,Graduate D,0,0
+1925,Gil,Theresa,1966-10-03,United States,California,San Diego,70000,2,1,0,Partial Co,276,99590
+1926,Goel,Terry,1970-04-05,United States,Arizona,Chandler,60000,1,0,1,Partial Co,2,2104
+1927,Goel,Tony,1947-01-25,United States,California,Chula Vista,130000,2,3,3,Bachelors,583,233416
+1928,Griffin,Tristan,1977-01-16,United States,California,Colma,30000,5,0,0,Graduate D,484,233961
+1929,Griffin,Trevor,1960-07-26,United States,Oregon,Lake Oswego,50000,2,1,2,High Schoo,251,123850
+1930,Gutierrez,Theresa,1978-10-04,United States,Washington,Seattle,20000,0,0,1,Partial Co,234,75164
+1931,He,Todd,1979-11-29,United States,Washington,Lynnwood,70000,4,0,0,Graduate D,261,101892
+1932,Hernandez,Tanya,1988-04-15,United States,California,Barstow,20000,0,0,0,Bachelors,1,3578
+1933,Hernandez,Teresa,1980-08-30,United States,California,National City,130000,5,5,4,Partial Hi,260,115171
+1934,Hu,Todd,1977-03-21,United States,New York,New York,120000,0,1,3,Bachelors,0,0
+1935,Jai,Tonya,1970-07-20,United States,Washington,Bremerton,20000,1,0,0,Graduate D,494,227081
+1936,Kapoor,Tammy,1981-08-25,United States,Washington,Bothell,40000,4,4,2,Partial Co,5,1667
+1937,Kumar,Tracy,1978-11-12,United States,Michigan,Detroit,100000,1,0,0,Graduate D,0,0
+1938,Kumar,Terrence,1967-06-01,United States,Missouri,Branson,50000,2,0,2,High Schoo,3,81
+1939,Kumar,Tara,1982-12-22,United States,Washington,Lynnwood,50000,0,0,0,Graduate D,261,101892
+1940,Liu,Tamara,1958-08-03,United States,Washington,Marysville,50000,2,1,2,Partial Co,254,118732
+1941,Liu,Todd,1962-07-17,United States,Texas,Houston,10000,2,1,2,High Schoo,0,0
+1942,Long,Taylor,1962-04-11,United States,California,Concord,60000,2,1,2,High Schoo,559,210445
+1943,Lopez,Tabitha,1984-03-12,United States,Oregon,Oregon City,60000,2,0,0,Graduate D,226,91490
+1944,Luo,Tommy,1966-11-01,United States,California,Colma,10000,1,0,0,Partial Co,484,233961
+1945,Luo,Tracy,1986-05-23,United States,California,Palo Alto,30000,0,0,2,High Schoo,283,113856
+1946,Madan,Tabitha,1986-12-25,United States,California,Concord,30000,0,0,2,Partial Hi,559,210445
+1947,Malhotra,Tabitha,1957-05-04,United States,California,Chula Vista,90000,5,0,2,Partial Hi,583,233416
+1948,Martin,Tyrone,1957-02-03,United States,Oregon,W. Linn,120000,5,5,4,High Schoo,225,99233
+1949,Moreno,Teresa,1964-03-03,United States,Tennessee,Memphis,20000,1,0,0,Bachelors,0,0
+1950,Munoz,Theodore,1956-01-09,United States,California,Lemon Grove,10000,5,0,2,High Schoo,299,184566
+1952,Ortega,Theresa,1977-08-27,United States,Alabama,Florence,30000,1,0,0,Bachelors,0,0
+1952,Ortega,Theresa,1977-08-27,United States,Kentucky,Florence,30000,1,0,0,Bachelors,0,0
+1953,Ortega,Tanya,1961-12-31,United States,California,Concord,70000,5,2,2,Partial Co,559,210445
+1954,Patel,Terrance,1979-07-24,United States,California,Berkeley,50000,1,1,1,Bachelors,567,258138
+1955,Patel,Tina,1969-05-25,United States,Washington,Longview,30000,3,0,0,Bachelors,0,0
+1956,Perez,Tammy,1963-08-14,United States,California,Chula Vista,30000,1,0,1,High Schoo,583,233416
+1957,Peterson,Trinity,1970-01-03,United States,California,Burlingame,80000,5,4,4,Partial Co,535,225663
+1958,Prasad,Terrance,1953-03-13,United States,California,Fremont,50000,2,0,1,Graduate D,189,78157
+1959,Rai,Tamara,1954-09-07,United States,Washington,Ballard,30000,5,0,3,Partial Hi,186,45308
+1960,Raje,Tasha,1982-10-02,United States,Texas,San Antonio,50000,0,0,1,Partial Co,0,0
+1961,Raman,Tina,1972-09-30,United States,Washington,Bellingham,50000,4,2,2,Bachelors,566,207613
+1962,Raman,Tabitha,1972-03-04,United States,Washington,Kirkland,30000,1,0,1,Partial Co,262,100168
+1963,Richardson,Timothy,1971-05-10,United States,Washington,Yakima,80000,5,4,3,Partial Co,249,94460
+1964,Roberts,Timothy,1963-12-08,United States,California,Concord,10000,2,0,1,Partial Co,559,210445
+1965,Romero,Tyrone,1962-08-13,United States,Texas,Irving,10000,2,1,2,Partial Hi,0,0
+1966,Rubio,Tabitha,1973-10-01,United States,Alabama,Montgomery,130000,0,1,1,Graduate D,0,0
+1967,Sanchez,Taylor,1976-02-06,United States,California,Torrance,50000,1,0,1,Partial Co,277,148429
+1968,Sanz,Teresa,1976-02-04,United States,California,Coronado,20000,1,1,1,High Schoo,356,146836
+1969,Scott,Thomas,1986-04-12,United States,California,Santa Monica,20000,0,0,1,High Schoo,280,160427
+1970,Shan,Tamara,1968-03-07,United States,California,Palo Alto,90000,2,0,1,Bachelors,283,113856
+1971,Shan,Terry,1987-07-17,United States,Washington,Bellingham,40000,0,0,2,High Schoo,566,207613
+1972,She,Tommy,1988-10-28,United States,Massachusetts,Randolph,20000,4,4,2,High Schoo,0,0
+1973,Shen,Terrence,1981-05-08,United States,Nevada,North Las Vegas,90000,0,0,4,Partial Hi,0,0
+1974,Simmons,Taylor,1976-01-12,United States,Oregon,Oregon City,60000,0,0,0,Graduate D,226,91490
+1975,Simmons,Tristan,1988-07-05,United States,Utah,Sandy,30000,0,0,2,High Schoo,0,0
+1976,Stewart,Trinity,1970-04-05,United States,Texas,San Antonio,40000,4,2,2,High Schoo,0,0
+1977,Suarez,Teresa,1988-03-01,United States,California,Concord,30000,0,0,1,High Schoo,559,210445
+1978,Subram,Tammy,1981-09-02,United States,California,Beverly Hills,90000,0,0,0,Bachelors,485,202696
+1980,Thomas,Tyler,1951-05-16,United States,California,Colma,100000,2,3,3,Graduate D,484,233961
+1981,Thompson,Taylor,1982-01-05,United States,Ohio,Oberlin,50000,1,1,0,Graduate D,0,0
+1982,Torres,Timothy,1959-01-16,United States,Washington,Marysville,50000,2,1,2,Partial Co,254,118732
+1983,Torres,Tyrone,1986-11-19,United States,Washington,Bellingham,30000,0,0,2,Partial Hi,566,207613
+1984,Verma,Terrance,1975-10-16,United States,California,Colma,50000,3,3,0,Bachelors,484,233961
+1985,Ward,Trinity,1978-11-17,United States,California,Colma,40000,0,0,0,Graduate D,484,233961
+1986,Wu,Todd,1973-06-18,United States,California,Colma,100000,0,2,1,Partial Co,484,233961
+1987,Xie,Tracy,1990-04-06,United States,Oregon,Woodburn,20000,0,0,2,Partial Hi,240,90052
+1988,Xu,Tommy,1974-01-31,United States,Washington,Newport Hills,70000,0,0,1,Bachelors,0,0
+1989,Xu,Tamara,1977-12-12,United States,Washington,Ballard,50000,2,2,1,Bachelors,186,45308
+1990,Yang,Trisha,1970-01-17,United States,Washington,Issaquah,40000,4,2,3,High Schoo,289,128693
+1991,Ye,Todd,1980-01-12,United States,Washington,Tacoma,130000,5,5,4,High Schoo,251,101862
+1992,Yuan,Tony,1981-05-08,United States,Oregon,Lebanon,110000,0,0,3,Graduate D,298,133558
+1993,Yuan,Tonya,1988-04-15,United States,Washington,Puyallup,120000,0,1,4,Bachelors,265,112490
+1994,Zeng,Trisha,1945-08-26,United States,Oregon,Beaverton,20000,1,0,0,Graduate D,547,161959
+1995,Zhang,Tamara,1987-04-05,United States,California,La Jolla,30000,0,0,2,Partial Hi,265,105378
+1996,Zhao,Tamara,1973-04-01,United States,Washington,Newport Hills,70000,0,0,1,Bachelors,0,0
+1997,Zheng,Tamara,1959-01-20,United States,Oregon,Salem,30000,4,0,2,High Schoo,260,98670
+1998,Zhou,Todd,1965-11-03,United States,Oregon,Woodburn,20000,3,0,2,Partial Hi,240,90052
+1999,Zhu,Trisha,1982-03-04,United States,Washington,Ballard,10000,0,0,2,Partial Hi,186,45308
+2000,Alexander,Vanessa,1967-02-17,United States,Washington,Olympia,10000,1,0,0,Bachelors,258,116289
+2001,Alonso,Victor,1968-11-07,United States,California,Colma,50000,4,0,0,Graduate D,484,233961
+2002,Bennett,Vanessa,1973-06-10,United States,Washington,Spokane,30000,2,0,2,High Schoo,227,69105
+2003,Chen,Vincent,1979-06-21,United States,Oregon,Woodburn,50000,2,2,0,Bachelors,240,90052
+2004,Flores,Victoria,1967-03-13,United States,Washington,Ellensburg,90000,2,0,1,Partial Co,0,0
+2005,Foster,Victoria,1980-01-24,United States,Washington,Bothell,60000,1,0,0,Graduate D,5,1667
+2006,Harris,Victoria,1984-07-08,United States,California,La Jolla,40000,0,0,1,High Schoo,265,105378
+2007,Kelly,Victoria,1972-04-03,United States,Oregon,Albany,50000,1,0,1,Partial Co,0,0
+2008,Ma,Valerie,1969-12-31,United States,California,National City,50000,1,0,1,Partial Co,260,115171
+2009,Martinez,Victoria,1962-08-23,United States,Ohio,Cincinnati,50000,3,0,2,Graduate D,10,281
+2010,Navarro,Victor,1978-07-18,United States,California,Chula Vista,50000,4,0,0,Graduate D,583,233416
+2011,Robinson,Victoria,1952-06-20,United States,California,Colma,90000,5,0,2,Bachelors,484,233961
+2012,Sanchez,Virginia,1966-05-06,United States,Oregon,Oregon City,70000,3,0,2,Partial Co,226,91490
+2013,Wu,Vincent,1986-01-14,United States,California,Chula Vista,10000,1,1,0,High Schoo,583,233416
+2014,Xu,Vincent,1975-09-04,United States,North Carolina,Raleigh,50000,3,3,0,Bachelors,0,0
+2015,Zeng,Vincent,1971-12-23,United States,California,Santa Monica,40000,1,0,1,Bachelors,280,160427
+2016,Alexander,Wyatt,1966-06-10,United States,California,Colma,40000,1,0,1,Partial Co,484,233961
+2017,Alonso,Wendy,1970-06-23,United States,California,Simi Valley,50000,1,0,1,Partial Co,0,0
+2018,Arun,Whitney,1954-04-26,United States,California,Concord,30000,2,0,2,Partial Co,559,210445
+2019,Blanco,Walter,1969-03-18,United States,California,Colma,10000,1,1,1,High Schoo,484,233961
+2020,Deng,Warren,1946-10-01,United States,California,Concord,70000,4,0,2,Graduate D,559,210445
+2021,Fernandez,Whitney,1988-05-20,United States,Texas,Fort Worth,20000,0,0,0,Bachelors,0,0
+2022,Garcia,William,1982-01-31,United States,California,Lake Elsinore,80000,0,0,1,Bachelors,0,0
+2023,Goel,Wayne,1971-03-21,United States,California,San Diego,40000,4,3,3,High Schoo,276,99590
+2024,Guo,Warren,1988-03-19,United States,Illinois,Chicago,20000,0,0,0,Bachelors,12,2820
+2025,Hu,Willie,1965-05-21,United States,California,El Segundo,50000,2,0,2,High Schoo,0,0
+2026,Huang,Warren,1978-08-19,United States,Tennessee,Nashville,30000,0,0,0,Bachelors,0,0
+2027,Jackson,William,1959-07-07,United States,Georgia,Austell,40000,2,1,3,Partial Hi,0,0
+2028,Jimenez,Wendy,1987-02-20,United States,California,Downey,20000,0,0,0,Partial Co,295,125997
+2029,Li,Willie,1968-12-25,United States,California,Colma,30000,0,0,0,Bachelors,484,233961
+2030,Liang,Warren,1945-04-11,United States,California,Glendale,40000,3,0,2,Partial Co,290,118357
+2031,Lin,Warren,1984-07-07,United States,Mississippi,Biloxi,70000,0,0,3,Partial Hi,2,82
+2032,Long,Wyatt,1952-05-26,United States,California,Concord,80000,5,0,2,Bachelors,559,210445
+2033,Ma,Wesley,1956-05-15,United States,California,Imperial Beach,100000,2,3,4,Bachelors,251,97583
+2034,Patterson,Wyatt,1964-09-29,United States,Oregon,Woodburn,20000,3,0,2,Partial Hi,240,90052
+2035,Phillips,Wyatt,1989-03-14,United States,Texas,College Station,30000,3,3,2,Partial Co,6,1597
+2036,Rubio,Wendy,1952-11-01,United States,Washington,Burien,20000,2,0,0,Partial Co,579,230359
+2037,She,Wesley,1970-04-20,United States,California,Colma,80000,5,4,4,Partial Co,484,233961
+2038,Sun,Warren,1963-06-20,United States,Washington,Bellingham,60000,3,1,3,Partial Hi,566,207613
+2039,Wilson,William,1973-08-11,United States,California,Beverly Hills,50000,4,2,2,Bachelors,485,202696
+2040,Wood,Wyatt,1969-03-08,United States,Washington,Bellingham,60000,5,4,1,Bachelors,566,207613
+2041,Wu,Willie,1985-05-25,United States,Washington,Walla Walla,50000,0,0,2,Partial Co,265,138734
+2042,Xie,Willie,1981-10-31,United States,Oregon,Lebanon,40000,4,3,3,High Schoo,298,133558
+2043,Yang,Willie,1982-03-17,United States,Oregon,Lake Oswego,80000,0,0,3,Partial Hi,251,123850
+2044,Ye,Wesley,1978-02-13,United States,California,Coronado,40000,0,0,0,Graduate D,356,146836
+2045,Zeng,Willie,1955-03-23,United States,New Hampshire,Nashua,50000,4,0,2,Bachelors,0,0
+2046,Zhou,Willie,1983-11-18,United States,Ohio,Mentor,50000,0,0,2,High Schoo,0,0
+2047,Lewis,Xavier,1982-04-20,United States,California,Colma,30000,0,0,1,High Schoo,484,233961
+2048,Phillips,Xavier,1973-05-12,United States,California,Berkeley,40000,1,0,0,Bachelors,567,258138
+2049,Reed,Xavier,1959-08-15,United States,California,Chula Vista,70000,5,0,2,Bachelors,583,233416
+2050,Wilson,Xavier,1974-02-01,United States,California,Daly City,10000,3,2,2,Partial Hi,234,86249
+2051,Wright,Xavier,1984-01-01,United States,California,Imperial Beach,50000,0,0,0,Graduate D,251,97583
+2052,Chande,Yolanda,1972-02-06,United States,Utah,Salt Lake City,50000,1,0,1,Partial Co,0,0
+2053,Lal,Yolanda,1986-01-14,United States,Washington,Burien,10000,0,0,2,High Schoo,579,230359
+2054,Tang,Yolanda,1988-12-29,United States,California,Downey,30000,0,0,2,Partial Hi,295,125997
+2055,Brown,Zachary,1966-08-02,United States,Washington,Olympia,130000,3,4,3,Partial Co,258,116289
+2056,Gonzales,Zachary,1958-10-11,United States,Washington,Bellingham,10000,4,0,2,High Schoo,566,207613
+2057,Li,Zachary,1966-11-07,United States,California,Burbank,80000,2,1,0,Bachelors,532,276466
+2057,Li,Zachary,1966-11-07,United States,Ohio,Burbank,80000,2,1,0,Bachelors,532,276466
+2058,Stewart,Zoe,1967-03-09,United States,Indiana,Daleville,10000,1,0,0,Bachelors,0,0
+2059,Ward,Zoe,1986-02-15,United States,Illinois,West Chicago,20000,0,0,1,High Schoo,0,0
